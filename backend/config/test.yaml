@@ -1,0 +1,24 @@
+logger:
+  enable: false
+  level: warn
+  format: compact
+
+server:
+  binding: 127.0.0.1
+  port: 5151
+  host: http://127.0.0.1
+  ident: ruang-siap-test
+
+database:
+  uri: "sqlite::memory:"
+  enable_logging: false
+  connect_timeout: 5000
+  idle_timeout: 5000
+  min_connections: 1
+  max_connections: 1
+  auto_migrate: true
+  dangerously_truncate: false
+  dangerously_recreate: false
+
+workers:
+  mode: ForegroundBlocking

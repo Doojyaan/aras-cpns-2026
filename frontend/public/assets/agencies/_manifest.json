@@ -1,0 +1,56 @@
+[
+  {
+    "file": "sscasn.png",
+    "source_url": "https://sscasn.bkn.go.id/assets/sscasn.png",
+    "content_type": "image/png",
+    "bytes": 28900
+  },
+  {
+    "file": "bkn.webp",
+    "source_url": "https://sscasn.bkn.go.id/assets/logo/logo_bkn.webp",
+    "content_type": "image/webp",
+    "bytes": 14842
+  },
+  {
+    "file": "bkn-alt.png",
+    "source_url": "https://www.bkn.go.id/storage/2023/11/1-Transparan-Logo.png",
+    "content_type": "image/png; charset=UTF-8",
+    "bytes": 104820
+  },
+  {
+    "file": "kejaksaan.png",
+    "source_url": "https://rekrutmen.kejaksaan.go.id/kejaksaan.png",
+    "content_type": "image/png",
+    "bytes": 39231
+  },
+  {
+    "file": "kementan.svg",
+    "source_url": "https://casn.pertanian.go.id/images/logo-kementan.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 4870
+  },
+  {
+    "file": "bgn.png",
+    "source_url": "https://www.bgn.go.id/BGN_LOGO.png",
+    "content_type": "image/png",
+    "bytes": 386866
+  },
+  {
+    "file": "kemlu.png",
+    "source_url": "https://e-casn.kemlu.go.id/assets/images/logo_kemenlu.png",
+    "content_type": "image/png",
+    "bytes": 16030
+  },
+  {
+    "file": "kemdiktisaintek-logo.svg",
+    "source_url": "https://kemdiktisaintek.go.id/kemdiktisaintek-logo.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 37879
+  },
+  {
+    "file": "kemenpanrb.svg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Logo_Ministry_of_Administrative_and_Bureaucratic_Reform_of_The_Republic_of_Indonesia_%282021%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "content_type": "image/svg+xml",
+    "bytes": 196289
+  }
+]

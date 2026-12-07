@@ -1,0 +1,45 @@
+logger:
+  enable: true
+  pretty_backtrace: true
+  level: info
+  format: compact
+
+server:
+  binding: 127.0.0.1
+  port: 5150
+  host: http://127.0.0.1
+  ident: ruang-siap
+  middlewares:
+    cors:
+      enable: true
+      allow_origins:
+        - http://localhost:5173
+        - http://127.0.0.1:5173
+        - http://localhost:5150
+        - http://127.0.0.1:5150
+      allow_headers:
+        - content-type
+        - authorization
+      allow_methods:
+        - GET
+        - POST
+        - PATCH
+        - DELETE
+        - OPTIONS
+      allow_credentials: true
+    fallback:
+      enable: false
+
+database:
+  uri: "<%= get_env(name='DATABASE_URL', default='sqlite://../data/ruang_siap.db?mode=rwc') %>"
+  enable_logging: false
+  connect_timeout: 5000
+  idle_timeout: 5000
+  min_connections: 1
+  max_connections: 4
+  auto_migrate: true
+  dangerously_truncate: false
+  dangerously_recreate: false
+
+workers:
+  mode: BackgroundAsync

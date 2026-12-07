@@ -1,0 +1,1145 @@
+{
+  "section": "SKB",
+  "questions": [
+    {
+      "id": "SKB-001",
+      "topic": "Basis Data & SQL",
+      "subtopic": "Normalisasi basis data (1NF–3NF)",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sebuah tabel relasional `pegawai` memiliki atribut `(nip, nama_pegawai, kode_unit, nama_unit, lokasi_unit)` dengan `nip` sebagai primary key. Diketahui bahwa `nama_unit` dan `lokasi_unit` bergantung fungsional pada `kode_unit`, sedangkan `kode_unit` bergantung pada `nip`. Untuk memenuhi Bentuk Normal Ketiga (3NF), tindakan perancangan yang paling tepat adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menambahkan kolom `nip` dan `kode_unit` menjadi composite primary key pada tabel yang sama",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "menghapus kolom `kode_unit` agar `nama_unit` langsung bergantung pada `nip`",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "memisahkan atribut `(kode_unit, nama_unit, lokasi_unit)` ke tabel `unit_kerja` terpisah dengan `kode_unit` sebagai primary key dan foreign key di tabel `pegawai`",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "menggabungkan `nama_unit` dan `lokasi_unit` ke dalam satu kolom teks berformat JSON",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "membuat indeks unik pada kolom `nama_unit` dan `lokasi_unit` tanpa mengubah struktur tabel",
+          "weight": 0
+        }
+      ],
+      "explanation": "Bentuk Normal Ketiga (3NF) mensyaratkan tabel sudah berada dalam 2NF dan tidak memiliki ketergantungan transitif antara atribut non-kunci terhadap primary key. Karena `nip -> kode_unit -> (nama_unit, lokasi_unit)`, dekomposisi menjadi tabel `unit_kerja(kode_unit, nama_unit, lokasi_unit)` dan `pegawai(nip, nama_pegawai, kode_unit)` menghilangkan ketergantungan transitif serta mencegah anomali pembaruan dan penghapusan. Opsi A, B, D, dan E tidak menghilangkan redundansi data unit kerja.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-002",
+      "topic": "Basis Data & SQL",
+      "subtopic": "Boyce-Codd Normal Form (BCNF)",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Suatu tabel `penugasan(id_pegawai, bidang, koordinator)` memiliki aturan: setiap pegawai dapat menangani banyak bidang; setiap kombinasi `(id_pegawai, bidang)` hanya memiliki satu `koordinator`; dan setiap `koordinator` hanya membawahi tepat satu `bidang`. Tabel ini sudah memenuhi 3NF, tetapi belum memenuhi BCNF karena ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "terdapat ketergantungan fungsional `koordinator -> bidang`, padahal `koordinator` bukan merupakan superkey tabel",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "primary key `(id_pegawai, bidang)` terdiri atas lebih dari satu kolom sehingga melanggar aturan atomisitas",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "atribut `id_pegawai` bergantung parsial pada `koordinator` sehingga tabel belum memenuhi 2NF",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "atribut `bidang` bernilai banyak (multivalued) untuk setiap baris data pada tabel tersebut",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak terdapat kolom surrogate key bertipe auto-increment sebagai primary key tunggal",
+          "weight": 0
+        }
+      ],
+      "explanation": "BCNF mensyaratkan bahwa untuk setiap ketergantungan fungsional non-trivial `X -> Y`, determinan `X` harus merupakan superkey. Pada tabel `penugasan`, candidate key adalah `(id_pegawai, bidang)` dan `(id_pegawai, koordinator)`, sehingga `bidang` merupakan prime attribute yang membuat `koordinator -> bidang` masih ditoleransi oleh 3NF. Namun karena `koordinator` bukan superkey, relasi tersebut melanggar BCNF dan perlu didekomposisi menjadi `(koordinator, bidang)` serta `(id_pegawai, koordinator)`.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-003",
+      "topic": "Basis Data & SQL",
+      "subtopic": "SQL LEFT JOIN dan filter klausa ON vs WHERE",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Seorang analis data ingin menampilkan seluruh instansi dari tabel `instansi` beserta jumlah usulan layanan tahun 2026 dari tabel `usulan`, termasuk instansi yang belum mengajukan usulan sama sekali (ditampilkan bernilai 0). Ia menjalankan kueri:\n`SELECT i.nama, COUNT(u.id) FROM instansi i LEFT JOIN usulan u ON i.id = u.instansi_id WHERE u.tahun = 2026 GROUP BY i.nama;`\nTernyata instansi yang belum memiliki usulan tidak muncul di hasil. Penyebab utama dan perbaikan yang tepat adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "fungsi `COUNT(u.id)` membuang baris NULL; ganti menjadi `COUNT(*)` tanpa mengubah klausa `WHERE`",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`LEFT JOIN` tidak mendukung agregasi; ganti menjadi `RIGHT JOIN` dengan urutan tabel yang sama",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "klausa `GROUP BY` harus menyertakan `u.tahun` agar baris NULL tidak ikut terhapus",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "kondisi `WHERE u.tahun = 2026` menyaring baris hasil `LEFT JOIN` yang bernilai `NULL` sehingga efektif menjadi `INNER JOIN`; pindahkan `u.tahun = 2026` ke klausa `ON`",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "SQL tidak mengizinkan filter angka di `WHERE` setelah `JOIN`; ganti `WHERE` menjadi `HAVING u.tahun = 2026`",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pada `LEFT JOIN`, baris dari tabel kiri yang tidak memiliki pasangan di tabel kanan tetap dipertahankan dengan nilai `NULL` untuk kolom tabel kanan. Namun, kondisi `WHERE u.tahun = 2026` dievaluasi setelah proses join sehingga baris dengan `u.tahun IS NULL` gugur (mengubah perilaku menjadi setara `INNER JOIN`). Memindahkan syarat `AND u.tahun = 2026` ke klausa `ON` memastikan filter diterapkan saat pencocokan join, sementara `COUNT(u.id)` tetap menghitung 0 bagi instansi tanpa usulan.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-004",
+      "topic": "Basis Data & SQL",
+      "subtopic": "Klausa WHERE, GROUP BY, dan HAVING",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Dalam pemrosesan kueri SQL pada sistem basis data relasional, perbedaan mendasar antara klausa `WHERE` dan klausa `HAVING` adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "`WHERE` hanya digunakan pada tabel tunggal, sedangkan `HAVING` hanya digunakan pada kueri dengan `JOIN`",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`WHERE` menyaring baris individual sebelum pengelompokan `GROUP BY`, sedangkan `HAVING` menyaring kelompok hasil agregasi setelah `GROUP BY`",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "`WHERE` dapat memanggil fungsi agregat seperti `SUM()` dan `AVG()`, sedangkan `HAVING` hanya menerima perbandingan kolom mentah",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "`HAVING` selalu dieksekusi lebih awal daripada `WHERE` untuk mempercepat pemindaian indeks",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "`WHERE` dan `HAVING` memiliki urutan eksekusi identik dan hanya berbeda gaya penulisan antar-DBMS",
+          "weight": 0
+        }
+      ],
+      "explanation": "Urutan evaluasi logis kueri SQL adalah `FROM/JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`. Oleh karena itu, `WHERE` menyaring baris mentah sebelum agregasi (tidak dapat memakai fungsi agregat langsung), sedangkan `HAVING` menyaring kelompok yang terbentuk setelah `GROUP BY` berdasarkan nilai agregat seperti `HAVING COUNT(*) > 5`. Memfilter baris lebih awal di `WHERE` juga lebih efisien karena mengurangi jumlah data yang perlu diagregasi.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-005",
+      "topic": "Basis Data & SQL",
+      "subtopic": "Indeks B-Tree dan composite index",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Sebuah tabel `log_layanan` berisi 20 juta baris memiliki composite B-Tree index pada `(kode_instansi, status, created_at)`. Dari kueri berikut, manakah yang paling tidak dapat memanfaatkan indeks tersebut secara optimal untuk pencarian indeks (index seek) berdasarkan prinsip leftmost prefix?",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "`WHERE kode_instansi = 'KEMEN-01'`",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`WHERE kode_instansi = 'KEMEN-01' AND status = 'SELESAI'`",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "`WHERE kode_instansi = 'KEMEN-01' AND status = 'SELESAI' AND created_at >= '2026-01-01'`",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "`WHERE kode_instansi = 'KEMEN-01' AND created_at >= '2026-01-01'`",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "`WHERE status = 'SELESAI' AND created_at >= '2026-01-01'`",
+          "weight": 5
+        }
+      ],
+      "explanation": "Indeks B-Tree komposit `(kode_instansi, status, created_at)` mengurutkan entri terlebih dahulu berdasarkan `kode_instansi`, lalu `status`, kemudian `created_at`. Sesuai aturan leftmost prefix, pencarian dapat memanfaatkan pohon B-Tree secara efisien bila kolom paling kiri (`kode_instansi`) disertakan dalam predikat. Pada opsi E, `kode_instansi` tidak disebut sama sekali sehingga nilai `status = 'SELESAI'` tersebar di seluruh daun indeks dan DBMS umumnya harus melakukan full index scan atau sequential table scan.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-006",
+      "topic": "Basis Data & SQL",
+      "subtopic": "Transaksi ACID dan tingkat isolasi",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Pada sebuah sistem anggaran pemerintah, transaksi T1 membaca seluruh baris pengajuan berstatus `'MENUNGGU'` untuk menghitung total pagu. Sebelum T1 selesai, transaksi T2 menyisipkan satu baris pengajuan baru berstatus `'MENUNGGU'` dan melakukan `COMMIT`. Ketika T1 menjalankan kueri pembacaan yang sama kedua kalinya, jumlah baris bertambah satu. Fenomena konkurensi ini disebut ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "dirty read, yang hanya dapat dicegah pada tingkat isolasi `READ UNCOMMITTED`",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "phantom read, yang secara standar SQL dijamin tidak terjadi pada tingkat isolasi `SERIALIZABLE`",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "lost update, yang terjadi karena kegagalan mekanisme Write-Ahead Logging (WAL)",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "dirty write, yang disebabkan oleh pembatalan (`ROLLBACK`) transaksi T2 sebelum `COMMIT`",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "non-repeatable read, yang hanya terjadi ketika baris yang sama dihapus tanpa penyisipan baru",
+          "weight": 0
+        }
+      ],
+      "explanation": "Phantom read terjadi ketika sebuah transaksi menjalankan kueri rentang atau kondisi yang sama dua kali, tetapi mendapatkan himpunan baris yang berbeda karena transaksi lain menyisipkan atau menghapus baris yang memenuhi predikat lalu melakukan `COMMIT`. Dalam standar isolasi SQL (ANSI/ISO), `READ COMMITTED` mencegah dirty read, `REPEATABLE READ` mencegah non-repeatable read, dan `SERIALIZABLE` secara tegas menjamin pencegahan phantom read (meski implementasi MVCC tertentu seperti PostgreSQL juga mencegah phantom read di `REPEATABLE READ`).",
+      "status": "published"
+    },
+    {
+      "id": "SKB-007",
+      "topic": "Algoritma & Pemrograman",
+      "subtopic": "Kompleksitas waktu dan ruang Big-O",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sebuah layanan pemrosesan data harus mengurutkan 1 juta rekaman transaksi dengan jaminan batas atas waktu eksekusi O(n log n) bahkan pada kasus terburuk (worst-case), serta bersifat stabil (stable sort) agar urutan relatif rekaman dengan kunci sama tetap terjaga. Algoritma pengurutan yang paling memenuhi kriteria tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Merge Sort",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Quick Sort standar dengan pivot elemen terakhir",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Heap Sort",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Insertion Sort",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Selection Sort",
+          "weight": 0
+        }
+      ],
+      "explanation": "Merge Sort menjamin kompleksitas waktu O(n log n) pada kasus terbaik, rata-rata, maupun terburuk, serta bersifat stabil dengan kebutuhan ruang tambahan O(n). Quick Sort standar memiliki worst-case O(n²) (misalnya pada data terurut) dan tidak stabil, sedangkan Heap Sort memang O(n log n) worst-case tetapi tidak stabil. Insertion Sort dan Selection Sort memiliki worst-case O(n²) sehingga tidak efisien untuk 1 juta rekaman.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-008",
+      "topic": "Algoritma & Pemrograman",
+      "subtopic": "Struktur data Hash Map dan penanganan kolisi",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sebuah modul validasi NIK menggunakan struktur data Hash Map (tabel hash) dengan teknik separate chaining (linked list pada tiap bucket). Dalam kondisi fungsi hash yang buruk sehingga seluruh n kunci menghasilkan indeks bucket yang sama, kompleksitas waktu pencarian satu elemen pada kasus terburuk menjadi ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "O(1) karena tabel hash selalu mengakses memori secara langsung",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "O(log log n) karena ukuran bucket menyusut secara eksponensial",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "O(log n) karena linked list selalu dicari dengan binary search",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "O(n log n) karena setiap pencarian memicu pengurutan ulang bucket",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "O(n) karena seluruh elemen harus ditelusuri secara linear pada satu rantai bucket",
+          "weight": 5
+        }
+      ],
+      "explanation": "Meskipun Hash Map memiliki kompleksitas waktu pencarian rata-rata O(1) ketika faktor muat (load factor) terjaga dan fungsi hash mendistribusikan kunci secara merata, kolisi total pada satu bucket mengubah struktur bucket menjadi sebuah linked list sepanjang n. Akibatnya, pencarian pada kasus terburuk harus menelusuri seluruh elemen satu per satu dengan kompleksitas O(n). Oleh karena itu, pemilihan fungsi hash yang baik (atau konversi bucket panjang ke balanced tree seperti di Java `HashMap`) penting untuk mencegah degradasi performa maupun serangan hash-flooding.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-009",
+      "topic": "Algoritma & Pemrograman",
+      "subtopic": "Binary Heap dan Priority Queue",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Sebuah sistem penjadwalan tugas (task scheduler) membutuhkan struktur data yang sering menyisipkan tugas baru dengan skor prioritas tertentu dan selalu mengambil tugas berprioritas tertinggi secara efisien. Jika digunakan Binary Max-Heap dengan n elemen, kompleksitas waktu operasi penyisipan (`insert`) dan pengambilan elemen maksimum (`extract-max`) berturut-turut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "O(1) dan O(1)",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "O(1) dan O(n)",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "O(log n) dan O(log n)",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "O(n) dan O(log n)",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "O(log n) dan O(1)",
+          "weight": 0
+        }
+      ],
+      "explanation": "Binary Heap adalah pohon biner lengkap (complete binary tree) dengan tinggi \\lfloor log_2 n \\rfloor. Operasi `insert` menempatkan elemen di posisi daun terakhir lalu melakukan sift-up (bubble-up) maksimal setinggi pohon, yaitu O(log n). Operasi `extract-max` mengambil akar, memindahkan elemen terakhir ke akar, lalu melakukan sift-down (heapify) yang juga memakan waktu O(log n) (sedangkan hanya melihat nilai maksimum tanpa menghapusnya/`peek` bernilai O(1)).",
+      "status": "published"
+    },
+    {
+      "id": "SKB-010",
+      "topic": "Algoritma & Pemrograman",
+      "subtopic": "Penelusuran graf BFS vs DFS",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Diberikan graf tak berbobot (unweighted graph) yang merepresentasikan jaringan rute antarsimpul kantor pelayanan. Untuk menemukan lintasan dengan jumlah lompatan (hop) paling sedikit dari simpul asal S ke simpul tujuan T, algoritma dan struktur data pendukung yang paling tepat adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Depth-First Search (DFS) menggunakan Stack",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Depth-First Search (DFS) menggunakan Priority Queue",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Breadth-First Search (BFS) menggunakan Stack",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Breadth-First Search (BFS) menggunakan Queue (FIFO)",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Binary Search Tree traversal secara inorder",
+          "weight": 0
+        }
+      ],
+      "explanation": "Breadth-First Search (BFS) menelusuri graf lapis demi lapis berdasarkan jarak (jumlah sisi) dari simpul asal S dengan bantuan antrean (Queue FIFO). Karena setiap simpul pada jarak k dikunjungi sebelum simpul pada jarak k+1, simpul T yang pertama kali ditemukan oleh BFS dijamin berada pada lintasan terpendek dalam graf tak berbobot dengan kompleksitas O(V + E). Sebaliknya, DFS dengan Stack menelusuri satu cabang sedalam mungkin sehingga tidak menjamin lintasan terpendek.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-011",
+      "topic": "Algoritma & Pemrograman",
+      "subtopic": "Rekursi dan optimasi Dynamic Programming",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Fungsi rekursif naif untuk menghitung bilangan Fibonacci `fib(n) = fib(n-1) + fib(n-2)` memiliki kompleksitas waktu eksponensial O(2ⁿ) karena menghitung ulang submasalah yang sama berulang kali. Jika fungsi tersebut dioptimasi menggunakan teknik memoization (top-down Dynamic Programming) dengan menyimpan hasil tiap nilai 0..n, maka kompleksitas waktu dan ruangnya berubah menjadi ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "waktu O(n) dan ruang O(n)",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "waktu O(n log n) dan ruang O(1)",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "waktu O(log n) dan ruang O(n)",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "waktu O(n²) dan ruang O(n)",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "waktu O(n) dan ruang O(1)",
+          "weight": 0
+        }
+      ],
+      "explanation": "Dengan memoization, setiap submasalah `fib(k)` untuk k = 0, 1, \\dots, n hanya dihitung tepat satu kali dan hasilnya disimpan di tabel cache, sehingga total waktu komputasi menjadi O(n). Kebutuhan ruangnya adalah O(n) karena penggunaan tabel cache berukuran n+1 serta kedalaman call stack rekursi hingga n. Opsi E (O(1) ruang) hanya tercapai jika menggunakan pendekatan iteratif bottom-up yang cukup menyimpan dua nilai terakhir.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-012",
+      "topic": "Algoritma & Pemrograman",
+      "subtopic": "Konkurensi dan pencegahan deadlock",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Dua thread berjalan konkuren pada layanan pemrosesan berkas: Thread A mengunci sumber daya `R1` lalu menunggu kunci `R2`, sedangkan Thread B mengunci `R2` lalu menunggu kunci `R1`. Keduanya berhenti permanen (deadlock). Strategi pemrograman yang paling efektif untuk mencegah deadlock tersebut dengan mematahkan syarat circular wait adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menambah jumlah CPU core agar kedua thread dapat berjalan paralel lebih cepat",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "mengganti mutex dengan spinlock agar thread tidak masuk ke status sleep",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "memperbesar ukuran memori heap proses agar antrean kunci tidak penuh",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "menghapus seluruh mekanisme penguncian (lock) meski sumber daya dimodifikasi bersama",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menetapkan urutan global baku penguncian (lock ordering) sehingga semua thread wajib mengunci `R1` terlebih dahulu sebelum `R2`",
+          "weight": 5
+        }
+      ],
+      "explanation": "Deadlock terjadi apabila keempat syarat Coffman terpenuhi serentak: mutual exclusion, hold and wait, no preemption, dan circular wait. Dengan menetapkan urutan global penguncian (strict lock ordering, misalnya selalu mengunci `R1` sebelum `R2`), siklus ketergantungan melingkar (circular wait) mustahil terbentuk. Opsi A, B, dan C tidak mematahkan syarat Coffman, sedangkan opsi D justru menimbulkan race condition dan korupsi data.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-013",
+      "topic": "Jaringan & Keamanan Informasi",
+      "subtopic": "Model OSI dan lapisan protokol TCP/IP",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Pada arsitektur jaringan komputer model OSI 7 lapis, protokol `IP` (pengalamatan logis dan routing antarjaringan) serta protokol `TCP` (pengiriman andal berorientasi koneksi dengan nomor port) masing-masing beroperasi pada lapisan ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Data Link (Layer 2) dan Network (Layer 3)",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Physical (Layer 1) dan Data Link (Layer 2)",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Transport (Layer 4) dan Session (Layer 5)",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Network (Layer 3) dan Transport (Layer 4)",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Network (Layer 3) dan Application (Layer 7)",
+          "weight": 0
+        }
+      ],
+      "explanation": "Protokol IP bekerja di lapisan Network (Layer 3 OSI) yang bertanggung jawab atas pengalamatan logis dan penentuan rute paket antarjaringan. Sementara itu, TCP (dan UDP) bekerja di lapisan Transport (Layer 4 OSI) untuk komunikasi ujung-ke-ujung antarproses menggunakan nomor port, pengendalian aliran, serta jaminan keandalan pada TCP. Lapisan Data Link (Layer 2) menangani alamat MAC dan frame dalam segmen lokal.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-014",
+      "topic": "Jaringan & Keamanan Informasi",
+      "subtopic": "CIDR dan perhitungan subnetting IPv4",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Seorang administrator jaringan membagi blok jaringan IPv4 `192.168.40.0/24` menjadi beberapa subnet dengan prefiks `/26`. Subnet mask desimal dan jumlah alamat IP host yang dapat digunakan (usable host) pada setiap subnet `/26` adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "`255.255.255.128` dengan 126 host usable",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`255.255.255.192` dengan 62 host usable",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "`255.255.255.192` dengan 64 host usable",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "`255.255.255.224` dengan 30 host usable",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "`255.255.255.240` dengan 14 host usable",
+          "weight": 0
+        }
+      ],
+      "explanation": "Prefiks `/26` menyisakan 32 - 26 = 6 bit untuk bagian host, sedangkan 2 bit teratas pada oktet keempat bernilai 1 (`11000000` biner = 192), sehingga subnet mask-nya adalah `255.255.255.192`. Total alamat per subnet adalah 2^6 = 64, namun 2 alamat dicadangkan untuk alamat jaringan (network address) dan alamat siaran (broadcast address), sehingga jumlah host yang dapat digunakan adalah 64 - 2 = 62. Opsi C keliru karena tidak mengurangi 2 alamat khusus tersebut.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-015",
+      "topic": "Jaringan & Keamanan Informasi",
+      "subtopic": "Protokol HTTPS, TLS Handshake, dan PKI",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam protokol HTTPS berbasis TLS 1.3, alasan utama digunakannya mekanisme kriptografi hibrida (kombinasi kriptografi asimetris dan simetris) adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "enkripsi asimetris digunakan untuk seluruh lalu lintas data aplikasi karena jauh lebih cepat dibandingkan AES",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "sertifikat digital dari Certificate Authority (CA) berfungsi mengenkripsi payload HTTP secara langsung tanpa kunci sesi",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "kriptografi asimetris digunakan saat handshake untuk autentikasi server dan kesepakatan kunci sesi secara aman, lalu kriptografi simetris mengenkripsi pertukaran data karena jauh lebih efisien",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "kriptografi simetris hanya dipakai untuk memverifikasi tanda tangan CA, sedangkan data pengguna dikirim dalam bentuk hash SHA-256",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "TLS menggabungkan keduanya semata-mata untuk memperbesar ukuran paket agar terhindar dari inspeksi firewall",
+          "weight": 0
+        }
+      ],
+      "explanation": "Kriptografi asimetris (seperti ECDHE untuk pertukaran kunci dan RSA/ECDSA untuk verifikasi sertifikat X.509 dari CA) menyelesaikan masalah autentikasi dan distribusi kunci melalui saluran tidak aman, tetapi komputasinya relatif berat. Setelah kunci sesi bersama disepakati saat TLS handshake, seluruh lalu lintas HTTP dienkripsi menggunakan cipher simetris terautentikasi (seperti AES-GCM atau ChaCha20-Poly1305) yang jauh lebih cepat untuk volume data besar.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-016",
+      "topic": "Jaringan & Keamanan Informasi",
+      "subtopic": "OWASP Top 10 — Mitigasi SQL Injection",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sebuah aplikasi web menyusun kueri login dengan menggabungkan string langsung: `\"SELECT  FROM users WHERE username = '\" + user + \"' AND pass = '\" + pass + \"'\"`. Pertahanan utama (primary defense*) yang paling efektif dan direkomendasikan OWASP untuk mencegah serangan SQL Injection adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "melakukan validasi karakter kutip tunggal hanya di sisi JavaScript peramban pengguna",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "mengganti metode HTTP permintaan login dari `GET` menjadi `POST`",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "menyembunyikan pesan galat basis data tanpa mengubah cara penyusunan kueri",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "mengenkripsi koneksi antara peramban dan server menggunakan HTTPS",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menggunakan Prepared Statements (Parameterized Queries) sehingga kode SQL dan data masukan pengguna dipisahkan secara tegas",
+          "weight": 5
+        }
+      ],
+      "explanation": "Prepared Statements (Parameterized Queries) memisahkan struktur perintah SQL yang dikompilasi oleh DBMS dari nilai parameter yang dikirim pengguna, sehingga input seperti `' OR '1'='1` selalu diperlakukan sebagai data literal dan tidak pernah dieksekusi sebagai sintaks SQL. Validasi sisi klien (opsi A) mudah dilewati dengan proxy/curl, sedangkan POST, HTTPS, dan menyembunyikan pesan error tidak menutup celah injeksi pada kueri itu sendiri.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-017",
+      "topic": "Jaringan & Keamanan Informasi",
+      "subtopic": "OWASP Top 10 — Perbedaan XSS dan CSRF",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Manakah pasangan perbandingan yang paling akurat antara kerentanan Cross-Site Scripting (XSS) dan Cross-Site Request Forgery (CSRF) beserta mekanisme mitigasi utamanya?",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "XSS mengeksploitasi kepercayaan peramban terhadap skrip dari situs target (dimitigasi dengan context-aware output encoding dan CSP), sedangkan CSRF mengeksploitasi kepercayaan server terhadap cookie sesi peramban pengguna (dimitigasi dengan anti-CSRF token dan atribut cookie `SameSite`)",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "XSS hanya menyerang basis data server melalui SQL, sedangkan CSRF menyisipkan kode JavaScript berbahaya ke dalam DOM peramban",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "CSRF dapat dicegah sepenuhnya hanya dengan memasang Content Security Policy (CSP), sedangkan XSS dicegah dengan atribut cookie `SameSite=Lax`",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "XSS dan CSRF sama-sama hanya terjadi apabila aplikasi menggunakan protokol HTTP tanpa enkripsi TLS",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "atribut cookie `HttpOnly` sepenuhnya mencegah serangan CSRF karena peramban berhenti mengirim cookie tersebut pada permintaan lintas situs",
+          "weight": 0
+        }
+      ],
+      "explanation": "XSS terjadi ketika penyerang berhasil menyisipkan skrip yang dieksekusi pada konteks origin situs tepercaya di peramban korban; mitigasi utamanya adalah context-aware output encoding, sanitasi HTML yang tepat, dan Content Security Policy (CSP). Sebaliknya, CSRF memaksa peramban korban mengirim permintaan tidak sah ke situs target sambil membawa cookie sesi secara otomatis; mitigasinya menggunakan synchronizer/anti-CSRF token serta cookie `SameSite=Strict/Lax`. Atribut `HttpOnly` hanya melindungi cookie dari pembacaan JavaScript (dampak XSS), bukan menghentikan pengiriman otomatis cookie pada CSRF.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-018",
+      "topic": "Jaringan & Keamanan Informasi",
+      "subtopic": "Kriptografi terapan — penyimpanan kata sandi",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Tim pengembang merancang sistem autentikasi portal ASN dan harus memilih metode penyimpanan kata sandi di basis data. Mengapa penggunaan fungsi hash cepat seperti `SHA-256` mentah (tanpa key stretching) tidak direkomendasikan dibandingkan `Argon2id` atau `bcrypt` dengan unique salt per pengguna?",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "`SHA-256` merupakan algoritma enkripsi dua arah sehingga kata sandi dapat didekripsi langsung menggunakan kunci publik",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`SHA-256` menghasilkan panjang keluaran yang berubah-ubah sesuai panjang kata sandi sehingga mudah ditebak",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "`Argon2id` dapat mengembalikan teks asli kata sandi saat pengguna lupa password, sedangkan `SHA-256` tidak",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "`SHA-256` dirancang sangat cepat pada GPU/ASIC sehingga rentan terhadap serangan offline brute-force dan rainbow table jika tanpa salt, sedangkan `Argon2id` bersifat memory-hard dan lambat secara terkendali",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "`SHA-256` sudah dinyatakan retak total secara kriptografis seperti MD5 dan tidak boleh lagi digunakan untuk verifikasi integritas berkas",
+          "weight": 0
+        }
+      ],
+      "explanation": "Fungsi hash kriptografis umum seperti `SHA-256` dirancang agar sangat cepat untuk verifikasi integritas berkas dan tanda tangan digital, tetapi kecepatan tersebut justru menguntungkan penyerang yang melakukan offline brute-force dengan GPU jika basis data bocor. Algoritma password hashing modern seperti `Argon2id` (atau `bcrypt`/`scrypt`) secara sengaja menerapkan biaya waktu dan memori (memory-hard) serta unique cryptographic salt per akun untuk menggagalkan rainbow table dan memperlambat tebakan kata sandi secara drastis.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-019",
+      "topic": "Rekayasa Perangkat Lunak",
+      "subtopic": "SDLC Waterfall vs Agile/Scrum",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sebuah unit kerja mengembangkan aplikasi layanan publik baru yang kebutuhan antarmuka dan alur persetujuannya masih sangat mungkin berubah mengikuti masukan pengguna selama pengembangan. Pendekatan SDLC yang paling sesuai beserta alasannya adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Waterfall murni, karena seluruh perubahan kebutuhan dapat ditampung dengan mudah pada fase pemeliharaan tanpa biaya tambahan",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Agile/Scrum iteratif-inkremental, karena memungkinkan pengiriman fitur bertahap dalam sprint pendek disertai umpan balik berkala dari pemangku kepentingan",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Big Bang model, karena tidak memerlukan perencanaan, pengujian, maupun dokumentasi kebutuhan sama sekali",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Waterfall murni, karena pengguna baru perlu melihat perangkat lunak setelah seluruh kode selesai 100%",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "V-Model kaku, karena mengunci spesifikasi sejak awal dan melarang revisi desain sebelum uji penerimaan akhir",
+          "weight": 0
+        }
+      ],
+      "explanation": "Ketika persyaratan belum sepenuhnya stabil dan membutuhkan validasi cepat dari pengguna, pendekatan Agile/Scrum jauh lebih adaptif karena memecah pekerjaan ke dalam iterasi pendek (sprint) yang menghasilkan increment siap uji dan menerima umpan balik secara rutin. Sebaliknya, Waterfall dan V-Model kaku lebih cocok untuk sistem dengan spesifikasi yang sudah sangat stabil dan terdefinisi lengkap sejak awal.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-020",
+      "topic": "Rekayasa Perangkat Lunak",
+      "subtopic": "Desain REST API dan sifat idempotency",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam perancangan RESTful HTTP API, sebuah operasi dikatakan idempotent apabila pemanggilan berulang dengan permintaan yang sama menghasilkan keadaan sumber daya (resource state) yang sama di server seperti pemanggilan sekali. Berdasarkan spesifikasi HTTP (RFC 9110), kelompok metode HTTP yang bersifat idempotent adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "`POST`, `PUT`, dan `PATCH`",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`GET`, `POST`, dan `DELETE`",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "`GET`, `PUT`, dan `DELETE`",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "`POST` dan `CONNECT`",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "`PATCH` dan `POST`",
+          "weight": 0
+        }
+      ],
+      "explanation": "Menurut RFC 9110, metode `GET`, `HEAD`, `OPTIONS`, `PUT`, dan `DELETE` didefinisikan bersifat idempotent: mengganti sumber daya dengan `PUT` atau menghapusnya dengan `DELETE` berkali-kali menghasilkan status akhir server yang sama. Sebaliknya, `POST` tidak idempotent karena tiap pemanggilan umumnya membuat sumber daya baru (sehingga perlu idempotency key untuk mencegah duplikasi transaksi saat retry), dan `PATCH` tidak dijamin idempotent secara umum (misalnya operasi penambahan saldo).",
+      "status": "published"
+    },
+    {
+      "id": "SKB-021",
+      "topic": "Rekayasa Perangkat Lunak",
+      "subtopic": "Tingkatan pengujian perangkat lunak",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Setelah seorang pengembang memperbaiki bug pada modul perhitungan tunjangan, seluruh rangkaian pengujian otomatis lama dijalankan kembali untuk memastikan perbaikan tersebut tidak merusak fitur penggajian lain yang sebelumnya sudah berjalan normal. Jenis pengujian ini disebut ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Regression testing",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Load testing",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Penetration testing",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Usability testing",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Chaos testing",
+          "weight": 0
+        }
+      ],
+      "explanation": "Regression testing (pengujian regresi) bertujuan memverifikasi bahwa perubahan kode—baik penambahan fitur, refaktorisasi, maupun perbaikan bug—tidak menimbulkan kerusakan baru pada fungsionalitas yang sudah berjalan sebelumnya. Pengujian ini lazim diotomatisasi dalam pipeline CI agar umpan balik cepat diperoleh di setiap commit. Load testing menguji kapasitas beban, penetration testing menguji keamanan, usability testing menguji kemudahan pakai, dan chaos testing menguji ketahanan terhadap kegagalan infrastruktur.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-022",
+      "topic": "Rekayasa Perangkat Lunak",
+      "subtopic": "Manajemen versi Git dan strategi branching",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Seorang pengembang bekerja di cabang fitur pribadi `feat/export-csv` yang belum dibagikan ke pengembang lain, lalu ingin memperbarui cabangnya agar berbasis pada commit terbaru `main` dengan riwayat commit yang linear tanpa merge commit tambahan. Namun, aturan penting yang harus dipatuhi saat menjalankan `git rebase` adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "`git rebase` selalu menghapus seluruh berkas lokal yang belum di-commit tanpa peringatan",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "`git rebase` tidak pernah menimbulkan merge conflict meski baris kode yang sama diubah",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "`git rebase` hanya dapat dijalankan pada cabang `main` yang sudah di-push ke remote",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "`git rebase` otomatis melakukan deployment ke server produksi setelah selesai",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "hindari melakukan `git rebase` pada commit yang sudah dipublikasikan dan digunakan bersama di cabang shared (seperti `main`), karena rebase menulis ulang hash commit (rewriting history)",
+          "weight": 5
+        }
+      ],
+      "explanation": "`git rebase` menerapkan ulang commit dari cabang fitur di atas titik dasar baru sehingga menghasilkan hash commit baru dan riwayat yang linear. Hal ini aman dilakukan pada cabang lokal atau cabang fitur pribadi, tetapi berbahaya jika dilakukan pada cabang publik/bersama seperti `main` karena mengubah riwayat yang sudah ditarik rekan tim lain dan menyebabkan divergensi repositori. Konflik tetap dapat terjadi selama rebase dan diselesaikan per commit.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-023",
+      "topic": "Rekayasa Perangkat Lunak",
+      "subtopic": "CI/CD dan strategi rilis aman",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam praktik Continuous Delivery untuk aplikasi layanan publik bertrafik tinggi, tim DevOps merilis versi baru ke 5% pengguna terlebih dahulu sambil memantau tingkat galat (error rate) dan latensi sebelum menaikkan trafik bertahap ke 25%, 50%, hingga 100%. Strategi rilis ini dikenal sebagai ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Recreate deployment",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Shadow database migration",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Big-bang cutover",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Canary release",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Cold standby failover",
+          "weight": 0
+        }
+      ],
+      "explanation": "Canary release mengarahkan sebagian kecil trafik produksi (misalnya 1–5%) ke versi aplikasi baru untuk memvalidasi stabilitas, performa, dan perilaku nyata di lingkungan produksi dengan radius dampak (blast radius) minimal. Jika metrik kesehatan normal, porsi trafik dinaikkan bertahap hingga 100%, dan jika muncul anomali trafik segera dikembalikan ke versi stabil. Berbeda dengan recreate yang mematikan seluruh versi lama terlebih dahulu (menimbulkan downtime) atau big-bang cutover yang memindahkan 100% trafik sekaligus.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-024",
+      "topic": "Rekayasa Perangkat Lunak",
+      "subtopic": "Observability pada arsitektur mikroservis",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Pada arsitektur mikroservis yang melibatkan API Gateway, layanan autentikasi, layanan berkas, dan layanan notifikasi, pengguna melaporkan latensi 8 detik pada satu jenis permintaan tertentu. Untuk menelusuri secara tepat layanan mana dan kueri mana yang menjadi bottleneck di sepanjang satu siklus permintaan lintas layanan, pilar observability yang paling krusial adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "penggunaan log teks polos lokal di masing-masing server tanpa pengenal permintaan bersama",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "distributed tracing dengan propagasi trace ID / span lintas layanan (misalnya standar OpenTelemetry)",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "pemantauan rata-rata penggunaan CPU harian secara agregat pada mesin virtual",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "pemeriksaan kode sumber secara manual tanpa data telemetri waktu nyata",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "penonaktifan sementara layanan notifikasi agar metrik latensi turun secara artifisial",
+          "weight": 0
+        }
+      ],
+      "explanation": "Tiga pilar utama observability adalah metrics, logs, dan traces. Pada sistem terdistribusi/mikroservis, distributed tracing melacak perjalanan satu permintaan dari hulu ke hilir menggunakan trace ID dan memecahnya menjadi span berdurasi untuk tiap panggilan RPC/HTTP dan kueri basis data, sehingga titik leher botol (bottleneck) langsung terlihat. Metrik agregat CPU harian atau log lokal tanpa korelasi trace ID sulit mengaitkan satu permintaan lambat lintas banyak layanan.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-025",
+      "topic": "Tata Kelola TI & SPBE",
+      "subtopic": "Konsep dasar Perpres No. 95 Tahun 2018 tentang SPBE",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Berdasarkan Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik (SPBE), prinsip keterpaduan dalam penyelenggaraan SPBE terutama diarahkan untuk ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "mewajibkan setiap dinas dan kementerian membangun pusat data fisik dan aplikasi yang terpisah secara eksklusif",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "menghapus seluruh standar interoperabilitas agar setiap instansi bebas memilih format data tertutup",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "mengintegrasikan sumber daya, proses bisnis, data, infrastruktur, dan layanan SPBE antarinstansi guna menghindari duplikasi serta meningkatkan efisiensi layanan publik",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "mengalihkan seluruh pengambilan keputusan kebijakan publik sepenuhnya kepada vendor swasta",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "membatasi akses layanan digital pemerintah hanya untuk keperluan internal birokrasi",
+          "weight": 0
+        }
+      ],
+      "explanation": "Perpres No. 95 Tahun 2018 menempatkan keterpaduan (integration) sebagai salah satu prinsip utama SPBE agar instansi pusat dan pemerintah daerah berbagi pakai sumber daya—seperti Pusat Data Nasional, Jaringan Intra Pemerintah, dan Aplikasi Umum—serta mengintegrasikan proses bisnis dan data. Tujuannya adalah mencegah silo dan duplikasi anggaran TIK sekaligus mewujudkan tata kelola pemerintahan yang bersih, efektif, transparan, dan akuntabel.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-026",
+      "topic": "Tata Kelola TI & SPBE",
+      "subtopic": "Domain Arsitektur SPBE",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam kerangka Arsitektur SPBE sesuai Perpres Nomor 95 Tahun 2018, terdapat enam domain arsitektur yang saling terhubung untuk menyelaraskan strategi pemerintahan dengan teknologi. Keenam domain tersebut meliputi ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Proses Bisnis, Data dan Informasi, Infrastruktur SPBE, Aplikasi SPBE, Keamanan SPBE, dan Layanan SPBE",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Perangkat Keras, Perangkat Lunak, Jaringan Lokal, Pengadaan Barang, Anggaran, dan Kehumasan",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Proses Bisnis, Media Sosial, Pusat Data, Pengarsipan Fisik, Audit Keuangan, dan Layanan Call Center",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Data Terbuka, Kecerdasan Buatan, Komputasi Awan, Blockchain, Keamanan Siber, dan Aplikasi Mobile",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Tata Kelola, Pengadaan, Sumber Daya Manusia, Pemeliharaan Gedung, Jaringan, dan Keamanan Fisik",
+          "weight": 0
+        }
+      ],
+      "explanation": "Sesuai Pasal 7 ayat (3) Perpres No. 95 Tahun 2018, Arsitektur SPBE memuat enam domain utama: (1) Proses Bisnis, (2) Data dan Informasi, (3) Infrastruktur SPBE, (4) Aplikasi SPBE, (5) Keamanan SPBE, dan (6) Layanan SPBE. Keenam domain ini dirancang berjenjang dan saling terkait agar setiap pembangunan aplikasi dan infrastruktur selalu berlandaskan kebutuhan proses bisnis serta layanan publik yang aman.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-027",
+      "topic": "Tata Kelola TI & SPBE",
+      "subtopic": "Manajemen risiko TI dan perlakuan risiko",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Hasil asesmen risiko TI pada sebuah instansi menunjukkan bahwa server aplikasi perizinan memiliki kerentanan tinggi terhadap serangan DDoS yang berpotensi melumpuhkan layanan publik. Instansi memutuskan memasang layanan mitigasi DDoS terkelola, rate limiting, serta WAF untuk menurunkan probabilitas dan dampak serangan ke tingkat yang dapat diterima. Opsi perlakuan risiko (risk treatment) yang dilakukan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Risk avoidance (menghindari risiko dengan menghentikan layanan perizinan digital)",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Risk acceptance (menerima risiko tanpa menerapkan kontrol tambahan apa pun)",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Risk ignorance (mengabaikan temuan risiko dari daftar risiko organisasi)",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Risk termination (menghapus aset server tanpa pengganti)",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Risk mitigation / risk reduction (mengurangi kemungkinan dan/atau dampak risiko melalui penerapan kontrol keamanan)",
+          "weight": 5
+        }
+      ],
+      "explanation": "Dalam standar manajemen risiko TI (seperti ISO 31000 dan PermenPANRB tentang Manajemen Risiko SPBE), penerapan kontrol teknis seperti mitigasi DDoS, rate limiting, dan WAF termasuk perlakuan risk mitigation (pengurangan risiko) karena menurunkan tingkat kemungkinan kejadian maupun keparahan dampaknya. Risk avoidance berarti menghentikan aktivitas sumber risiko, risk transfer/sharing mengalihkan sebagian konsekuensi (misalnya asuransi), dan risk acceptance menerima risiko yang berada dalam batas toleransi tanpa kontrol baru.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-028",
+      "topic": "Tata Kelola TI & SPBE",
+      "subtopic": "Pelindungan Data Pribadi (UU No. 27 Tahun 2022)",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Sebuah instansi pemerintah bertindak sebagai Pengendali Data Pribadi mengalami insiden kebocoran basis data kependudukan akibat akses tidak sah. Berdasarkan Pasal 46 Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP), kewajiban notifikasi tertulis yang harus dipenuhi Pengendali Data Pribadi kepada Subjek Data Pribadi dan lembaga penyelenggara PDP paling lambat adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 × 24 jam sejak insiden kebocoran pertama kali terjadi di server",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "7 × 24 jam setelah audit forensik selesai sepenuhnya",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "3 × 24 jam sejak kegagalan pelindungan Data Pribadi diketahui, memuat data yang terungkap, kapan dan bagaimana terungkap, serta upaya penanganan dan pemulihan",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "14 hari kerja hanya kepada lembaga pengawas tanpa kewajiban memberi tahu Subjek Data Pribadi",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "30 hari kalender dalam laporan tahunan kinerja instansi",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pasal 46 ayat (1) dan (2) UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi mewajibkan Pengendali Data Pribadi menyampaikan pemberitahuan secara tertulis paling lambat 3 × 24 jam kepada Subjek Data Pribadi dan lembaga penyelenggara PDP apabila terjadi kegagalan pelindungan data pribadi. Pemberitahuan tersebut minimal memuat Data Pribadi yang terungkap, kapan dan bagaimana data terungkap, serta upaya penanganan dan pemulihan yang dilakukan oleh Pengendali Data Pribadi.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-029",
+      "topic": "Tata Kelola TI & SPBE",
+      "subtopic": "Disaster Recovery — RPO dan RTO",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam dokumen Disaster Recovery Plan (DRP) sebuah sistem layanan kependudukan ditetapkan target `RPO = 15 menit` dan `RTO = 2 jam`. Makna teknis yang tepat dari kedua parameter tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "sistem harus pulih dalam 15 menit, sedangkan cadangan data cukup dilakukan setiap 2 jam sekali",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "aplikasi hanya boleh beroperasi 2 jam per hari dan dicadangkan selama 15 menit",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "RPO mengukur durasi waktu henti maksimum aplikasi, sedangkan RTO mengukur kapasitas penyimpanan cadangan",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "batas maksimum kehilangan data yang dapat ditoleransi adalah transaksi dalam 15 menit terakhir sebelum gangguan, dan layanan harus kembali beroperasi paling lama 2 jam setelah gangguan terjadi",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "RPO dan RTO keduanya menyatakan waktu tunda replikasi jaringan antar-data center dalam satuan menit",
+          "weight": 0
+        }
+      ],
+      "explanation": "Recovery Point Objective (RPO) menentukan seberapa besar kehilangan data maksimum yang dapat ditoleransi (diukur mundur dalam waktu dari titik insiden ke titik cadangan/replikasi terakhir), sehingga `RPO = 15 menit` menuntut frekuensi backup atau replikasi minimal setiap 15 menit. Sementara itu, Recovery Time Objective (RTO) menentukan durasi maksimum waktu henti (downtime) yang ditoleransi hingga layanan pulih dan dapat digunakan kembali (`RTO = 2 jam`). Opsi A terbalik antara pengertian RPO dan RTO.",
+      "status": "published"
+    },
+    {
+      "id": "SKB-030",
+      "topic": "Tata Kelola TI & SPBE",
+      "subtopic": "Audit TIK dalam penyelenggaraan SPBE",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Berdasarkan Perpres Nomor 95 Tahun 2018 tentang SPBE, pelaksanaan Audit Teknologi Informasi dan Komunikasi (Audit TIK) pada instansi pusat dan pemerintah daerah mencakup tiga ruang lingkup utama yang wajib dievaluasi kesesuaian standar dan kelaikannya, yaitu ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "audit pengadaan perangkat keras, audit anggaran perjalanan dinas, dan audit kepuasan pegawai",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "audit infrastruktur SPBE, audit aplikasi SPBE, dan audit keamanan SPBE",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "audit tata ruang kantor, audit jaringan sosial media, dan audit lisensi sistem operasi pribadi",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "audit kode sumber terbuka saja tanpa mengevaluasi infrastruktur dan keamanan operasional",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "audit keuangan berbasis kas, audit kepegawaian, dan audit aset kendaraan dinas",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pasal 55 Perpres No. 95 Tahun 2018 menetapkan bahwa Audit TIK terdiri atas tiga ruang lingkup: audit infrastruktur SPBE, audit aplikasi SPBE, dan audit keamanan SPBE. Audit TIK dilaksanakan secara berkala (minimal satu kali setiap dua tahun untuk instansi pusat/daerah, dan setiap tahun untuk infrastruktur/aplikasi nasional) guna memastikan penerapan tata kelola, fungsionalitas, kinerja, serta standar keamanan TIK berjalan sesuai ketentuan.",
+      "status": "published"
+    }
+  ]
+}

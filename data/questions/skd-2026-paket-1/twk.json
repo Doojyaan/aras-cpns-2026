@@ -1,0 +1,1145 @@
+{
+  "section": "TWK",
+  "questions": [
+    {
+      "id": "TWK-001",
+      "topic": "Nasionalisme",
+      "subtopic": "Makna historis Sumpah Pemuda",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Kongres Pemuda II yang diselenggarakan di Batavia pada 27–28 Oktober 1928 menghasilkan ikrar Sumpah Pemuda. Makna strategis utama dari ikrar tersebut bagi pertumbuhan nasionalisme Indonesia adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menghapuskan seluruh kebudayaan dan bahasa daerah agar tercipta keseragaman identitas",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "membentuk kekuatan bersenjata terpadu untuk melancarkan perlawanan fisik serentak",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "menyatukan kesadaran kebangsaan yang melampaui sekat kesukuan, kedaerahan, dan agama",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "memperoleh pengakuan kedaulatan diplomatik dari pemerintah kolonial Belanda",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menggantikan peran seluruh organisasi pergerakan menjadi satu partai politik tunggal",
+          "weight": 0
+        }
+      ],
+      "explanation": "Ikrar Sumpah Pemuda (satu tanah air, satu bangsa, dan menjunjung bahasa persatuan bahasa Indonesia) menjadi tonggak kristalisasi nasionalisme modern yang menyatukan berbagai organisasi kepemudaan daerah dalam satu identitas kebangsaan. Opsi A keliru karena Sumpah Pemuda tidak menghapus budaya dan bahasa daerah, melainkan menjadikan bahasa Indonesia sebagai bahasa persatuan. Opsi B, D, dan E tidak sesuai dengan fakta sejarah karena Kongres Pemuda II berfokus pada konsolidasi kesadaran nasional secara kultural dan politis, bukan pembentukan militer atau pengakuan kedaulatan Belanda.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-002",
+      "topic": "Nasionalisme",
+      "subtopic": "Sikap nasionalisme ASN di era digital",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Raka adalah seorang ASN pengelola komunikasi publik di sebuah pemerintah daerah. Menjelang peringatan hari besar nasional, beredar unggahan viral bermuatan disinformasi yang mengadu domba warga antardaerah dan menyudutkan kebijakan pemerintah pusat. Tindakan yang paling mencerminkan sikap nasionalisme ASN dalam menghadapi situasi tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "melakukan verifikasi fakta, menyusun klarifikasi berbasis data resmi, dan menyebarkan pesan persatuan secara tenang",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "membalas komentar warganet dengan nada tegas di akun pribadi agar penyebar kabar bohong merasa jera",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "membiarkan unggahan tersebut berlalu karena masyarakat dianggap sudah mampu menyaring informasi sendiri",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "menutup sementara seluruh kanal media sosial instansi agar tidak menjadi sasaran perdebatan publik",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "meneruskan tautan unggahan tersebut ke berbagai grup percakapan agar publik ikut menilai kebenarannya",
+          "weight": 0
+        }
+      ],
+      "explanation": "Nasionalisme ASN di era digital diwujudkan dengan menjaga persatuan bangsa melalui literasi informasi, klarifikasi berbasis data terverifikasi, dan komunikasi publik yang menenangkan. Opsi B dan E justru berisiko memperluas polarisasi serta menyebarkan disinformasi lebih luas. Opsi C dan D mencerminkan sikap pasif yang tidak menyelesaikan ancaman terhadap kohesi sosial.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-003",
+      "topic": "Nasionalisme",
+      "subtopic": "Nasionalisme inklusif versus chauvinisme",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Nasionalisme Indonesia yang berakar pada Pancasila bersifat terbuka dan menjunjung tinggi kemanusiaan, sehingga berbeda secara mendasar dengan paham chauvinisme. Ciri utama yang membedakan nasionalisme Indonesia dari chauvinisme adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak segala bentuk kerja sama internasional demi menjaga kemurnian budaya nasional",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "menempatkan kepentingan kelompok etnis mayoritas di atas kepentingan golongan lain",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "mengutamakan perluasan pengaruh politik ke negara tetangga untuk menunjukkan kekuatan bangsa",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "mencintai tanah air dan bangsa sendiri sekaligus menghormati kedaulatan serta martabat bangsa lain",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "melepaskan jati diri nasional agar dapat berbaur sepenuhnya dalam tatanan masyarakat global",
+          "weight": 0
+        }
+      ],
+      "explanation": "Nasionalisme Indonesia selaras dengan Sila Kedua dan Ketiga Pancasila serta Pembukaan UUD NRI 1945 yang menghormati kemerdekaan dan martabat segala bangsa. Sebaliknya, chauvinisme merupakan cinta tanah air yang berlebihan hingga menganggap bangsa sendiri paling unggul dan merendahkan bangsa lain (tercermin pada opsi A, B, dan C). Opsi E juga keliru karena menggambarkan kosmopolitanisme ekstrem yang menanggalkan identitas nasional.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-004",
+      "topic": "Nasionalisme",
+      "subtopic": "Kebangkitan Nasional dan organisasi modern",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Berdirinya organisasi Budi Utomo pada 20 Mei 1908 di gedung STOVIA Batavia diperingati sebagai Hari Kebangkitan Nasional. Alasan utama peristiwa tersebut dijadikan tonggak kebangkitan nasional adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Budi Utomo langsung menuntut kemerdekaan penuh Indonesia sejak kongres pertamanya",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "menandai pergeseran strategi perjuangan dari perlawanan fisik kedaerahan menuju organisasi modern",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "keanggotaannya sejak awal telah mencakup seluruh wilayah Nusantara tanpa batas daerah",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "berhasil memaksa pemerintah kolonial membubarkan sistem tanam paksa di Jawa",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "merupakan organisasi politik pertama yang menerbitkan surat kabar berbahasa Melayu",
+          "weight": 0
+        }
+      ],
+      "explanation": "Budi Utomo menjadi penanda awal era pergerakan nasional karena memperkenalkan pola perjuangan melalui organisasi modern yang terstruktur di bidang pendidikan dan kebudayaan, menggantikan pola perlawanan fisik yang bersifat sporadis dan kedaerahan. Opsi A dan C keliru karena pada awalnya Budi Utomo berfokus pada kemajuan sosial-budaya masyarakat Jawa dan Madura, bukan tuntutan politik kemerdekaan penuh. Opsi D tidak tepat karena sistem tanam paksa telah berakhir pada 1870, jauh sebelum 1908.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-005",
+      "topic": "Nasionalisme",
+      "subtopic": "Nasionalisme ekonomi dan P3DN",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam penyusunan spesifikasi pengadaan peralatan kantor di sebuah kementerian, Pejabat Pembuat Komitmen (PPK) dihadapkan pada pilihan antara produk impor bermerek terkenal dan produk dalam negeri yang telah memenuhi standar mutu serta memiliki nilai Tingkat Komponen Dalam Negeri (TKDN) tinggi. Keputusan yang paling tepat sebagai wujud nasionalisme ekonomi adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "memilih produk impor karena citra merek global selalu menjamin daya tahan lebih lama",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "membagi anggaran secara merata antara produk impor dan produk lokal tanpa melihat spesifikasi",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "menunda pengadaan hingga produsen lokal menyamai harga terendah pasar internasional",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "membeli produk dalam negeri meskipun tidak memenuhi standar mutu keselamatan kerja",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "memprioritaskan produk dalam negeri yang memenuhi spesifikasi teknis dan ketentuan TKDN untuk memperkuat industri nasional",
+          "weight": 5
+        }
+      ],
+      "explanation": "Program Peningkatan Penggunaan Produk Dalam Negeri (P3DN) mewajibkan instansi pemerintah memprioritaskan produk dalam negeri yang memenuhi standar kualitas dan ketentuan TKDN guna menggerakkan perekonomian serta kemandirian industri nasional. Opsi A bertentangan dengan semangat kemandirian ekonomi, sedangkan opsi D keliru karena mengabaikan standar mutu dan keselamatan. Opsi B dan C tidak sesuai dengan prinsip pengadaan yang efektif, akuntabel, dan berpihak pada industri nasional.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-006",
+      "topic": "Nasionalisme",
+      "subtopic": "Dampak Politik Etis terhadap kesadaran nasional",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Kebijakan Politik Etis yang digulirkan pemerintah kolonial Belanda pada awal abad ke-20 melalui program irigasi, emigrasi, dan edukasi pada dasarnya bertujuan memenuhi kepentingan ekonomi kolonial. Namun, dalam sejarah pergerakan Indonesia, kebijakan tersebut justru menimbulkan efek bumerang bagi kolonialisme karena ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "melahirkan golongan terpelajar bumiputera yang kritis terhadap penindasan dan memelopori organisasi pergerakan nasional",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "mengalihkan seluruh kepemilikan perkebunan swasta Eropa kepada petani pribumi di luar Jawa",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "menghapuskan seluruh pajak tanah sehingga pemerintah kolonial mengalami kebangkrutan fiskal",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "memberikan hak pilih yang setara bagi seluruh rakyat Hindia Belanda dalam parlemen di Den Haag",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menjadikan bahasa daerah sebagai bahasa resmi pemerintahan kolonial di seluruh karesidenan",
+          "weight": 0
+        }
+      ],
+      "explanation": "Meskipun program edukasi Politik Etis awalnya dimaksudkan untuk mencetak tenaga administrasi murah bagi pemerintah dan perusahaan kolonial, akses pendidikan Barat justru melahirkan kaum cendekiawan bumiputera yang menyadari ketimpangan kolonial dan menggerakkan kesadaran kebangsaan modern. Opsi B, C, D, dan E tidak sesuai dengan realitas kebijakan kolonial Belanda, sebab irigasi tetap menguntungkan perkebunan besar Eropa dan hak politik warga pribumi tetap sangat dibatasi.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-007",
+      "topic": "Integritas",
+      "subtopic": "Pelaporan gratifikasi menurut UU Tipikor",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Seorang pegawai negeri menerima bingkisan bernilai cukup besar dari rekanan kerja yang berhubungan dengan jabatannya saat ia tidak berada di kantor sehingga tidak sempat menolak secara langsung. Berdasarkan ketentuan UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001, agar penerimaan gratifikasi tersebut tidak dianggap sebagai tindak pidana suap, pegawai yang bersangkutan wajib melaporkannya kepada KPK paling lambat ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "7 hari kalender sejak bingkisan diterima",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "14 hari kerja sejak bingkisan diterima",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "21 hari kalender sejak bingkisan diterima",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "30 hari kerja sejak tanggal gratifikasi diterima",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "60 hari kerja sejak akhir tahun anggaran berjalan",
+          "weight": 0
+        }
+      ],
+      "explanation": "Berdasarkan Pasal 12C ayat (1) dan (2) UU Nomor 20 Tahun 2001 tentang Perubahan atas UU Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi, ancaman pidana gratifikasi yang dianggap suap tidak berlaku apabila penerima melaporkan gratifikasi yang diterimanya kepada KPK paling lambat 30 hari kerja terhitung sejak tanggal gratifikasi tersebut diterima. Opsi A, B, C, dan E menyebutkan tenggat waktu yang tidak sesuai dengan ketentuan undang-undang.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-008",
+      "topic": "Integritas",
+      "subtopic": "Penolakan pungutan liar dalam pelayanan publik",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dina bertugas di loket pelayanan perizinan berusaha. Setelah ia membantu menyelesaikan berkas seorang pemohon sesuai standar waktu layanan, pemohon tersebut menyodorkan amplop berisi uang sebagai tanda terima kasih. Sikap yang paling mencerminkan integritas ASN adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menerima amplop tersebut lalu memasukkannya ke kas sosial kantor agar tidak dinikmati sendiri",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "menolak pemberian tersebut secara sopan dan tegas sembari menjelaskan bahwa pelayanan diberikan tanpa biaya tambahan",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "menerima uang tersebut karena pemohon memberikannya secara sukarela tanpa paksaan",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "meminta pemohon menyerahkan amplop di luar area kantor agar tidak terekam kamera pengawas",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menyarankan pemohon mengganti uang tunai dengan voucer belanja agar tidak melanggar aturan",
+          "weight": 0
+        }
+      ],
+      "explanation": "Integritas dalam pelayanan publik menuntut ASN menolak segala bentuk imbalan di luar ketentuan resmi karena pemberian yang berhubungan dengan jabatan merupakan gratifikasi terlarang yang merusak objektivitas layanan. Opsi A dan C tetap melanggar prinsip integritas meskipun tidak dinikmati pribadi atau diberikan sukarela. Opsi D dan E justru menunjukkan upaya penyamaran pelanggaran etik dan hukum.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-009",
+      "topic": "Integritas",
+      "subtopic": "Pengelolaan benturan kepentingan",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Bima ditunjuk sebagai anggota kelompok kerja pemilihan penyedia barang dan jasa di instansinya. Saat tahapan pembukaan dokumen penawaran, ia menyadari bahwa direktur salah satu perusahaan peserta tender merupakan adik iparnya sendiri. Langkah yang paling mencerminkan integritas profesional Bima adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "tetap bertahan di tim evaluasi dan menilai seluruh peserta secara biasa tanpa memberi tahu siapa pun",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "langsung menggugurkan perusahaan adik iparnya agar terhindar dari tudingan pilih kasih",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "memberikan saran teknis secara informal kepada adik iparnya agar dokumennya lebih kompetitif",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "meminta rekan satu tim untuk mengambil alih penilaian perusahaan tersebut tanpa catatan resmi",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "melaporkan potensi benturan kepentingan secara tertulis kepada pimpinan dan mengundurkan diri dari tim evaluasi paket tersebut",
+          "weight": 5
+        }
+      ],
+      "explanation": "Prinsip transparansi dan pencegahan benturan kepentingan (conflict of interest) mengharuskan pejabat publik mendeklarasikan hubungan afiliasi secara terbuka dan menarik diri dari proses pengambilan keputusan agar integritas tender tetap terjaga. Opsi A dan D menyembunyikan potensi konflik yang dapat memicu sengketa hukum di kemudian hari. Opsi B bersikap tidak adil secara sepihak, sedangkan opsi C merupakan pelanggaran berat terhadap prinsip persaingan sehat.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-010",
+      "topic": "Integritas",
+      "subtopic": "Konsistensi moral dan nilai Akuntabel ASN",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Dalam ekosistem birokrasi modern, integritas tidak cukup dimaknai sekadar kepatuhan administratif saat ada pemeriksaan inspektorat. Makna paling esensial dari integritas ASN sebagai wujud nilai dasar Akuntabel adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "kemampuan menyesuaikan standar etika kerja dengan kebiasaan informal yang berlaku di unit kerja",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "kepatuhan mutlak terhadap seluruh perintah lisan atasan demi menjaga keharmonisan hierarki",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "keselarasan antara pikiran, ucapan, dan tindakan yang konsisten menjunjung kejujuran serta kepentingan publik meskipun tanpa pengawasan",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "kecakapan menyusun dokumen pertanggungjawaban yang rapi agar seluruh kegiatan lolos audit formal",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "kesediaan menutupi kekeliruan internal instansi agar kepercayaan masyarakat tidak menurun",
+          "weight": 0
+        }
+      ],
+      "explanation": "Inti integritas adalah keutuhan dan konsistensi moral—kesesuaian antara niat, perkataan, dan perbuatan dalam menjalankan amanah publik, baik saat diawasi maupun tidak. Opsi A, B, dan E berpotensi melanggengkan penyimpangan atas nama budaya lokal, loyalitas buta, atau citra semu. Opsi D hanya menekankan kepatuhan formalitas dokumen tanpa menyentuh substansi kejujuran.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-011",
+      "topic": "Integritas",
+      "subtopic": "Penolakan manipulasi laporan keuangan",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Menjelang penutupan tahun anggaran, atasan langsung meminta Sinta selaku staf perbendaharaan untuk memajukan tanggal kuitansi kegiatan yang belum terlaksana agar serapan anggaran unit kerja terlihat mencapai target maksimal. Tindakan yang seharusnya dilakukan Sinta adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak mengubah tanggal bukti transaksi secara santun, menjelaskan aturan pertanggungjawaban anggaran, dan melaporkan realisasi sesuai fakta",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "mengikuti perintah atasan sambil menyimpan pesan perintah tersebut sebagai bukti pembelaan diri",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "menyetujui permintaan tersebut dengan syarat kegiatan benar-benar dilaksanakan pada bulan pertama tahun berikutnya",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "menyerahkan pekerjaan penyusunan laporan kepada rekan lain agar tidak terlibat secara langsung",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menyebarkan permintaan atasan tersebut ke media sosial agar mendapat perhatian publik",
+          "weight": 0
+        }
+      ],
+      "explanation": "Memajukan tanggal kuitansi untuk kegiatan yang belum dilaksanakan merupakan bentuk pemalsuan dokumen pertanggungjawaban keuangan negara. Sikap berintegritas adalah menolak perintah yang melanggar hukum secara profesional dengan argumen regulatif dan tetap menyajikan laporan sesuai kondisi riil. Opsi B dan C tetap merupakan perbuatan melawan hukum, opsi D menghindar dari tanggung jawab, sedangkan opsi E tidak mengikuti saluran pengaduan internal yang semestinya.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-012",
+      "topic": "Integritas",
+      "subtopic": "Perbedaan suap dan pemerasan dalam UU Tipikor",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Dalam delik tindak pidana korupsi menurut UU Pemberantasan Tindak Pidana Korupsi, praktik suap (bribery) dan pemerasan dalam jabatan (extortion) sama-sama melibatkan penyerahan uang atau barang kepada penyelenggara negara. Perbedaan mendasar di antara keduanya terletak pada ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "nilai nominal uang yang diserahkan kepada penyelenggara negara",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "status kepegawaian penerima, apakah berstatus PNS atau pejabat politik",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "bentuk pemberian yang berupa uang tunai pada suap dan fasilitas pada pemerasan",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "adanya kesepakatan transaksional kedua belah pihak pada suap, sedangkan pada pemerasan terdapat paksaan sepihak dari penyelenggara negara",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "waktu penyerahan pemberian yang dilakukan sebelum layanan pada suap dan sesudah layanan pada pemerasan",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pada tindak pidana suap, terdapat kesepakatan kehendak (meeting of minds) antara pemberi dan penerima sehingga keduanya dapat dipidana. Sebaliknya, pada pemerasan dalam jabatan (Pasal 12 huruf e UU Tipikor), penyelenggara negara menyalahgunakan kekuasaannya untuk memaksa seseorang memberikan sesuatu atau membayar sesuatu yang tidak semestinya. Opsi A, B, C, dan E bukan unsur pembeda yuridis antara suap dan pemerasan.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-013",
+      "topic": "Bela Negara",
+      "subtopic": "Landasan konstitusional bela negara",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Ketentuan dalam UUD NRI Tahun 1945 yang secara eksplisit menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara tercantum dalam ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasal 27 ayat (1)",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Pasal 27 ayat (3)",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Pasal 28A",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Pasal 30 ayat (2)",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Pasal 31 ayat (1)",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pasal 27 ayat (3) UUD NRI Tahun 1945 berbunyi: 'Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.' Pasal 27 ayat (1) mengatur persamaan kedudukan dalam hukum dan pemerintahan, Pasal 28A tentang hak hidup, Pasal 30 ayat (2) tentang sistem pertahanan dan keamanan rakyat semesta, sedangkan Pasal 31 ayat (1) tentang hak memperoleh pendidikan.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-014",
+      "topic": "Bela Negara",
+      "subtopic": "Sistem Pertahanan dan Keamanan Rakyat Semesta",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Berdasarkan Pasal 30 ayat (2) UUD NRI Tahun 1945, usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta (Sishankamrata). Pembagian peran komponen dalam sistem tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "TNI sebagai kekuatan utama, sedangkan Polri dan rakyat sebagai kekuatan pendukung",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "rakyat sebagai kekuatan utama, sedangkan TNI dan Polri sebagai kekuatan cadangan",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "TNI, Polri, dan ASN sebagai kekuatan utama, sedangkan masyarakat sipil sebagai kekuatan tambahan",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Polri sebagai kekuatan utama keamanan luar negeri dan TNI sebagai kekuatan pendukung dalam negeri",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "TNI dan Polri sebagai kekuatan utama, serta rakyat sebagai kekuatan pendukung",
+          "weight": 5
+        }
+      ],
+      "explanation": "Pasal 30 ayat (2) UUD NRI Tahun 1945 menegaskan bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui Sishankamrata oleh Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung. Opsi A, B, C, dan D menyimpang dari rumusan eksplisit pasal konstitusi tersebut.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-015",
+      "topic": "Bela Negara",
+      "subtopic": "Implementasi bela negara ASN di bidang keamanan data",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Arif adalah analis sistem informasi di dinas kependudukan yang menemukan celah keamanan pada aplikasi layanan daring sehingga berpotensi membuka akses tidak sah terhadap data pribadi warga. Wujud nyata sikap bela negara sesuai profesinya dalam situasi tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "memublikasikan rincian celah keamanan tersebut di forum terbuka agar pengembang segera memperbaikinya",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "mendiamkan temuan tersebut karena urusan keamanan siber bukan merupakan tugas pokok divisinya",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "segera melaporkan kerentanan kepada tim keamanan informasi instansi dan membantu mitigasi sesuai prosedur tanpa membocorkan celah ke publik",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "mengunduh sebagian basis data warga ke perangkat pribadi sebagai salinan cadangan apabila terjadi peretasan",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "menunggu adanya laporan kehilangan data dari masyarakat sebelum mengambil langkah teknis",
+          "weight": 0
+        }
+      ],
+      "explanation": "Bela negara bagi ASN diwujudkan melalui pengabdian sesuai profesi untuk melindungi kepentingan dan kedaulatan negara, termasuk keamanan data warga. Melaporkan kerentanan secara bertanggung jawab kepada tim keamanan internal mencegah eksploitasi oleh pihak tidak berwenang. Opsi A dan D justru memperbesar risiko kebocoran data, sedangkan opsi B dan E menunjukkan sikap abai terhadap ancaman nirmiliter.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-016",
+      "topic": "Bela Negara",
+      "subtopic": "Lima nilai dasar Bela Negara",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Kepatuhan warga negara dalam membayar pajak tepat waktu, tertib berlalu lintas, serta ikut serta menggunakan hak pilih secara bertanggung jawab dalam pemilihan umum paling tepat mencerminkan nilai dasar Bela Negara berupa ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "sadar berbangsa dan bernegara",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "kemampuan awal bela negara secara fisik",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "kesetiaan terhadap tradisi lokal daerah asal",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "kemandirian ekonomi rumah tangga",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "kesiapsiagaan menghadapi operasi militer",
+          "weight": 0
+        }
+      ],
+      "explanation": "Salah satu dari lima nilai dasar Bela Negara adalah kesadaran berbangsa dan bernegara, yang tercermin melalui kepatuhan terhadap hukum dan peraturan negara, partisipasi aktif dalam kehidupan demokrasi, serta pemenuhan kewajiban warga negara seperti membayar pajak. Opsi B dan E berkaitan dengan kesiapan fisik atau militer, sedangkan opsi C dan D bukan bagian dari rumusan lima nilai dasar Bela Negara.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-017",
+      "topic": "Bela Negara",
+      "subtopic": "Penanganan ancaman nirmiliter",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Perkembangan teknologi global memunculkan berbagai ancaman nirmiliter seperti serangan siber terhadap infrastruktur vital, peredaran narkotika lintas negara, dan penyebaran ideologi ekstremis. Berdasarkan UU Nomor 3 Tahun 2002 tentang Pertahanan Negara, lembaga yang berperan sebagai unsur utama dalam menghadapi ancaman nirmiliter adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "TNI sebagai satu-satunya pelaksana di seluruh sektor kehidupan",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "organisasi kemasyarakatan di tingkat desa dan kelurahan",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Komponen Cadangan yang dimobilisasi secara permanen",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "lembaga pemerintah di luar bidang pertahanan sesuai dengan bentuk dan sifat ancamannya dengan dukungan unsur bangsa lain",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "perwakilan diplomatik Indonesia di luar negeri tanpa koordinasi dalam negeri",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pasal 7 ayat (3) UU Nomor 3 Tahun 2002 tentang Pertahanan Negara mengatur bahwa sistem pertahanan negara dalam menghadapi ancaman nonmiliter menempatkan lembaga pemerintah di luar bidang pertahanan sebagai unsur utama, sesuai dengan bentuk dan sifat ancaman yang dihadapi, dengan didukung oleh unsur-unsur lain dari kekuatan bangsa. Opsi A keliru karena TNI merupakan unsur utama untuk ancaman militer (Pasal 7 ayat 2), sedangkan opsi B, C, dan E tidak sesuai dengan kerangka regulasi pertahanan negara.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-018",
+      "topic": "Bela Negara",
+      "subtopic": "Pengelolaan Sumber Daya Nasional dan Komponen Cadangan",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Berdasarkan UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, dibentuk Komponen Cadangan (Komcad) untuk memperkuat Komponen Utama. Pernyataan yang tepat mengenai sifat keikutsertaan dan mekanisme pengerahan Komponen Cadangan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "bersifat wajib militer bagi seluruh warga negara berusia 18–35 tahun dan dikerahkan langsung oleh Panglima TNI",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "bersifat sukarela dan hanya dapat digunakan apabila dimobilisasi oleh Presiden dengan persetujuan DPR",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "khusus diperuntukkan bagi ASN dan dapat dikerahkan oleh Menteri Pertahanan kapan saja tanpa persetujuan DPR",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "bersifat permanen dengan status militer aktif penuh sehingga anggotanya harus melepas pekerjaan sipil",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "bertugas menggantikan peran Polri dalam menjaga ketertiban lalu lintas dan keamanan harian di perkotaan",
+          "weight": 0
+        }
+      ],
+      "explanation": "Menurut UU Nomor 23 Tahun 2019, pendaftaran Komponen Cadangan bersifat sukarela (bukan wajib militer) dan anggotanya kembali menjalankan profesi sipil setelah pelatihan dasar. Komcad hanya digunakan pada masa aktif melalui mobilisasi yang dinyatakan oleh Presiden dengan persetujuan DPR untuk memperbesar dan memperkuat Komponen Utama (TNI). Oleh karena itu, opsi A, C, D, dan E keliru.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-019",
+      "topic": "Pilar Negara",
+      "subtopic": "Sejarah perumusan dan pengesahan Pancasila",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Rumusan dasar negara yang dikenal sebagai Piagam Jakarta disepakati oleh Panitia Sembilan pada 22 Juni 1945. Selanjutnya, pengesahan Pancasila sebagai dasar negara yang tercantum dalam Pembukaan UUD 1945 secara resmi ditetapkan oleh ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "BPUPKI pada 1 Juni 1945",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Panitia Sembilan pada 22 Juni 1945",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "BPUPKI pada 16 Juli 1945",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "KNIP pada 29 Agustus 1945",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "PPKI pada 18 Agustus 1945",
+          "weight": 5
+        }
+      ],
+      "explanation": "Pancasila sebagai dasar negara disahkan secara konstitusional bersama Pembukaan UUD 1945 dalam sidang pertama Panitia Persiapan Kemerdekaan Indonesia (PPKI) pada tanggal 18 Agustus 1945. Tanggal 1 Juni 1945 adalah pidato Ir. Soekarno tentang Pancasila di sidang BPUPKI, 22 Juni 1945 adalah perumusan Piagam Jakarta oleh Panitia Sembilan, sedangkan KNIP baru dibentuk setelah kemerdekaan sebagai badan pembantu Presiden.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-020",
+      "topic": "Pilar Negara",
+      "subtopic": "Prinsip negara hukum dalam UUD NRI 1945",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Pasal 1 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa 'Negara Indonesia adalah negara hukum.' Konsekuensi utama dari prinsip tersebut terhadap penyelenggaraan pemerintahan oleh pejabat publik adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "pejabat eksekutif berwenang membatalkan putusan pengadilan apabila dianggap menghambat pembangunan",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "seluruh kebijakan pemerintah hanya perlu berlandaskan kesepakatan lisan pimpinan instansi",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "setiap tindakan pemerintahan harus memiliki dasar hukum yang jelas dan dapat diuji melalui peradilan yang independen",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "warga negara tidak dapat menggugat keputusan tata usaha negara yang merugikan haknya",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "kekuasaan negara dijalankan berdasarkan kekuasaan semata selama mendapat dukungan mayoritas",
+          "weight": 0
+        }
+      ],
+      "explanation": "Prinsip negara hukum (rechtsstaat) mengandung unsur supremasi hukum, asas legalitas dalam tindakan pemerintahan, perlindungan hak asasi manusia, serta peradilan yang bebas dan tidak memihak. Oleh karena itu, tindakan pejabat publik harus berdasar peraturan perundang-undangan dan dapat diuji di pengadilan (seperti PTUN). Opsi A, B, D, dan E justru mencerminkan negara kekuasaan (machtsstaat) yang bertentangan dengan Pasal 1 ayat (3) UUD NRI 1945.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-021",
+      "topic": "Pilar Negara",
+      "subtopic": "Lambang negara menurut UUD 1945 dan UU 24/2009",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Pasal 36A UUD NRI Tahun 1945 menetapkan Lambang Negara Indonesia ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. Berdasarkan UU Nomor 24 Tahun 2009, jumlah helai bulu pada burung Garuda Pancasila melambangkan tanggal Proklamasi Kemerdekaan 17 Agustus 1945, yaitu ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "17 helai pada masing-masing sayap, 8 helai pada ekor, 19 helai pada pangkal ekor, dan 45 helai pada leher",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "17 helai pada ekor, 8 helai pada masing-masing sayap, 19 helai pada leher, dan 45 helai pada pangkal ekor",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "17 helai pada leher, 8 helai pada pangkal ekor, 19 helai pada sayap, dan 45 helai pada ekor",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "17 helai pada masing-masing sayap, 19 helai pada ekor, 8 helai pada pangkal ekor, dan 45 helai pada leher",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "45 helai pada masing-masing sayap, 19 helai pada ekor, 8 helai pada pangkal ekor, dan 17 helai pada leher",
+          "weight": 0
+        }
+      ],
+      "explanation": "Sesuai Pasal 47 ayat (2) UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Garuda Pancasila memiliki 17 helai bulu pada masing-masing sayap (tanggal 17), 8 helai bulu pada ekor (bulan 8/Agustus), 19 helai bulu di bawah perisai atau pangkal ekor, dan 45 helai bulu di leher (tahun 1945). Opsi B, C, D, dan E menukar penempatan jumlah bulu tersebut sehingga tidak akurat.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-022",
+      "topic": "Pilar Negara",
+      "subtopic": "Batas perubahan UUD NRI 1945",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Majelis Permusyawaratan Rakyat (MPR) memiliki kewenangan mengubah dan menetapkan Undang-Undang Dasar sesuai prosedur yang diatur dalam Pasal 37 UUD NRI Tahun 1945. Meskipun demikian, Pasal 37 ayat (5) menetapkan batasan konstitusional yang mutlak, yaitu ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "masa jabatan Presiden tidak dapat dibahas dalam sidang MPR",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "jumlah kementerian negara tidak dapat ditambah ataupun dikurangi",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "ketentuan mengenai pemerintah daerah tidak boleh diamendemen lagi",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "usulan perubahan hanya boleh diajukan oleh Presiden dan Mahkamah Konstitusi",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pasal 37 ayat (5) UUD NRI Tahun 1945 hasil amendemen keempat secara tegas menyatakan: 'Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.' Ketentuan ini menjadi klausul abadi (eternity clause) untuk menjaga keutuhan NKRI. Opsi A, C, dan D tidak termasuk larangan dalam Pasal 37 ayat (5), sedangkan opsi E keliru karena usul perubahan diajukan oleh sekurang-kurangnya 1/3 dari jumlah anggota MPR (Pasal 37 ayat 1).",
+      "status": "published"
+    },
+    {
+      "id": "TWK-023",
+      "topic": "Pilar Negara",
+      "subtopic": "Kedudukan Pembukaan UUD NRI 1945 sebagai staatsfundamentalnorm",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Dalam teori hukum tata negara Indonesia, Pembukaan UUD NRI Tahun 1945 memiliki kedudukan lebih tinggi daripada pasal-pasalnya karena memuat Pancasila dan cita hukum bangsa sebagai pokok kaidah negara yang fundamental (staatsfundamentalnorm). Implikasi hukum dari kedudukan tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembukaan UUD 1945 dapat diubah melalui peraturan pemerintah pengganti undang-undang dalam keadaan genting",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "pasal-pasal dalam UUD 1945 boleh menyimpangi pokok pikiran Pembukaan apabila disetujui mayoritas DPR",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Pembukaan UUD 1945 hanya berfungsi sebagai pengantar historis tanpa daya ikat terhadap pembentukan undang-undang",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "pasal-pasal UUD 1945 dan seluruh peraturan di bawahnya harus bersumber pada pokok pikiran Pembukaan, serta Pembukaan tidak diubah karena mengubahnya berarti membubarkan negara proklamasi",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Mahkamah Agung berwenang membatalkan alinea Pembukaan UUD 1945 yang dinilai tidak relevan dengan perkembangan zaman",
+          "weight": 0
+        }
+      ],
+      "explanation": "Sebagai staatsfundamentalnorm, Pembukaan UUD NRI Tahun 1945 merupakan dasar filosofis dan yuridis bagi pasal-pasal UUD serta seluruh tata hukum Indonesia, sehingga setiap peraturan perundang-undangan tidak boleh bertentangan dengannya. Secara ketatanegaraan, perubahan terhadap Pembukaan berarti mengubah hakikat negara yang diproklamasikan pada 17 Agustus 1945. Opsi A, B, C, dan E bertentangan dengan hierarki norma dan prinsip konstitusionalisme Indonesia.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-024",
+      "topic": "Pilar Negara",
+      "subtopic": "Pengamalan Sila Keempat Pancasila",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Dalam rapat penentuan lokasi pembangunan balai warga di sebuah kelurahan, terjadi perbedaan pendapat yang cukup tajam antarwarga. Ketua rapat memberi kesempatan yang setara bagi setiap perwakilan untuk menyampaikan alasan, mendengarkan keberatan kelompok minoritas, hingga akhirnya dicapai mufakat yang dijalankan bersama secara bertanggung jawab. Praktik tersebut merupakan pengamalan utama dari ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sila Pertama Pancasila",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Sila Kedua Pancasila",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Sila Ketiga Pancasila",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Sila Kelima Pancasila",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Sila Keempat Pancasila",
+          "weight": 5
+        }
+      ],
+      "explanation": "Mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan bagi kepentingan bersama, tidak memaksakan kehendak kepada orang lain, serta melaksanakan hasil keputusan dengan itikad baik dan rasa tanggung jawab merupakan butir pengamalan Sila Keempat Pancasila ('Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan'). Sila lain memiliki penekanan berbeda: Sila Pertama pada ketuhanan dan toleransi beragama, Sila Kedua pada kemanusiaan, Sila Ketiga pada persatuan, dan Sila Kelima pada keadilan sosial.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-025",
+      "topic": "Pilar Negara",
+      "subtopic": "Bhinneka Tunggal Ika dan otonomi daerah dalam NKRI",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Semboyan Bhinneka Tunggal Ika yang diangkat dari Kitab Sutasoma karya Mpu Tantular diimplementasikan dalam penyelenggaraan negara kesatuan melalui kebijakan otonomi daerah dan pengakuan masyarakat hukum adat (Pasal 18 dan 18B UUD NRI 1945). Prinsip yang paling tepat dalam penerapan kebijakan tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "pemerintah daerah berwenang menetapkan kebijakan luar negeri dan pertahanan sendiri sesuai kearifan lokal",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "peraturan daerah dapat mengutamakan putra daerah dengan membatasi hak dasar warga negara dari provinsi lain",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "negara mengakui dan menghormati keberagaman serta kekhususan daerah sepanjang tetap selaras dengan prinsip NKRI dan hukum nasional",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "seluruh urusan pemerintahan wajib diseragamkan dari pusat tanpa memperhatikan kondisi sosial budaya daerah",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "masyarakat hukum adat terlepas sepenuhnya dari yurisdiksi peraturan perundang-undangan nasional",
+          "weight": 0
+        }
+      ],
+      "explanation": "Pasal 18B ayat (2) UUD NRI Tahun 1945 menyatakan bahwa negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat serta prinsip NKRI yang diatur dalam undang-undang. Opsi A keliru karena urusan luar negeri dan pertahanan merupakan urusan absolut pemerintah pusat, opsi B bersifat diskriminatif, opsi D mengabaikan asas desentralisasi, dan opsi E bertentangan dengan kesatuan sistem hukum nasional.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-026",
+      "topic": "Pilar Negara",
+      "subtopic": "Kewenangan Mahkamah Konstitusi dalam checks and balances",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Pasca-amendemen UUD NRI Tahun 1945, sistem ketatanegaraan Indonesia menerapkan mekanisme checks and balances dengan membentuk Mahkamah Konstitusi (MK). Berdasarkan Pasal 24C ayat (1) UUD NRI Tahun 1945, kewenangan yang menjadi ranah Mahkamah Konstitusi pada tingkat pertama dan terakhir yang putusannya bersifat final adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "menguji undang-undang terhadap Undang-Undang Dasar dan memutus perselisihan tentang hasil pemilihan umum",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "menguji peraturan pemerintah dan peraturan daerah terhadap undang-undang",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "mengadili perkara kasasi pidana dan perdata dari pengadilan tinggi di seluruh Indonesia",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "mengusulkan pengangkatan hakim agung dan menjaga kehormatan perilaku hakim",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "memeriksa pengelolaan dan tanggung jawab keuangan negara di kementerian dan lembaga",
+          "weight": 0
+        }
+      ],
+      "explanation": "Menurut Pasal 24C ayat (1) UUD NRI Tahun 1945, MK berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk: (1) menguji undang-undang terhadap UUD, (2) memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan UUD, (3) memutus pembubaran partai politik, dan (4) memutus perselisihan tentang hasil pemilu. Opsi B dan C merupakan kewenangan Mahkamah Agung (Pasal 24A ayat 1), opsi D kewenangan Komisi Yudisial (Pasal 24B ayat 1), dan opsi E kewenangan Badan Pemeriksa Keuangan (Pasal 23E).",
+      "status": "published"
+    },
+    {
+      "id": "TWK-027",
+      "topic": "Bahasa Indonesia",
+      "subtopic": "Penulisan kata baku dan kata depan sesuai EYD V",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Perhatikan kalimat berikut!\n'Analisis resiko terhadap praktek pelayanan publik di lakukan secara berkala di kantor kecamatan.'\nPerbaikan penulisan kata yang seluruhnya sesuai dengan kaidah EYD Edisi V dan KBBI adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Analisa risiko terhadap praktik pelayanan publik dilakukan secara berkala dikantor kecamatan.",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Analisis risiko terhadap praktik pelayanan publik dilakukan secara berkala di kantor kecamatan.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Analisis resiko terhadap praktik pelayanan publik dilakukan secara berkala di kantor kecamatan.",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Analisis risiko terhadap praktek pelayanan publik di lakukan secara berkala di kantor kecamatan.",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Analisa resiko terhadap praktik pelayanan publik dilakukan secara berkala di kantor kecamatan.",
+          "weight": 0
+        }
+      ],
+      "explanation": "Sesuai KBBI dan EYD Edisi V, bentuk kata baku yang tepat adalah 'analisis' (bukan 'analisa'), 'risiko' (bukan 'resiko'), dan 'praktik' (bukan 'praktek'). Selain itu, imbuhan pasif 'di-' pada 'dilakukan' ditulis serangkai, sedangkan kata depan penunjuk tempat 'di' pada 'di kantor' ditulis terpisah. Opsi A, C, D, dan E masing-masing masih memuat kesalahan kata tidak baku atau penulisan 'di'.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-028",
+      "topic": "Bahasa Indonesia",
+      "subtopic": "Kalimat efektif dan kehematan kata",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Manakah di antara kalimat berikut yang memenuhi syarat kalimat efektif (memiliki subjek-predikat jelas, hemat kata, dan logis)?",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Bagi seluruh peserta seleksi diwajibkan membawa kartu ujian asli saat registrasi.",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Para hadirin sekalian dimohon berdiri sejenak untuk menyanyikan lagu kebangsaan.",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Rapat koordinasi tersebut membahas agar supaya pelayanan perizinan semakin cepat.",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Kedua instansi itu saling bekerja sama satu sama lain dalam pertukaran data.",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "Seluruh peserta seleksi wajib membawa kartu ujian asli saat melakukan registrasi.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E efektif karena memiliki subjek yang jelas ('Seluruh peserta seleksi'), predikat tegas ('wajib membawa'), dan bebas dari pemborosan kata. Opsi A kehilangan subjek akibat penggunaan preposisi 'Bagi' di awal kalimat. Opsi B ('Para hadirin sekalian'), C ('agar supaya'), dan D ('saling bekerja sama satu sama lain') tidak efektif karena mengandung pleonasme (pengulangan makna yang berlebihan).",
+      "status": "published"
+    },
+    {
+      "id": "TWK-029",
+      "topic": "Bahasa Indonesia",
+      "subtopic": "Penggunaan tanda koma sesuai EYD V",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Penggunaan tanda koma (,) yang tepat sesuai kaidah EYD Edisi V terdapat pada kalimat ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sistem digitalisasi layanan sudah berjalan lancar, namun demikian masih diperlukan sosialisasi di wilayah terpencil.",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "Pemerintah daerah memperbaiki jalan penghubung sedangkan pemerintah pusat membangun jembatan utama.",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "Dokumen tersebut tidak dikirim melalui pos melainkan diserahkan langsung oleh petugas.",
+          "weight": 0
+        },
+        {
+          "key": "D",
+          "text": "Anggaran pelatihan pegawai telah disetujui; oleh karena itu, pelaksanaan kegiatan dapat dimulai bulan depan.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Kepala dinas menyampaikan, bahwa seluruh laporan kinerja harus dikumpulkan sebelum Jumat.",
+          "weight": 0
+        }
+      ],
+      "explanation": "Sesuai EYD Edisi V, tanda koma dipakai di belakang ungkapan penghubung antarkalimat/antarklausa seperti 'oleh karena itu,' sehingga opsi D tepat. Opsi B dan C keliru karena tidak membubuhkan tanda koma sebelum konjungsi pertentangan 'sedangkan' dan 'melainkan'. Opsi A keliru menggunakan penghubung antarkalimat 'namun demikian' di tengah kalimat tanpa tanda koma sesudahnya, sedangkan opsi E keliru membubuhkan koma sebelum konjungsi 'bahwa'.",
+      "status": "published"
+    },
+    {
+      "id": "TWK-030",
+      "topic": "Bahasa Indonesia",
+      "subtopic": "Gagasan utama dan simpulan paragraf",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Bacalah paragraf berikut dengan saksama!\n'Transformasi digital dalam birokrasi sering kali hanya diukur dari banyaknya aplikasi baru yang diluncurkan oleh tiap instansi. Padahal, tanpa integrasi data lintas lembaga, keberlimpahan aplikasi justru membingungkan masyarakat karena mereka harus mengulang pendaftaran dan mengunggah dokumen yang sama berkali-kali. Oleh sebab itu, ukuran keberhasilan digitalisasi pemerintahan semestinya bergeser dari kuantitas aplikasi menuju keterpaduan layanan yang memudahkan warga.'\nGagasan utama paragraf tersebut adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "instansi pemerintah sebaiknya menghentikan seluruh penggunaan aplikasi layanan daring",
+          "weight": 0
+        },
+        {
+          "key": "B",
+          "text": "masyarakat belum memiliki kemampuan memadai untuk menggunakan aplikasi pemerintah",
+          "weight": 0
+        },
+        {
+          "key": "C",
+          "text": "keberhasilan digitalisasi birokrasi seharusnya diukur dari keterpaduan layanan bagi warga, bukan dari banyaknya aplikasi",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "pembangunan aplikasi baru memerlukan anggaran negara yang sangat besar di setiap daerah",
+          "weight": 0
+        },
+        {
+          "key": "E",
+          "text": "pengunggahan dokumen kependudukan sebaiknya dilakukan secara manual di kantor pelayanan",
+          "weight": 0
+        }
+      ],
+      "explanation": "Paragraf tersebut berpola induktif dengan kalimat utama di akhir yang diawali penanda simpulan 'Oleh sebab itu', menegaskan bahwa tolok ukur digitalisasi birokrasi harus bergeser dari jumlah aplikasi ke keterpaduan layanan bagi warga. Opsi A dan E bertentangan dengan semangat teks yang tetap mendukung digitalisasi terpadu. Opsi B dan D tidak dibahas dalam paragraf sehingga merupakan simpulan di luar teks.",
+      "status": "published"
+    }
+  ]
+}

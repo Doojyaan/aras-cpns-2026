@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="ARAS Brand Mark">
+  <title>ARAS — Architectural Threshold Monogram</title>
+  <!-- Left pillar + 45-degree chamfered crown -->
+  <path fill="#0D0F12" d="M36 220 L36 124 L124 36 L220 36 L220 84 L144 84 L84 144 L84 220 Z" />
+  <!-- Right architectural pillar -->
+  <rect x="172" y="108" width="48" height="112" fill="#0D0F12" />
+  <!-- Suspended 45-degree bevelled Aras threshold crossbar (Garnet Vermilion) -->
+  <path fill="#C42B2B" d="M104 184 L104 160 L128 136 L152 136 L152 184 Z" />
+</svg>

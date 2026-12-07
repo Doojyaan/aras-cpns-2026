@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "SKD-2026-P1",
+  "title": "Paket 1 · Simulasi SKD TA 2026",
+  "ruleset_code": "SKD-2026-KEPMEN674-V1",
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "reviewed_by": "ARAS Editorial Content QA",
+    "reviewed_at": "2026-12-07",
+    "notes": "110 soal orisinal SKD TA 2026 (30 TWK, 35 TIU termasuk Penalaran Induktif & Penalaran Matriks dengan SVG figural, 45 TKP termasuk Adaptasi TIK) sesuai KepmenPANRB 674/2026, dilengkapi subset diagnosis 15 soal."
+  },
+  "section_files": ["twk.json", "tiu.json", "tkp.json"]
+}

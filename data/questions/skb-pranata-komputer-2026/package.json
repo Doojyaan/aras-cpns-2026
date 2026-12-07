@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "SKB-PK-2026-P1",
+  "title": "SKB Pranata Komputer Ahli Pertama · Paket Pendukung 1",
+  "exam_kind": "skb_cat",
+  "content_label": "Latihan pendukung",
+  "linked_roles": [
+    "Pranata Komputer",
+    "Penata Kelola Sistem",
+    "Manggala Informatika",
+    "Sandiman",
+    "Pranata Informasi Diplomatik"
+  ],
+  "ruleset_code": "SKB-2026-KEPMEN674-100-V1",
+  "version": "1.0.0",
+  "status": "published",
+  "review": {
+    "reviewed_by": "ARAS Technical Content QA",
+    "reviewed_at": "2026-12-07",
+    "notes": "30 soal orisinal latihan pendukung SKB bidang Informatika & Pranata Komputer (kisi-kisi resmi SKB TA 2026 belum terbit per 7 Des 2026)."
+  },
+  "section_files": [
+    "skb.json"
+  ]
+}

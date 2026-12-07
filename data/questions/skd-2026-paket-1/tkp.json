@@ -1,0 +1,1715 @@
+{
+  "section": "TKP",
+  "questions": [
+    {
+      "id": "TKP-001",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Pelayanan inklusif bagi kelompok rentan",
+      "difficulty": "mudah",
+      "diagnostic": true,
+      "stem": "Anda bertugas di loket pelayanan administrasi kependudukan yang sedang ramai. Di tengah antrean panjang, seorang warga lanjut usia yang menggunakan kursi roda tampak kebingungan membaca papan alur layanan dan kesulitan menjangkau mesin pengambil nomor antrean. Sikap yang Anda lakukan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta petugas keamanan untuk membantu warga tersebut mengambil nomor antrean reguler sambil Anda tetap fokus melayani pemohon di depan loket agar antrean tidak terhambat.",
+          "weight": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan warga tersebut dari balik meja loket agar meminta bantuan keluarga atau pendampingnya sebelum melanjutkan proses pengurusan dokumen kependudukan.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Menghampiri warga itu, menjelaskan alur secara ramah, lalu mengarahkannya ke jalur prioritas kelompok rentan.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya mencari tahu sendiri terlebih dahulu karena setiap pemohon wajib memahami informasi pada papan petunjuk yang sudah dipasang.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Memanggil warga tersebut setelah antrean di loket Anda sedikit berkurang agar dapat dibantu mengurus keperluannya dengan lebih tenang.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi C paling ideal karena menunjukkan empati, proaktivitas, dan kepatuhan pada standar pelayanan publik yang inklusif bagi kelompok rentan. Opsi A cukup solutif namun masih menempatkannya di antrean reguler, sedangkan E menunda bantuan, B terkesan menolak tanggung jawab, dan D mengabaikan kebutuhan pemohon. Urutan bobot: C(5) > A(4) > E(3) > B(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-002",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Penanganan keluhan masyarakat secara profesional",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Anda melayani seorang pemohon izin usaha yang marah dengan nada tinggi karena berkasnya belum selesai sesuai perkiraan waktu. Setelah Anda periksa, keterlambatan terjadi karena ada satu lampiran pemohon yang belum lengkap namun belum sempat diinformasikan oleh petugas sebelumnya. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendengarkan keluhannya dengan tenang, meminta maaf, lalu menjelaskan kekurangan berkas dan langkah percepatannya.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan bahwa kesalahan juga berasal dari pemohon yang tidak teliti melengkapi lampiran sejak awal pendaftaran sehingga berkasnya tertahan di sistem.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Menenangkan pemohon tersebut terlebih dahulu dan memintanya menulis pengaduan resmi pada kotak saran agar dapat ditindaklanjuti sesuai prosedur.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta pemohon menurunkan nada suaranya dan menanyakan siapa petugas sebelumnya agar persoalan tersebut langsung diselesaikan oleh yang bersangkutan.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Mencatat kekurangan berkasnya dengan sopan dan meminta pemohon melengkapinya terlebih dahulu sebelum datang kembali ke loket pelayanan keesokan harinya.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi A mencerminkan pelayanan prima karena mengedepankan empati, tanggung jawab institusional tanpa menyalahkan rekan, dan solusi konkret. Opsi E sopan tetapi kurang memberi upaya percepatan, C bersifat birokratis, B defensif menyalahkan warga, dan D memicu eskalasi konflik. Urutan bobot: A(5) > E(4) > C(3) > B(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-003",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Integritas dan penolakan gratifikasi dalam layanan",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Anda berhasil menyelesaikan pengurusan dokumen perizinan seorang pengusaha tepat waktu sesuai prosedur. Sebagai ungkapan terima kasih, pengusaha tersebut menyelipkan amplop berisi uang di dalam map berkas yang diserahkan kepada Anda sambil mengatakan bahwa pemberian itu murni sukarela dan tidak melanggar apa pun. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima amplop tersebut karena proses layanan sudah selesai sesuai aturan, lalu menyumbangkan seluruh isinya untuk kegiatan sosial agar tidak dimanfaatkan secara pribadi.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menolak amplop tersebut dengan raut wajah kesal dan menegur pengusaha itu dengan keras di depan pemohon lain agar menjadi pelajaran bagi masyarakat.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyimpan amplop itu sementara di laci meja kerja sambil menanyakan kepada rekan senior apakah pemberian sukarela setelah layanan diperbolehkan oleh kantor.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengembalikan amplop tersebut secara sopan dan menjelaskan bahwa pelayanan yang Anda berikan sudah menjadi kewajiban ASN tanpa biaya tambahan.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menolak amplop secara santun, menegaskan layanan tanpa biaya, dan melaporkannya lewat mekanisme gratifikasi.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E bernilai tertinggi karena tidak hanya menolak gratifikasi secara santun, tetapi juga mematuhi tata kelola pelaporan gratifikasi instansi. Opsi D sudah menolak dengan baik tanpa pelaporan, B menolak namun tidak santun, A tetap melanggar aturan penerimaan gratifikasi, dan C berisiko menyalahgunakan wewenang. Urutan bobot: E(5) > D(4) > B(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-004",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Komitmen pelayanan pada jam istirahat",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Waktu menunjukkan dua menit sebelum jam istirahat siang kantor dimulai. Seorang warga dari kecamatan terpencil baru tiba di loket Anda dengan napas terengah-engah karena menempuh perjalanan dua jam dan berharap berkasnya dapat segera diverifikasi hari ini. Langkah yang Anda ambil adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta warga tersebut menunggu di ruang tunggu hingga jam istirahat selesai karena seluruh petugas berhak menggunakan waktu istirahat secara serentak.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyelesaikan verifikasi berkasnya segera atau berkoordinasi dengan rekan piket agar layanan tetap berjalan.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Menerima berkasnya secara cepat tanpa memeriksa kelengkapannya secara rinci agar Anda tetap dapat segera beristirahat tepat waktu.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan bahwa jam istirahat segera dimulai, namun tetap menerima berkasnya dan berjanji akan memeriksanya begitu Anda kembali bekerja.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan warga tersebut untuk makan siang terlebih dahulu di sekitar kantor dan kembali satu jam kemudian saat loket dibuka kembali.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi B menunjukkan orientasi pelayanan publik yang responsif sekaligus terkelola baik melalui koordinasi piket. Opsi D menunjukkan itikad baik meski menunda verifikasi, E cukup sopan tetapi kurang solutif bagi warga dari jauh, A terlalu kaku, dan C mengorbankan kualitas verifikasi. Urutan bobot: B(5) > D(4) > E(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-005",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Kejelasan informasi dan edukasi persyaratan layanan",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Dalam sebulan terakhir, Anda memperhatikan banyak pemohon layanan yang harus bolak-balik karena keliru memahami daftar dokumen persyaratan yang tertulis di laman resmi instansi dengan bahasa hukum yang terlalu teknis. Sebagai staf pelayanan, tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan ulang secara sabar kepada setiap pemohon yang datang ke loket agar mereka memahami dokumen apa saja yang harus dilengkapi.",
+          "weight": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta pemohon membaca ulang ketentuan di laman resmi dengan lebih saksama karena seluruh aturan hukum tersebut memang sudah berlaku baku.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Membuat catatan kecil di meja loket untuk dibacakan kepada pemohon yang bertanya mengenai dokumen yang sering tertinggal.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan infografis panduan berbahasa sederhana bersama tim humas untuk loket dan kanal digital instansi.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan keluhan kepada rekan sejawat bahwa pembuat laman resmi seharusnya sejak awal menggunakan bahasa yang lebih mudah dipahami masyarakat.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi D paling tepat karena menyelesaikan akar masalah secara sistemis dan kolaboratif melalui media informasi yang mudah dipahami publik. Opsi A baik secara individual tetapi tidak mengatasi penyebab berulang, C berskala terlalu terbatas, E hanya mengeluh tanpa aksi, dan B tidak berorientasi pada pengguna layanan. Urutan bobot: D(5) > A(4) > C(3) > E(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-006",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Keadilan dan non-diskriminasi dalam antrean layanan",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Saat Anda bertugas sebagai petugas verifikasi layanan publik, sepupu Anda datang mengurus surat keterangan dan berbisik meminta agar berkasnya didahulukan karena ia terburu-buru mengejar jadwal penerbangan. Sementara itu, masih ada dua puluh warga lain yang telah mengantre sejak pagi. Respons Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak halus, menjelaskan prinsip keadilan antrean, dan membantu mengecek kelengkapan berkasnya.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Memintanya mengambil nomor antrean seperti pemohon lainnya tanpa perlu banyak berbicara agar tidak menimbulkan kecurigaan warga sekitar.",
+          "weight": 4
+        },
+        {
+          "key": "C",
+          "text": "Mendahulukan berkas sepupu Anda secara diam-diam di sela-sela pemeriksaan berkas lain karena prosesnya hanya memakan waktu beberapa menit saja.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan di loket sebelah untuk membantu mendahulukan berkas sepupu Anda supaya tidak terlihat langsung ditangani oleh Anda.",
+          "weight": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan sepupu Anda untuk mengurus surat keterangan tersebut lain waktu saja setelah ia kembali dari perjalanannya agar tidak terburu-buru.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi A menunjukkan integritas, keadilan non-diskriminatif, dan tetap ramah melayani sesuai koridor aturan. Opsi B adil tetapi kurang komunikatif, E menghindari masalah tanpa mengecek kemungkinan layanan sesuai antrean, sedangkan D dan C melanggar asas keadilan pelayanan publik. Urutan bobot: A(5) > B(4) > E(3) > D(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-007",
+      "topic": "Pelayanan Publik",
+      "subtopic": "Kesinambungan layanan saat gangguan sistem",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Sistem jaringan pusat mengalami gangguan mendadak selama beberapa jam sehingga pencetakan dokumen di kantor layanan Anda terhenti total. Ruang tunggu mulai padat dan warga mulai gelisah karena tidak mendapatkan kepastian. Sebagai koordinator loket, langkah Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup loket sementara dan memasang pengumuman singkat bahwa layanan dihentikan sampai jaringan pusat pulih kembali tanpa batas waktu.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menunggu konfirmasi resmi dari tim teknis pusat terlebih dahulu sebelum memberikan keterangan apa pun kepada warga agar tidak salah bicara.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengumumkan gangguan secara terbuka, tetap memverifikasi berkas manual, dan memberi notifikasi saat dokumen siap.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta seluruh warga pulang terlebih dahulu dan menjadwalkan ulang kedatangan mereka di hari berikutnya supaya ruang tunggu tetap kondusif.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan kepada warga bahwa gangguan sepenuhnya kesalahan server pusat di Jakarta sehingga kantor Anda tidak dapat berbuat apa-apa.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Opsi C paling efektif karena menjaga transparansi, meminimalkan waktu terbuang melalui verifikasi awal, dan memberi kepastian tindak lanjut. Opsi D cukup tertib namun merepotkan warga untuk datang ulang, B membiarkan ketidakpastian, A menutup layanan secara sepihak, dan E melempar kesalahan. Urutan bobot: C(5) > D(4) > B(3) > A(2) > E(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-008",
+      "topic": "Jejaring Kerja",
+      "subtopic": "Koordinasi lintas instansi untuk program publik",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Anda ditunjuk sebagai penghubung instansi dalam program penyaluran bantuan UMKM yang melibatkan dinas koperasi, dinas sosial, dan bank daerah. Menjelang pelaksanaan, muncul perbedaan data penerima antarinstansi yang berpotensi menunda penyaluran. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggunakan data milik instansi Anda sebagai acuan utama karena Anda yakin proses pendataan internal sudah melalui verifikasi yang ketat.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menginisiasi rapat rekonsiliasi lintas instansi untuk menyepakati satu basis data terpadu dan jadwal validasi.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengirimkan surat resmi kepada masing-masing instansi agar mereka memperbaiki datanya sendiri sebelum rapat evaluasi bulan depan dilaksanakan.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Menunda pelaksanaan program tanpa batas waktu sambil menunggu instruksi tertulis dari pimpinan daerah mengenai data mana yang harus dipakai.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi narahubung di dua instansi lain secara terpisah untuk mencocokkan selisih data agar masalah cepat selesai tanpa rapat formal.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi B mencerminkan kemampuan membangun jejaring dan kolaborasi lintas sektor untuk menghasilkan solusi terpadu yang disepakati bersama. Opsi E cukup proaktif namun kurang sinkron dibanding forum bersama, C terlalu lambat dan formalistis, A ego sektoral, dan D pasif menunda layanan publik. Urutan bobot: B(5) > E(4) > C(3) > A(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-009",
+      "topic": "Jejaring Kerja",
+      "subtopic": "Adaptasi relasi kerja pascamutasi unit",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Anda baru saja dimutasi ke unit kerja baru yang pola kerjanya sangat bergantung pada kolaborasi antarbagian. Pada minggu pertama, sebagian rekan tampak masih sungkan berkomunikasi dan belum banyak melibatkan Anda dalam diskusi teknis. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu hingga atasan memperkenalkan Anda secara lebih formal dalam rapat bulanan agar rekan kerja merasa lebih nyaman berinteraksi.",
+          "weight": 3
+        },
+        {
+          "key": "B",
+          "text": "Fokus mengerjakan tugas individu di meja sendiri terlebih dahulu sampai rekan kerja lain datang meminta bantuan kepada Anda.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta atasan memindahkan Anda kembali ke unit lama karena merasa suasana kerja di unit baru kurang terbuka terhadap pegawai baru.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Memperkenalkan diri secara ramah, mempelajari alur unit, dan aktif menawarkan dukungan pada tugas tim.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengajak beberapa rekan yang sebaya untuk makan siang bersama agar perlahan Anda dapat mengenal dinamika kerja di unit tersebut.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D paling tepat karena menunjukkan inisiatif profesional untuk membangun kepercayaan dan jejaring kerja secara menyeluruh sejak awal. Opsi E baik secara informal namun terbatas pada kelompok tertentu, A terlalu pasif, B menutup diri, dan C menghindari adaptasi. Urutan bobot: D(5) > E(4) > A(3) > B(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-010",
+      "topic": "Jejaring Kerja",
+      "subtopic": "Mengatasi ego sektoral dalam perencanaan bersama",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Dalam rapat penyusunan program kerja terpadu, kepala bidang lain bersikeras menolak usulan kolaborasi dari bidang Anda karena menganggap program tersebut hanya akan menambah beban kerja timnya tanpa memberi keuntungan langsung bagi indikator kinerja bidangnya. Respons Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menarik kembali usulan kolaborasi tersebut dan memutuskan menjalankan program secara mandiri oleh bidang Anda meski hasilnya kurang optimal.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan keberatan secara tegas di forum rapat bahwa sikap menolak kolaborasi menghambat tujuan organisasi secara keseluruhan.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan sikap kepala bidang tersebut langsung kepada pimpinan puncak agar yang bersangkutan diberi teguran dan dipaksa ikut serta.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Mendengarkan keberatannya terlebih dahulu lalu menawarkan pengurangan porsi tugas bagi bidangnya agar ia bersedia menandatangani kesepakatan.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Berdialog konstruktif memetakan irisan target kedua bidang serta membagi peran secara adil dan saling menguntungkan.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E unggul karena menjembatani kepentingan lintas bidang secara kolaboratif dan berbasis sasaran bersama (win-win). Opsi D cukup akomodatif tetapi belum menyelaraskan target strategis, B berpotensi memperuncing ketegangan, A menyerah pada ego sektoral, dan C merusak relasi kerja. Urutan bobot: E(5) > D(4) > B(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-011",
+      "topic": "Jejaring Kerja",
+      "subtopic": "Kemitraan dengan komunitas dan akademisi",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Instansi Anda hendak meluncurkan program pengurangan sampah plastik di pasar tradisional, namun anggaran sosialisasi sangat terbatas. Untuk memperluas jangkauan dan efektivitas program, langkah yang paling tepat Anda usulkan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggandeng paguyuban pedagang, komunitas peduli lingkungan, dan kampus setempat sebagai mitra sosialisasi serta pendampingan lapangan.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Menjalankan sosialisasi seadanya di satu pasar percontohan sesuai anggaran yang tersedia tanpa melibatkan pihak luar instansi.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajukan penundaan program ke tahun anggaran berikutnya sampai dana sosialisasi tercukupi sepenuhnya dari kas daerah.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta seluruh pegawai instansi membagikan brosur di akhir pekan secara bergilir agar tidak perlu mengeluarkan biaya tambahan.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menetapkan aturan denda langsung bagi pedagang yang masih memakai plastik agar program cepat berjalan tanpa perlu sosialisasi panjang.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Opsi A mengoptimalkan jejaring multipihak (pentahelix) sehingga program berdampak luas meski anggaran terbatas. Opsi D memanfaatkan sumber daya internal namun jangkauannya lebih sempit, B kurang inovatif, C menunda manfaat publik, dan E represif tanpa edukasi. Urutan bobot: A(5) > D(4) > B(3) > C(2) > E(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-012",
+      "topic": "Jejaring Kerja",
+      "subtopic": "Saling mendukung antardivisi menghadapi tenggat",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Rekan dari bagian keuangan menghubungi Anda menjelang sore karena kesulitan mencocokkan laporan pertanggungjawaban kegiatan yang diselenggarakan oleh unit Anda minggu lalu. Sementara itu, tugas rutin Anda hari ini sudah hampir selesai. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya mengirim daftar selisih melalui surel agar Anda dapat memeriksanya pada pagi hari berikutnya setelah istirahat cukup.",
+          "weight": 4
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan bahwa seluruh dokumen sudah diserahkan sesuai format sehingga bagian keuangan seharusnya dapat memeriksanya sendiri.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Segera meluangkan waktu untuk menelusuri bukti transaksi bersama rekan tersebut hingga laporan pertanggungjawaban sinkron dan tuntas.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengarahkan rekan tersebut kepada staf administrasi lain di unit Anda yang juga ikut membantu pencatatan kegiatan minggu lalu.",
+          "weight": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan bahwa Anda sedang bersiap pulang dan menyarankannya berkoordinasi dengan atasan unit Anda secara langsung.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi C menunjukkan sikap kolaboratif, responsif, dan bertanggung jawab terhadap kelancaran kerja lintas bagian. Opsi A tetap kooperatif meski menunda penyelesaian, D melimpahkan koordinasi, E kurang membantu, dan B bersikap defensif serta memutus sinergi. Urutan bobot: C(5) > A(4) > D(3) > E(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-013",
+      "topic": "Jejaring Kerja",
+      "subtopic": "Memelihara relasi berkelanjutan dengan mitra kerja",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Kegiatan forum konsultasi publik yang Anda selenggarakan bersama berbagai mitra organisasi masyarakat baru saja selesai dengan lancar. Agar jejaring kerja yang telah terbangun tetap kuat dan produktif untuk program mendatang, langkah Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyimpan daftar hadir dan nomor kontak para peserta di arsip kantor untuk dihubungi kembali ketika ada kegiatan serupa tahun depan.",
+          "weight": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengirimkan ringkasan hasil forum, ucapan apresiasi, serta membuka kanal komunikasi berkala mengenai tindak lanjut masukan para mitra.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Menutup seluruh rangkaian kegiatan setelah laporan pertanggungjawaban selesai karena tugas kepanitiaan Anda telah berakhir.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengucapkan terima kasih melalui pesan singkat kepada beberapa tokoh mitra yang paling berpengaruh dalam forum tersebut.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan sepenuhnya pemeliharaan hubungan mitra kepada bagian humas karena bukan lagi menjadi tanggung jawab tim teknis.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Opsi B membangun kepercayaan jangka panjang melalui transparansi tindak lanjut dan komunikasi berkelanjutan kepada seluruh mitra. Opsi D masih selektif, A pasif menunggu kebutuhan, C berhenti di aspek administratif, dan E melepaskan tanggung jawab jejaring. Urutan bobot: B(5) > D(4) > A(3) > C(2) > E(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-014",
+      "topic": "Sosial Budaya",
+      "subtopic": "Adaptasi terhadap adat dan bahasa lokal saat penugasan",
+      "difficulty": "mudah",
+      "diagnostic": true,
+      "stem": "Anda ditempatkan sebagai ASN di sebuah kabupaten yang memiliki bahasa daerah, tata krama, dan kebiasaan musyawarah yang sangat berbeda dari daerah asal Anda. Pada bulan pertama, Anda merasa canggung saat harus berinteraksi dengan tokoh masyarakat setempat. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menggunakan gaya komunikasi formal dari daerah asal Anda karena merasa bahasa Indonesia baku sudah cukup untuk urusan dinas.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengajak rekan putra daerah untuk selalu mendampingi Anda setiap kali bertemu masyarakat agar tidak terjadi salah paham.",
+          "weight": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengurangi frekuensi pertemuan langsung dengan tokoh masyarakat dan lebih banyak menyampaikan informasi melalui surat edaran resmi.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Mempelajari kosakata sapaan dan tata krama setempat secara aktif serta menghormati kearifan lokal dalam setiap pertemuan warga.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengamati kebiasaan warga dari jauh terlebih dahulu selama beberapa bulan sebelum berani terlibat aktif dalam forum masyarakat.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi D paling ideal karena menunjukkan keterbukaan budaya, penghormatan pada kearifan lokal, dan inisiatif adaptasi langsung. Opsi B membantu namun masih bergantung pada rekan, E terlalu lambat beradaptasi, A kurang peka konteks sosial, dan C menjauh dari masyarakat. Urutan bobot: D(5) > B(4) > E(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-015",
+      "topic": "Sosial Budaya",
+      "subtopic": "Menyikapi perbedaan gaya komunikasi lintas budaya",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam tim proyek yang beranggotakan pegawai dari berbagai latar belakang daerah, seorang rekan berbicara dengan intonasi suara yang keras dan lugas saat menyampaikan pendapat di rapat. Beberapa rekan lain yang terbiasa berkomunikasi halus merasa tersinggung dan suasana menjadi canggung. Sebagai anggota tim, sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan yang berbicara keras tersebut mengubah gaya bicaranya segera karena dianggap tidak sopan menurut kebiasaan mayoritas tim.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Memilih diam dan tidak ikut campur agar tidak menimbulkan kesalahpahaman baru dengan kedua belah pihak yang berbeda pandangan.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajak rekan yang tersinggung untuk membicarakan ketidaknyamanan tersebut di luar rapat tanpa melibatkan rekan yang berbicara keras.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan secara singkat kepada rekan yang tersinggung bahwa intonasi keras tersebut kemungkinan hanya karakter budaya dan bukan bermaksud marah.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencairkan suasana dengan berfokus pada substansi gagasan, lalu mendorong tim menyepakati etika komunikasi yang saling memahami keragaman.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E paling konstruktif karena meredakan ketegangan, menjaga fokus kerja, dan membangun saling pengertian lintas budaya dalam tim. Opsi D membantu meluruskan persepsi secara terbatas, B pasif, A memaksakan satu norma budaya, dan C memicu perpecahan di belakang layar. Urutan bobot: E(5) > D(4) > B(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-016",
+      "topic": "Sosial Budaya",
+      "subtopic": "Pendekatan kultural dalam sosialisasi program pemerintah",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Anda ditugaskan menyosialisasikan program imunisasi anak di sebuah desa, namun sebagian warga menolak karena adanya kekhawatiran yang berakar pada kepercayaan tradisi lokal dan informasi keliru yang beredar. Langkah yang paling tepat Anda lakukan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Berdialog dengan tokoh adat, tokoh agama, dan kader desa untuk mendengarkan kekhawatiran warga lalu menyampaikan edukasi kesehatan secara santun.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan data medis dan statistik kesehatan secara rinci di balai desa agar warga menyadari kekeliruan kepercayaan mereka.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengancam akan menghentikan bantuan sosial lain bagi keluarga yang tidak bersedia mengikutsertakan anaknya dalam program imunisasi.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Membagikan selebaran edukasi kesehatan yang mudah dibaca dan meminta perangkat desa membantu meyakinkan warga secara bertahap.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencatat desa tersebut sebagai wilayah yang menolak program lalu mengalihkan seluruh jadwal sosialisasi ke desa lain yang lebih kooperatif.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi A memadukan kepekaan sosial budaya dengan komunikasi persuasif melalui tokoh kunci yang dipercaya masyarakat. Opsi D cukup baik namun kurang dialogis, B cenderung menggurui, E menyerah pada tantangan, dan C bersifat koersif serta merusak kepercayaan warga. Urutan bobot: A(5) > D(4) > B(3) > E(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-017",
+      "topic": "Sosial Budaya",
+      "subtopic": "Toleransi beragama dalam penjadwalan kerja",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Anda menjadi ketua panitia rapat evaluasi triwulan yang rencananya digelar pada hari Jumat siang. Seorang anggota tim menyampaikan bahwa jadwal tersebut bertepatan dengan waktu ibadah wajibnya dan beberapa peserta lain juga memiliki agenda keagamaan pada jam yang sama. Keputusan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menjalankan rapat sesuai jadwal awal dan mempersilakan peserta yang beribadah untuk menyusul bergabung setelah selesai.",
+          "weight": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta peserta yang beribadah tetap hadir penuh karena rapat evaluasi triwulan bersifat sangat mendesak dan menyangkut target kantor.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyesuaikan jadwal rapat agar tidak berbenturan dengan waktu ibadah sehingga seluruh peserta dapat hadir penuh dengan nyaman.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjalankan rapat sesuai jadwal namun menyediakan rekaman serta notulen lengkap bagi peserta yang tidak dapat hadir pada sesi awal.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan sepenuhnya keputusan jadwal kepada pimpinan rapat tanpa mengusulkan alternatif waktu yang lebih inklusif.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi C mencerminkan toleransi beragama dan kepemimpinan inklusif yang menghormati hak beribadah sekaligus menjaga partisipasi penuh tim. Opsi D cukup akomodatif, A kurang menghargai partisipasi utuh, E pasif, dan B melanggar kebebasan menjalankan ibadah. Urutan bobot: C(5) > D(4) > A(3) > E(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-018",
+      "topic": "Sosial Budaya",
+      "subtopic": "Mencegah stereotip dalam pembagian tugas tim",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Saat menyusun pembagian tugas kepanitiaan acara instansi, seorang rekan mengusulkan agar posisi negosiasi sponsor tidak diberikan kepada pegawai dari daerah tertentu dengan alasan stereotip bahwa mereka kurang luwes bergaul. Tanggapan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti usulan tersebut secara diam-diam demi menghindari perdebatan panjang saat rapat penyusunan panitia berlangsung.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menolak alasan berbasis stereotip secara santun dan mengajak tim memilih personel berdasarkan kompetensi serta rekam jejak kerja.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyetujui usulan rekan tersebut karena menurut Anda pengalaman pribadi rekan itu mungkin ada benarnya untuk kelancaran acara.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan nama pegawai lain yang Anda anggap cakap tanpa mengomentari pernyataan stereotip rekan tersebut agar suasana tetap tenang.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta seluruh anggota rapat melakukan pemungutan suara terbuka untuk menentukan siapa yang paling cocok memegang tugas sponsor.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi B tegas menolak diskriminasi berbasis suku/daerah secara santun sekaligus menegakkan prinsip meritokrasi dalam tim. Opsi D mengarahkan ke objektivitas namun tidak meluruskan stereotip, E menyerahkan pada suara mayoritas tanpa kriteria objektif, A pasif mendukung bias, dan C memperkuat stereotip. Urutan bobot: B(5) > D(4) > E(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-019",
+      "topic": "Sosial Budaya",
+      "subtopic": "Mediasi konflik sosial di masyarakat secara imparsial",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Sebagai perwakilan kelurahan dalam forum musyawarah warga, Anda menyaksikan perdebatan panas antara warga lokal dan warga pendatang terkait penggunaan fasilitas lapangan umum. Kedua pihak saling menuduh tidak menghormati aturan lingkungan. Langkah Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membela kepentingan warga lokal karena mereka telah lebih lama tinggal dan ikut membangun fasilitas lapangan sejak awal.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghentikan forum musyawarah seketika dan menutup sementara penggunaan lapangan hingga kedua pihak berdamai sendiri.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Mendengarkan keluhan kedua pihak dengan sabar lalu meminta ketua RW membuat keputusan sepihak mengenai jadwal pemakaian lapangan.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Memfasilitasi dialog setara tanpa memihak untuk menyepakati tata tertib dan jadwal pemanfaatan lapangan secara adil bagi semua warga.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Menenangkan peserta forum dan mengusulkan pembentukan panitia kecil dari perwakilan kedua kelompok untuk membahas solusi pekan depan.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D menempatkan ASN sebagai perekat dan pemersatu bangsa yang adil, imparsial, dan solutif dalam mediasi konflik sosial. Opsi E cukup konstruktif namun menunda penyelesaian, C terlalu bergantung pada satu pihak, B menghentikan layanan publik, dan A bersikap diskriminatif. Urutan bobot: D(5) > E(4) > C(3) > B(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-020",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "subtopic": "Optimalisasi aplikasi perkantoran untuk efisiensi kerja",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Selama ini unit Anda merekapitulasi data laporan bulanan dari dua belas kecamatan secara manual dengan menyalin angka satu per satu sehingga sering terjadi salah ketik dan memakan waktu tiga hari. Anda mengetahui fitur otomatisasi pada perangkat pengolah angka dapat memangkas proses tersebut. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menggunakan cara manual seperti biasanya karena metode tersebut sudah dikenal baik oleh seluruh staf dan atasan unit.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menggunakan rumus otomatisasi hanya untuk bagian pekerjaan Anda sendiri agar cepat selesai tanpa perlu repot mengajari rekan lain.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan ide penggunaan templat otomatis dalam rapat unit dan menunggu staf IT kantor membuatkannya suatu saat nanti.",
+          "weight": 4
+        },
+        {
+          "key": "D",
+          "text": "Menolak tugas rekapitulasi manual sebelum instansi menyediakan aplikasi khusus yang lebih canggih untuk pekerjaan tersebut.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Membuat templat pengolah angka tervalidasi, menguji keakuratannya, lalu mengusulkannya kepada atasan dan membagikannya kepada tim.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E menunjukkan inisiatif pemanfaatan TIK yang terukur, teruji, dan berdampak bagi peningkatan efisiensi seluruh unit. Opsi C sudah memberi ide namun kurang inisiatif eksekusi, B bersifat individualistis, A resisten terhadap perbaikan, dan D menghambat pekerjaan. Urutan bobot: E(5) > C(4) > B(3) > A(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-021",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "subtopic": "Pendampingan literasi digital bagi rekan senior",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Instansi Anda mulai mewajibkan penggunaan sistem persuratan elektronik untuk seluruh disposisi surat. Seorang rekan kerja senior tampak kesulitan mengoperasikan aplikasi tersebut dan meminta Anda saja yang selalu menginputkan seluruh suratnya setiap hari. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu menyelesaikan surat yang mendesak hari itu sambil membimbingnya langkah demi langkah dengan panduan ringkas agar ia mandiri.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengambil alih seluruh pekerjaan input surat rekan senior tersebut setiap hari sebagai bentuk penghormatan kepada pegawai yang lebih tua.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Menolak permintaannya secara langsung dan memintanya mengikuti pelatihan ulang dari bagian kepegawaian agar tidak merepotkan rekan lain.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengirimkan tautan buku panduan aplikasi resmi kantor dan memintanya mempelajari sendiri di waktu luang sebelum bertanya lagi.",
+          "weight": 3
+        },
+        {
+          "key": "E",
+          "text": "Meluangkan waktu di luar jam sibuk untuk mengajarinya fitur dasar aplikasi, sementara surat mendesak tetap ia coba input dengan pendampingan.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi A menyeimbangkan penyelesaian pekerjaan mendesak dengan pemberdayaan rekan kerja melalui pendampingan yang konkret dan praktis. Opsi E juga baik namun menunda bimbingan hingga jam luang, D kurang empatik, B menciptakan ketergantungan, dan C tidak kolaboratif. Urutan bobot: A(5) > E(4) > D(3) > B(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-022",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "subtopic": "Tata kelola arsip digital yang tertib dan akuntabel",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Anda menemukan bahwa penyimpanan dokumen digital di folder bersama unit kerja sangat tidak teratur; penamaan berkas acak, banyak salinan ganda, dan beberapa dokumen penting tersimpan hanya di komputer pribadi staf. Menjelang audit internal, langkah yang Anda lakukan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Merapikan berkas-berkas yang menjadi tanggung jawab Anda saja agar tidak berisiko menghapus atau memindahkan dokumen milik rekan lain.",
+          "weight": 3
+        },
+        {
+          "key": "B",
+          "text": "Menghapus langsung berkas-berkas yang tampak ganda di folder bersama tanpa memberi tahu rekan tim supaya kapasitas penyimpanan lega.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan standar penamaan dan struktur folder bersama, mengatur hak akses, serta mencadangkan arsip secara berkala bersama tim.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengingatkan seluruh anggota tim di grup kantor agar segera mengunggah berkas masing-masing ke folder bersama sebelum hari audit tiba.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan kondisi folder apa adanya dan baru mencari berkas satu per satu ketika auditor meminta dokumen tertentu.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi C membangun tata kelola arsip digital yang sistematis, aman, dan berkelanjutan melalui kesepakatan tim. Opsi D membantu persiapan audit namun belum membenahi struktur, A parsial, E reaktif dan berisiko, dan B berbahaya karena berpotensi menghilangkan dokumen sah. Urutan bobot: C(5) > D(4) > A(3) > E(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-023",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "subtopic": "Etika komunikasi resmi pada grup pesan instan",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Grup pesan instan resmi unit kerja Anda belakangan sering dipenuhi pesan berantai pribadi, lelucon, dan iklan jualan sehingga pengumuman dinas penting dari pimpinan kerap tenggelam dan terlewat oleh pegawai. Sebagai admin grup, langkah Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengeluarkan langsung pegawai yang mengirim pesan nonkedinasan dari grup agar seluruh anggota lain jera dan lebih disiplin.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan fungsi grup secara santun, menyepakati tata tertib, dan membuat grup terpisah untuk obrolan santai.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengaktifkan fitur pesan tersemat (pin) untuk setiap pengumuman dinas tanpa perlu menegur anggota yang mengirim pesan pribadi.",
+          "weight": 4
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan saja kebiasaan tersebut karena menurut Anda obrolan santai di grup kerja dapat menjaga keakraban antarpegawai.",
+          "weight": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengubah pengaturan grup menjadi satu arah khusus admin saja tanpa berdiskusi terlebih dahulu dengan anggota unit kerja.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi B menjaga efektivitas komunikasi kedinasan sekaligus tetap menghargai keakraban pegawai melalui pemisahan kanal yang jelas dan santun. Opsi C cukup membantu visibilitas pengumuman namun tidak menertibkan sumber gangguan, E terlalu sepihak, D mengorbankan informasi dinas, dan A berlebihan serta merusak keharmonisan. Urutan bobot: B(5) > C(4) > E(3) > D(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-024",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "subtopic": "Pelaporan kendala dan akurasi data portal instansi",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Saat mengunggah laporan capaian triwulan ke portal pelaporan daring instansi, Anda menyadari sistem otomatis menjumlahkan angka anggaran secara keliru sehingga tampil dua kali lipat dari nilai sebenarnya. Tenggat pelaporan tinggal satu hari lagi. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menekan tombol kirim dengan angka yang keliru tersebut karena kesalahan berasal dari sistem dan bukan dari input data Anda.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Memanipulasi angka input menjadi setengah dari nilai sebenarnya supaya hasil penjumlahan otomatis di portal tampak sesuai.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunda pengiriman laporan melewati tenggat waktu sambil menunggu sistem diperbaiki sendiri oleh pengelola portal pusat.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Mendokumentasikan galat, segera melapor ke tim TIK, serta mengabari atasan dengan lampiran data valid.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi tim pengelola TIK melalui layanan bantuan dan baru memberi tahu atasan apabila perbaikan tidak selesai sebelum jam pulang.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D menjamin akurasi data, transparansi pelaporan kendala teknis, serta mitigasi tenggat melalui koordinasi langsung dengan atasan. Opsi E cukup baik tetapi kurang antisipatif terhadap pimpinan, C pasif melewati tenggat, B memanipulasi data mentah yang berisiko saat audit, dan A membiarkan data salah terkirim. Urutan bobot: D(5) > E(4) > C(3) > B(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-025",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "subtopic": "Pemanfaatan dasbor analitik untuk pengambilan keputusan",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Instansi Anda baru menyediakan dasbor analitik kinerja yang menampilkan tren waktu layanan dan tingkat kepuasan masyarakat secara waktu nyata. Namun, dalam rapat evaluasi bulanan, sebagian besar staf masih mengandalkan perkiraan subjektif tanpa membuka data dasbor. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengkritik rekan kerja di depan rapat karena masih memakai kebiasaan lama dan tidak mau memanfaatkan teknologi yang sudah dibeli mahal.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Ikut menyampaikan evaluasi berdasarkan pengamatan pribadi saja agar selaras dengan cara diskusi rekan-rekan lainnya di rapat.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Mencetak grafik dari dasbor hanya sebagai lampiran laporan tertulis setelah rapat selesai agar kelengkapan administrasi terpenuhi.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Menampilkan ringkasan data dasbor khusus untuk bagian pekerjaan Anda sendiri agar presentasi Anda terlihat lebih objektif.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyiapkan ringkasan tren dari dasbor sebagai bahan diskusi rapat dan mengajak tim merumuskan perbaikan layanan berbasis data.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E mengoptimalkan pemanfaatan TIK secara kolaboratif untuk mendorong budaya kerja berbasis data (data-driven decision making). Opsi D baru diterapkan untuk lingkup pribadi, C sekadar formalitas, A kurang santun dalam membangun perubahan, dan B mengabaikan alat bantu objektif. Urutan bobot: E(5) > D(4) > C(3) > A(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-026",
+      "topic": "Profesionalisme",
+      "subtopic": "Manajemen prioritas pada tenggat bersamaan",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Pada pagi hari, atasan Anda menugaskan penyusunan telaah kebijakan yang harus selesai pukul 15.00 untuk rapat pimpinan. Dua jam kemudian, Anda menerima permintaan mendadak dari sekretariat untuk melengkapi data audit internal yang juga diminta hari itu juga. Langkah yang Anda ambil adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memetakan urgensi kedua tugas, menyepakati prioritas bersama atasan, dan menyusun jadwal kerja agar keduanya akurat.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan telaah kebijakan terlebih dahulu hingga selesai, baru kemudian mengerjakan data audit meski berisiko melewati jam kerja kantor.",
+          "weight": 4
+        },
+        {
+          "key": "C",
+          "text": "Menolak permintaan data audit dari sekretariat secara langsung karena Anda sudah menerima tugas utama dari atasan terlebih dahulu.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan kedua tugas secara tergesa-gesa bersamaan tanpa memeriksa ulang kelengkapan data agar keduanya bisa segera dikirim.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta sekretariat memberikan perpanjangan waktu hingga besok pagi tanpa terlebih dahulu berkonsultasi dengan atasan Anda.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi A menunjukkan profesionalisme melalui pengelolaan prioritas yang terencana, komunikasi terbuka dengan atasan, dan komitmen terhadap kualitas hasil. Opsi B bertanggung jawab tetapi kurang terkoordinasi, E menunda tanpa konfirmasi atasan, C menolak koordinasi, dan D mengorbankan akurasi. Urutan bobot: A(5) > B(4) > E(3) > C(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-027",
+      "topic": "Profesionalisme",
+      "subtopic": "Netralitas ASN dalam kontestasi politik",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Menjelang pemilihan kepala daerah, seorang pejabat senior dari unit lain mengajak Anda menghadiri acara makan malam tertutup bersama tim sukses salah satu pasangan calon dan meminta Anda ikut membagikan unggahan kampanye mereka di media sosial pribadi. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghadiri acara makan malam tersebut demi menjaga hubungan baik dengan pejabat senior, tetapi tidak membagikan unggahan kampanye di media sosial.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Menolak ajakan tersebut secara halus dengan alasan sedang ada urusan keluarga mendesak pada malam itu tanpa menyinggung aturan netralitas.",
+          "weight": 4
+        },
+        {
+          "key": "C",
+          "text": "Menolak tegas dan santun dengan menegaskan kewajiban netralitas ASN serta menjaga jarak dari politik praktis.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyukai unggahan kampanye tersebut menggunakan akun media sosial anonim agar tidak terdeteksi oleh pengawas kepegawaian.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Tidak membalas pesan ajakan pejabat senior tersebut dan menghindar bertemu dengannya sampai masa pemilihan kepala daerah berakhir.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi C menegakkan asas netralitas ASN secara berprinsip, tegas, dan tetap santun sesuai kode etik dan regulasi kepegawaian. Opsi B menolak tetapi belum menegaskan prinsip netralitas, E bersikap menghindar, A dan D melanggar kewajiban netralitas ASN. Urutan bobot: C(5) > B(4) > E(3) > A(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-028",
+      "topic": "Profesionalisme",
+      "subtopic": "Akuntabilitas dan keberanian mengakui kekeliruan",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sesaat sebelum laporan realisasi anggaran yang Anda susun ditandatangani pimpinan, Anda menemukan ada satu kesalahan perhitungan pada tabel lampiran yang membuat total serapan tampak lebih tinggi dari realisasi sebenarnya. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan laporan itu ditandatangani dahulu karena selisihnya kecil, lalu memperbaikinya diam-diam pada laporan periode berikutnya.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengambil kembali berkas dari meja sekretaris pimpinan secara diam-diam tanpa memberi tahu siapa pun untuk diganti halamannya.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan satu tim yang ikut mengecek draf tersebut untuk menyampaikan kekeliruan itu kepada pimpinan agar Anda tidak disalahkan sendiri.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Segera melapor ke pimpinan, mengakui kekeliruan secara jujur, dan menyerahkan revisi tabel yang terverifikasi.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengirim pesan kepada sekretaris pimpinan agar menunda penandatanganan sambil Anda memperbaiki tabelnya dan baru menjelaskan jika ditanya.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D mencerminkan integritas dan akuntabilitas tinggi dengan mengakui kesalahan secara terbuka sekaligus membawa solusi perbaikan yang akurat. Opsi E mencegah dokumen salah ditandatangani namun kurang transparan, C melempar tanggung jawab, B tidak transparan, dan A melanggar kejujuran pelaporan. Urutan bobot: D(5) > E(4) > C(3) > B(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-029",
+      "topic": "Profesionalisme",
+      "subtopic": "Menjaga kerahasiaan informasi jabatan",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Anda menjadi anggota panitia seleksi internal pengisian jabatan fungsional dan memiliki akses terhadap daftar nilai akhir peserta sebelum diumumkan resmi. Seorang sahabat dekat Anda yang ikut seleksi menghubungi Anda dan memohon bocoran apakah namanya lulus atau tidak. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi tahu hasilnya secara lisan saja tanpa mengirim dokumen apa pun dengan syarat ia berjanji tidak menceritakannya kepada orang lain.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Memberikan isyarat samar mengenai peluang kelulusannya agar ia merasa lebih tenang menunggu pengumuman resmi.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak membalas pesan sahabat Anda tersebut hingga pengumuman resmi diterbitkan agar Anda tidak tergoda membocorkan informasi.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan bahwa Anda belum mengetahui hasil akhirnya supaya sahabat Anda tidak terus-menerus menanyakan informasi rahasia tersebut.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menolak secara santun, menjelaskan kewajiban menjaga kerahasiaan seleksi, dan memintanya menunggu pengumuman resmi.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E menegakkan integritas dan kerahasiaan jabatan secara jujur, transparan terhadap aturan, serta tetap menjaga etika pertemanan. Opsi D menjaga rahasia namun dengan berbohong, C menghindari komunikasi, sedangkan B dan A melanggar sumpah kerahasiaan jabatan. Urutan bobot: E(5) > D(4) > C(3) > B(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-030",
+      "topic": "Profesionalisme",
+      "subtopic": "Kepatuhan prosedur dalam pengadaan barang dan jasa",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Sebagai pejabat pemeriksa hasil pekerjaan, Anda mendapati perangkat komputer yang dikirim penyedia memiliki spesifikasi prosesor lebih rendah dari kontrak. Penyedia berdalih stok tipe kontrak sedang kosong dan atasan tidak langsung menyarankan agar Anda meloloskannya saja supaya serapan anggaran tidak terhambat. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menandatangani berita acara penerimaan dengan catatan kaki kecil bahwa spesifikasi berbeda agar serapan anggaran tetap tercapai tepat waktu.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak barang yang tak sesuai kontrak, mencatat temuan tertulis, dan meminta pemenuhan kontrak atau adendum sah.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Menolak barang tersebut secara lisan dan mengembalikan keputusan sepenuhnya kepada atasan tidak langsung tanpa membuat berita acara pemeriksaan.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima barang tersebut sementara di gudang kantor sambil menunggu janji lisan penyedia untuk menukarnya bulan depan.",
+          "weight": 2
+        },
+        {
+          "key": "E",
+          "text": "Menunda penandatanganan berita acara dan meminta pendapat tertulis dari pejabat pembuat komitmen mengenai langkah penggantian barang yang sesuai aturan.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi B menunjukkan integritas dan kepatuhan ketat pada hukum pengadaan barang/jasa sekaligus menawarkan jalur penyelesaian yang sah secara administratif. Opsi E berhati-hati dan berkonsultasi namun belum tegas menolak ketidaksesuaian, C tidak terdokumentasi, D berisiko tinggi, dan A melanggar hukum. Urutan bobot: B(5) > E(4) > C(3) > D(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-031",
+      "topic": "Profesionalisme",
+      "subtopic": "Menjaga motivasi dan kualitas kerja pada tugas rutin",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Sudah dua tahun Anda menangani pekerjaan administratif verifikasi berkas yang bersifat berulang setiap hari. Akhir-akhir ini Anda mulai merasa jenuh sehingga konsentrasi menurun. Langkah profesional yang Anda lakukan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengevaluasi alur kerja untuk mencari cara penyederhanaan proses yang lebih efektif serta meminta izin mengikuti pengembangan kompetensi yang relevan.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Tetap menyelesaikan target harian sesuai standar operasional sambil mengatur jeda istirahat singkat agar ketelitian tetap terjaga.",
+          "weight": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta atasan segera memindahkan Anda ke bidang lain karena merasa potensi Anda tidak berkembang di tugas administratif.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengurangi kecepatan kerja secara sengaja agar tidak terlalu lelah dan meminta rekan lain membantu sebagian berkas Anda.",
+          "weight": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengambil cuti mendadak berulang kali tanpa perencanaan serah terima tugas supaya rasa jenuh Anda segera hilang.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Opsi A mengubah rasa jenuh menjadi dorongan inovasi perbaikan proses dan pengembangan diri yang berdampak positif bagi organisasi. Opsi B menjaga profesionalisme dasar, C berfokus pada perpindahan tanpa kontribusi perbaikan, D menurunkan kinerja, dan E mengabaikan tanggung jawab kerja. Urutan bobot: A(5) > B(4) > C(3) > D(2) > E(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-032",
+      "topic": "Profesionalisme",
+      "subtopic": "Keterbukaan terhadap kritik dan evaluasi kinerja",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam rapat evaluasi kinerja bulanan, atasan menyampaikan kritik yang cukup tajam di depan tim mengenai keterlambatan tindak lanjut surat yang menjadi tanggung jawab Anda. Meskipun Anda merasa beban kerja bulan itu sangat padat, respons Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung memotong pembicaraan atasan untuk membela diri bahwa keterlambatan terjadi karena unit lain lambat mengirim data pendukung.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Menerima kritik tersebut dengan diam, namun setelah rapat selesai Anda mengeluhkan sikap atasan yang terlalu keras kepada rekan kerja.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Mendengarkan masukan tenang, mencatat perbaikan, lalu menyampaikan rencana pencegahan dan kendala objektif secara proporsional.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengucapkan terima kasih atas evaluasi tersebut dan berjanji akan bekerja lebih cepat pada bulan berikutnya tanpa membahas kendala alur kerja.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta maaf singkat di forum rapat lalu segera mengajukan surat permohonan pengurangan beban tugas kepada bagian kepegawaian.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi C memperlihatkan kematangan emosi, sikap reflektif, dan orientasi perbaikan berkelanjutan yang komunikatif. Opsi D menerima kritik dengan baik namun belum mengurai kendala sistemis, E kurang proporsional, B tidak sehat bagi iklim tim, dan A defensif serta menyalahkan pihak lain. Urutan bobot: C(5) > D(4) > E(3) > B(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-033",
+      "topic": "Anti Radikalisme",
+      "subtopic": "Menangkal pesan intoleran di grup komunikasi pegawai",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Seorang rekan kerja mengunggah artikel provokatif di grup obrolan pegawai yang menyudutkan kelompok agama tertentu dan mengajak pegawai lain memboikot kegiatan lintas keyakinan yang diselenggarakan instansi. Sebagai sesama ASN, tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabaikan unggahan tersebut dan segera keluar dari grup obrolan pegawai agar tidak terseret dalam perdebatan yang sensitif.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Membalas unggahan tersebut dengan kemarahan dan kata-kata kasar di grup agar rekan tersebut sadar bahwa perbuatannya sangat keliru.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan unggahan tersebut ke grup lain untuk menanyakan pendapat teman-teman di luar kantor mengenai kebenaran isi artikelnya.",
+          "weight": 1
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi rekan tersebut secara pribadi untuk menyarankan agar ia menghapus unggahannya karena kurang pantas dibagikan di grup kantor.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Menanggapi sejuk dengan meneguhkan toleransi ASN, lalu berkoordinasi bersama admin dan atasan untuk pembinaan.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E bersikap tegas namun santun dalam meluruskan narasi intoleran di ruang publik internal sekaligus menempuh mekanisme pembinaan organisasi. Opsi D baik namun kurang mengimbangi dampak di grup, B memicu konflik emosional, A bersikap permisif, dan C justru memperluas penyebaran intoleransi. Urutan bobot: E(5) > D(4) > B(3) > A(2) > C(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-034",
+      "topic": "Anti Radikalisme",
+      "subtopic": "Deteksi dini dan pembinaan terhadap sikap eksklusif rekan kerja",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Anda menyadari seorang rekan kerja yang sebelumnya mudah bergaul kini mulai menarik diri, menolak mengikuti upacara bendera dengan alasan ideologis, dan beberapa kali mempertanyakan kesesuaian Pancasila sebagai dasar negara saat berbincang santai. Langkah yang Anda ambil adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyebarkan cerita mengenai perubahan sikap rekan tersebut kepada seluruh pegawai kantor supaya mereka berhati-hati dan menjauhinya.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengajaknya berdialog secara persuasif dan empatik mengenai nilai kebangsaan, sembari melaporkan indikasi tersebut secara berjenjang kepada atasan untuk pembinaan resmi.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghormati pandangannya sebagai kebebasan berpendapat pribadi selama ia masih menyelesaikan tugas administrasinya di kantor dengan baik.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Langsung mendebatnya dengan keras di ruang kerja setiap kali ia melontarkan pernyataan yang meragukan dasar negara.",
+          "weight": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengajak rekan tersebut tetap terlibat dalam kegiatan sosial tim sambil berharap pandangannya akan berubah sendiri seiring waktu.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi B menggabungkan pendekatan humanis-persuasif dengan tanggung jawab deteksi dini melalui jalur pembinaan berjenjang bagi ASN. Opsi E inklusif tetapi tidak menindaklanjuti indikasi ideologis serius, D kontraproduktif, C abai terhadap sumpah setia ASN pada Pancasila, dan A memicu stigma tanpa solusi. Urutan bobot: B(5) > E(4) > D(3) > C(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-035",
+      "topic": "Anti Radikalisme",
+      "subtopic": "Verifikasi konten bermuatan ujaran kebencian",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Anda menerima potongan video di aplikasi pesan singkat yang menampilkan narasi seolah-olah pemerintah sedang melakukan diskriminasi terhadap kelompok masyarakat tertentu disertai ajakan aksi anarkis. Video tersebut dikirim oleh kenalan lama Anda. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera membagikan video tersebut ke grup keluarga dengan tambahan keterangan 'mohon dicek kebenarannya' agar semua orang waspada.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghapus video tersebut dari ponsel Anda tanpa memberi tanggapan apa pun kepada pengirimnya agar tidak memperpanjang urusan.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Menonton video tersebut sampai selesai dan menyimpannya di galeri sebagai bahan referensi pribadi jika sewaktu-waktu dibahas orang lain.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Tidak meneruskan video tersebut, memeriksa faktanya melalui kanal resmi pemerintah atau pemeriksa fakta, lalu meluruskan informasi kepada pengirim secara santun.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta pengirim video tidak lagi mengirim konten bermuatan kebencian kepada Anda tanpa sempat memeriksa konteks kebenaran video tersebut.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D memutus rantai penyebaran provokasi radikal melalui verifikasi fakta dan edukasi balik secara santun kepada pengirim. Opsi E mencegah pengiriman ulang namun belum meluruskan informasi, B pasif, C kurang bijak, dan A ikut menyebarkan konten provokatif. Urutan bobot: D(5) > E(4) > B(3) > C(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-036",
+      "topic": "Anti Radikalisme",
+      "subtopic": "Penguatan literasi wawasan kebangsaan di lingkungan kerja",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Sebagai staf pengelola sumber daya manusia di instansi daerah, Anda diminta menyusun usulan program pencegahan paham intoleransi dan radikalisme bagi pegawai baru yang mayoritas merupakan generasi muda pengguna aktif media sosial. Gagasan yang paling tepat Anda usulkan adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Merancang forum diskusi interaktif tentang moderasi beragama, literasi digital antihoaks, dan studi kasus wawasan kebangsaan yang relevan dengan keseharian ASN.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Mewajibkan seluruh pegawai baru menandatangani surat pernyataan anti radikalisme bermeterai saat hari pertama masuk kerja.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta bagian IT memblokir seluruh akses media sosial di jaringan Wi-Fi kantor agar pegawai tidak terpapar konten radikal saat jam kerja.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyelenggarakan seminar satu arah tentang sejarah Pancasila dengan mendatangkan narasumber akademisi pada masa orientasi pegawai.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengawasi seluruh akun media sosial pribadi pegawai baru secara diam-diam tanpa program edukasi atau sosialisasi pencegahan.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Opsi A paling efektif karena menyentuh kebutuhan generasi muda secara partisipatif, kontekstual, dan membangun daya tangkal literasi digital serta moderasi. Opsi D edukatif namun kurang interaktif, B sekadar administratif, C hanya membatasi akses tanpa pemahaman, dan E mengabaikan pendekatan pembinaan. Urutan bobot: A(5) > D(4) > B(3) > C(2) > E(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-037",
+      "topic": "Anti Radikalisme",
+      "subtopic": "Respons terhadap penyebaran selebaran paham ekstremis",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Saat berjalan menuju kantor pada pagi hari, Anda menemukan beberapa selebaran yang ditempel di papan pengumuman lingkungan sekitar kantor berisi ajakan menolak hukum negara dan seruan kekerasan terhadap aparatur pemerintahan. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memotret selebaran tersebut lalu mengunggahnya ke media sosial pribadi Anda agar menjadi perhatian luas masyarakat setempat.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Langsung merobek dan membuang seluruh selebaran tersebut ke tempat sampah tanpa memberi tahu siapa pun agar suasana tetap tenang.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Mendokumentasikan temuan tersebut secara terbatas, segera melaporkan kepada petugas keamanan lingkungan, pimpinan kantor, dan aparat berwenang setempat.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi ketua RT setempat untuk meminta warga mencabut selebaran tersebut karena papan pengumuman berada di luar pagar kantor Anda.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan selebaran tersebut apa adanya dan melanjutkan perjalanan ke kantor karena merasa bukan kewenangan Anda untuk menanganinya.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi C paling tepat karena mengamankan bukti secara terbatas dan melaporkannya melalui jalur berwenang agar dapat ditangani secara profesional tanpa memicu kepanikan. Opsi D cukup peduli namun belum melibatkan aparat keamanan/pimpinan, B menghilangkan barang bukti, E apatis, dan A justru menyebarluaskan propaganda ekstremis. Urutan bobot: C(5) > D(4) > B(3) > E(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-038",
+      "topic": "Anti Radikalisme",
+      "subtopic": "Menjaga iklim diskusi moderat dan inklusif",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Dalam sesi diskusi santai di ruang istirahat kantor, dua rekan kerja berdebat sengit mengenai isu sosial keagamaan hingga salah satunya mulai melabeli kelompok yang berbeda pandangan sebagai musuh yang tidak layak diajak bekerja sama. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut membela rekan yang menurut Anda argumennya lebih sesuai dengan keyakinan pribadi Anda agar perdebatan segera berakhir.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Menengahi secara tenang, mengingatkan komitmen bersama menjaga kebinekaan dan profesionalisme di tempat kerja, lalu mengalihkan diskusi ke suasana yang konstruktif.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Segera meninggalkan ruang istirahat karena tidak ingin mendengar perdebatan yang membuat suasana makan siang menjadi tidak nyaman.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengajak rekan lain tertawa atau bercanda ringan agar kedua rekan yang berdebat berhenti bicara tanpa menyinggung persoalan pelabelan tersebut.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Merekam perdebatan keduanya diam-diam menggunakan ponsel sebagai bukti apabila suatu hari terjadi konflik yang lebih besar.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi B berperan aktif sebagai perekat persatuan dengan meredakan polarisasi sekaligus meneguhkan nilai moderasi dan kebinekaan secara elegan. Opsi D membantu mencairkan suasana namun tidak meluruskan sikap eksklusif, C menghindar, E tidak etis dan memperkeruh kepercayaan, dan A memperuncing polarisasi. Urutan bobot: B(5) > D(4) > C(3) > E(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-039",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Transisi ke aplikasi layanan terpadu SPBE",
+      "difficulty": "sedang",
+      "diagnostic": true,
+      "stem": "Instansi Anda mulai menerapkan aplikasi Sistem Pemerintahan Berbasis Elektronik (SPBE) terintegrasi yang menggantikan tiga aplikasi lama sekaligus. Pada minggu pertama transisi, antarmuka baru terasa asing dan beberapa fitur masih mengalami penyesuaian sehingga banyak pegawai mengeluh. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menginput data pada aplikasi lama terlebih dahulu sampai seluruh kendala teknis pada aplikasi SPBE baru benar-benar tuntas diperbaiki.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti sosialisasi aplikasi baru hanya sekadar menggugurkan kewajiban absensi sambil berharap kebijakan integrasi tersebut ditunda.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Menggunakan aplikasi baru sesuai petunjuk seadanya dan menunda pengerjaan setiap kali menemukan fitur yang masih membingungkan.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Mempelajari alur aplikasi baru secara aktif, mencatat kendala teknis secara rinci sebagai umpan balik ke tim pengembang, serta berbagi tips penggunaan dengan tim.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Fokus mempelajari fitur aplikasi baru yang berkaitan langsung dengan tugas pribadi Anda agar target kinerja individu tidak terganggu.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D menunjukkan daya adaptasi tinggi terhadap transformasi digital SPBE dengan belajar proaktif, memberi umpan balik konstruktif, dan membantu rekan beradaptasi. Opsi E adaptif namun masih individualistis, C kurang inisiatif, A resisten terhadap transisi, dan B menolak perubahan. Urutan bobot: D(5) > E(4) > C(3) > A(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-040",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Pemanfaatan kecerdasan buatan (AI) secara bertanggung jawab",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Anda perlu menyusun draf awal naskah kajian kebijakan publik dalam waktu singkat. Anda mengetahui bahwa alat kecerdasan buatan (AI) generatif dapat membantu merangkum literatur dan menyusun kerangka tulisan, tetapi dokumen sumber Anda memuat data internal kependudukan yang bersifat rahasia. Langkah Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengunggah seluruh dokumen data internal ke layanan AI publik agar hasil draf kajian cepat selesai dan langsung menyerahkannya ke pimpinan.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak memanfaatkan alat AI sama sekali dalam segala bentuk pekerjaan karena khawatir seluruh teknologi AI tidak aman bagi instansi pemerintah.",
+          "weight": 3
+        },
+        {
+          "key": "C",
+          "text": "Menggunakan AI publik untuk menyusun kerangka tulisan dari dokumen rahasia, lalu menghapus riwayat obrolan setelah selesai digunakan.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Memanfaatkan AI hanya untuk mencari referensi umum tanpa menyentuh data internal, lalu menyalin sebagian besar kalimat AI ke naskah akhir.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Mematuhi kebijakan keamanan data dengan tidak mengunggah data rahasia ke AI publik, menggunakan AI hanya untuk kerangka umum, lalu memverifikasi fakta serta menyunting substansi secara mandiri.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E menerapkan prinsip pemanfaatan AI yang adaptif sekaligus bertanggung jawab: melindungi kerahasiaan data, menjaga akurasi melalui verifikasi manusia, dan tetap memegang kendali substansi. Opsi D aman dari sisi data namun kurang kritis memverifikasi keluaran AI, B menutup diri dari inovasi, C keliru menganggap hapus riwayat cukup aman, dan A melanggar keamanan data negara. Urutan bobot: E(5) > D(4) > B(3) > C(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-041",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Keamanan siber dan perlindungan data pribadi saat kerja hibrida",
+      "difficulty": "sulit",
+      "diagnostic": false,
+      "stem": "Saat mendapat jadwal kerja fleksibel di luar kantor (Work From Anywhere), Anda harus memeriksa basis data penerima bantuan sosial yang memuat Nomor Induk Kependudukan dan alamat warga. Anda sedang berada di kedai kopi umum yang menyediakan jaringan Wi-Fi gratis tanpa kata sandi. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggunakan jaringan pribadi atau VPN resmi instansi, memasang pelindung layar atau memilih tempat privat, serta tidak mengunduh data warga ke perangkat pribadi.",
+          "weight": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunda pemeriksaan data sensitif tersebut hingga Anda kembali ke rumah dengan jaringan pribadi meskipun waktu pengerjaan menjadi sedikit lebih sore.",
+          "weight": 4
+        },
+        {
+          "key": "C",
+          "text": "Tetap menggunakan Wi-Fi gratis kedai kopi tersebut asalkan Anda duduk membelakangi dinding agar layar laptop tidak terlihat pengunjung lain.",
+          "weight": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengunduh seluruh file data penerima bantuan ke flashdisk pribadi saat di kantor sebelumnya agar bisa dibuka luring di kedai kopi tanpa internet.",
+          "weight": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan yang sedang bekerja di kantor untuk membacakan sebagian data yang Anda perlukan melalui panggilan suara di kedai kopi.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi A menerapkan standar keamanan siber dan perlindungan data pribadi secara menyeluruh (jaringan aman/VPN, privasi visual, dan pencegahan kebocoran penyimpanan) tanpa menghambat produktivitas kerja hibrida. Opsi B aman namun menunda pekerjaan, E berisiko kebocoran informasi di ruang publik, C rentan penyadapan jaringan, dan D melanggar tata kelola data pribadi. Urutan bobot: A(5) > B(4) > E(3) > C(2) > D(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-042",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Pengembangan kompetensi digital secara mandiri",
+      "difficulty": "mudah",
+      "diagnostic": false,
+      "stem": "Instansi Anda mengumumkan rencana transformasi layanan berbasis data dan visualisasi digital tahun depan, sementara jadwal pelatihan resmi dari badan diklat baru tersedia enam bulan lagi. Sebagai ASN yang ingin tetap relevan dengan tuntutan kerja, langkah Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu sampai pelatihan resmi dari badan diklat dibuka agar materi yang dipelajari pasti sesuai standar dan dibiayai penuh instansi.",
+          "weight": 3
+        },
+        {
+          "key": "B",
+          "text": "Berharap tugas pengelolaan data digital nantinya hanya dibebankan kepada pegawai muda lulusan bidang informatika saja.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Mulai belajar mandiri melalui kursus daring tepercaya dan mempraktikkan keterampilan dasar pengolahan data pada pekerjaan harian sambil menanti diklat resmi.",
+          "weight": 5
+        },
+        {
+          "key": "D",
+          "text": "Membaca sekilas artikel mengenai tren visualisasi data di waktu senggang agar tidak terlalu tertinggal saat rapat perencanaan.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta atasan menunda penerapan sistem baru di unit Anda sampai seluruh pegawai selesai mengikuti diklat resmi.",
+          "weight": 2
+        }
+      ],
+      "explanation": "Opsi C menunjukkan semangat pembelajar sepanjang hayat (digital upskilling) yang proaktif dan langsung menghubungkan pembelajaran dengan praktik kerja. Opsi D cukup ada inisiatif namun belum terstruktur, A pasif menunggu, E menghambat transformasi, dan B menolak berkembang. Urutan bobot: C(5) > D(4) > A(3) > E(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-043",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Penanganan hoaks digital dan deepfake yang mencatut instansi",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Beredar cepat di media sosial sebuah video rekayasa AI (deepfake) yang menyerupai pimpinan instansi Anda mengumumkan pembagian bantuan tunai dengan syarat warga mengklik tautan mencurigakan dan mengisi data rekening. Beberapa warga mulai menghubungi nomor layanan kantor Anda untuk menanyakan kebenarannya. Tindakan Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan saja video tersebut beredar karena masyarakat saat ini seharusnya sudah cerdas membedakan mana video asli dan mana penipuan.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Segera memberi tahu warga bahwa video itu hoaks penipuan, melaporkan tautan serta video ke tim humas dan keamanan siber instansi agar klarifikasi resmi segera diterbitkan.",
+          "weight": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjawab pertanyaan warga yang menelepon satu per satu bahwa tidak ada program bantuan tersebut tanpa melaporkannya ke bagian humas.",
+          "weight": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengklik tautan mencurigakan tersebut dari komputer kantor terlebih dahulu untuk memastikan isi formulir penipuannya sebelum melapor.",
+          "weight": 2
+        },
+        {
+          "key": "E",
+          "text": "Menunggu pimpinan memberikan pernyataan terlebih dahulu di rapat pagi esok hari sebelum menjawab pertanyaan warga.",
+          "weight": 3
+        }
+      ],
+      "explanation": "Opsi B sigap melindungi masyarakat dari penipuan digital (phishing/deepfake) sekaligus mengaktifkan respons institusional melalui humas dan tim siber. Opsi C membantu secara terbatas, E terlalu lambat saat ancaman aktif berlangsung, D membahayakan keamanan perangkat kantor, dan A abai terhadap publik. Urutan bobot: B(5) > C(4) > E(3) > D(2) > A(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-044",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Kolaborasi efektif dalam sistem kerja hibrida",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Unit Anda mulai menerapkan sistem kerja hibrida sehingga sebagian anggota tim bekerja dari kantor dan sebagian lainnya bekerja dari lokasi lain. Pada dua minggu awal, koordinasi sering tersendat karena progres tugas tidak saling terpantau. Sebagai anggota tim, usulan dan sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan agar sistem kerja hibrida dibatalkan saja dan seluruh pegawai kembali wajib masuk kantor penuh setiap hari.",
+          "weight": 2
+        },
+        {
+          "key": "B",
+          "text": "Tetap bekerja sendiri sesuai bagian masing-masing dan baru melaporkan hasil saat rapat evaluasi bulanan berlangsung.",
+          "weight": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengirimkan pesan pribadi satu per satu kepada rekan tim setiap sore untuk menanyakan sampai mana pekerjaan mereka.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Membuat catatan progres kerja pribadi di dokumen daring agar atasan dapat memantau kinerja Anda dengan mudah.",
+          "weight": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan penggunaan papan kolaborasi daring bersama, pembaruan progres singkat harian, serta kesepakatan jam respons agar koordinasi hibrida tetap transparan.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Opsi E membangun sistem kolaborasi digital yang terstruktur, transparan, dan adaptif terhadap pola kerja hibrida modern. Opsi D hanya menyelesaikan visibilitas individu, C tidak efisien dan rawan miskomunikasi, A menolak fleksibilitas kerja, dan B memutus koordinasi tim. Urutan bobot: E(5) > D(4) > C(3) > A(2) > B(1).",
+      "status": "published"
+    },
+    {
+      "id": "TKP-045",
+      "topic": "Adaptasi terhadap Perkembangan TIK",
+      "subtopic": "Penerapan tanda tangan elektronik dan keamanan kredensial",
+      "difficulty": "sedang",
+      "diagnostic": false,
+      "stem": "Instansi Anda telah menerapkan Tanda Tangan Elektronik (TTE) tersertifikasi untuk mempercepat pengesahan surat dinas. Suatu hari, atasan Anda sedang berada di luar kota dengan sinyal tidak stabil dan meminta Anda masuk ke akun TTE miliknya menggunakan kata sandi serta kode OTP miliknya agar surat mendesak cepat ditandatangani. Sikap Anda adalah ....",
+      "figure_svg": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung masuk ke akun TTE atasan sesuai arahannya karena ada perintah langsung dan surat tersebut sangat mendesak untuk dikirim.",
+          "weight": 1
+        },
+        {
+          "key": "B",
+          "text": "Masuk ke akun TTE atasan setelah meminta bukti persetujuan tertulis melalui pesan singkat agar Anda merasa lebih aman secara pribadi.",
+          "weight": 2
+        },
+        {
+          "key": "C",
+          "text": "Menolak permintaan atasan secara kaku dan membiarkan surat mendesak tersebut tertunda sampai atasan kembali ke kantor tiga hari lagi.",
+          "weight": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak penggunaan kredensial TTE pribadi atasan secara santun dan menawarkan pelimpahan wewenang sah atau menunggu sinyal stabil.",
+          "weight": 5
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan bahwa Anda tidak berani memakai akun TTE miliknya dan menyarankan surat dikirim sementara dalam bentuk draf tanpa tanda tangan.",
+          "weight": 4
+        }
+      ],
+      "explanation": "Opsi D menjaga integritas hukum dan keamanan siber TTE (yang bersifat personal dan tidak dapat dipindahtangankan) sekaligus menawarkan alternatif tata kelola yang sah. Opsi E menghindari pelanggaran kredensial tetapi solusi drafnya kurang tuntas, C kaku tanpa solusi, sedangkan B dan A melanggar ketentuan keamanan TTE. Urutan bobot: D(5) > E(4) > C(3) > B(2) > A(1).",
+      "status": "published"
+    }
+  ]
+}
