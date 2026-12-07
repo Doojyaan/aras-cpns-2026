@@ -1,3 +1,13 @@
+---
+title: ARAS CPNS 2026
+emoji: 🎯
+colorFrom: gray
+colorTo: red
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # ARAS — Pemetaan Formasi & Persiapan CPNS 2026/2027
 
 **ARAS** *(Ambang Presisi CPNS 2026)* adalah aplikasi web belajar dan pemetaan formasi CPNS Tahun Anggaran 2026 (kalender 2026–2027) berbahasa Indonesia yang dirancang khusus untuk dua pengguna privat: **Adit** *(Syahadatul Aditya — S-1 Teknik Informatika)* dan **Debby** *(Debby Amanda Rosaline Pannuw — S-1 Informatika)*, responsif di HP (`375px`), tablet (`768px`), dan desktop (`1440px`).

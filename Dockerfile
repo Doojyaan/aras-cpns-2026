@@ -20,18 +20,26 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates libsqlite3-0 \
     && rm -rf /var/lib/apt/lists/*
 
+# Create non-root user UID 1000 (required by Hugging Face Spaces)
+RUN useradd -m -u 1000 user
+
 WORKDIR /app/backend
 COPY --from=backend-builder /app/backend/target/release/ruang-siap-cli /app/backend/ruang-siap-cli
 COPY --from=backend-builder /app/backend/config /app/backend/config
 COPY --from=frontend-builder /app/frontend/dist /app/frontend/dist
 COPY data /app/data
 
-# Remove any local SQLite files if accidentally copied
-RUN rm -f /app/data/*.db /app/data/*.db-wal /app/data/*.db-shm
+# Remove any local SQLite files if accidentally copied and ensure UID 1000 owns /app
+RUN rm -f /app/data/*.db /app/data/*.db-wal /app/data/*.db-shm \
+    && chown -R user:user /app
+
+USER user
 
 ENV LOCO_ENV=production
-ENV PORT=10000
+ENV PORT=7860
 ENV DATABASE_URL=sqlite:///app/data/ruang_siap.db?mode=rwc
+ENV SEED_ADIT_NICKNAME=Adit
+ENV SEED_PARTNER_NICKNAME=Debby
 
-EXPOSE 10000
+EXPOSE 7860
 CMD ["/app/backend/ruang-siap-cli", "start"]

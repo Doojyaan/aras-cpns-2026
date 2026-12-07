@@ -45,7 +45,11 @@ pub fn build_session_cookie(raw_token: String) -> Cookie<'static> {
         .path("/")
         .http_only(true)
         .secure(is_prod)
-        .same_site(SameSite::Lax)
+        .same_site(if is_prod {
+            SameSite::None
+        } else {
+            SameSite::Lax
+        })
         .max_age(cookie::time::Duration::days(SESSION_TTL_DAYS))
         .build()
 }
@@ -58,7 +62,11 @@ pub fn build_clear_session_cookie() -> Cookie<'static> {
         .path("/")
         .http_only(true)
         .secure(is_prod)
-        .same_site(SameSite::Lax)
+        .same_site(if is_prod {
+            SameSite::None
+        } else {
+            SameSite::Lax
+        })
         .max_age(cookie::time::Duration::seconds(0))
         .build()
 }
