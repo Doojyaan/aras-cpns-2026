@@ -5,7 +5,7 @@ use std::{
 };
 
 use chrono::{DateTime, Duration, Utc};
-use sea_orm::{ConnectionTrait, DatabaseBackend, DatabaseConnection, Statement, Value};
+use sea_orm::{ConnectionTrait, DatabaseConnection, Value};
 use serde::{Deserialize, Serialize};
 use uuid::Uuid;
 
@@ -312,8 +312,7 @@ pub async fn import_questions_dir(
         let linked_roles_json =
             serde_json::to_string(&pkg.meta.linked_roles).unwrap_or_else(|_| "[]".into());
 
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO question_packages (package_id, title, exam_kind, content_label, linked_roles_json, ruleset_code, version, status, review_json, imported_at)
              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
              ON CONFLICT(package_id) DO UPDATE SET
@@ -343,8 +342,7 @@ pub async fn import_questions_dir(
         .map_err(|e| format!("Gagal upsert package {}: {e}", pkg.meta.package_id))?;
 
         let review_id = format!("REV-{}", pkg.meta.package_id);
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO content_reviews (id, package_id, reviewed_by, reviewed_at, notes, status)
              VALUES (?, ?, ?, ?, ?, 'approved')
              ON CONFLICT(id) DO UPDATE SET
@@ -371,8 +369,7 @@ pub async fn import_questions_dir(
                 _ => Value::String(None),
             };
 
-            db.execute_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
+            db.execute_raw(crate::db::stmt(db,
                 "INSERT INTO questions (id, package_id, section, topic, subtopic, difficulty, is_diagnostic, stem, figure_svg, explanation, status, sort_order)
                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                  ON CONFLICT(id) DO UPDATE SET
@@ -407,8 +404,7 @@ pub async fn import_questions_dir(
             report.questions_upserted += 1;
 
             for opt in &q.options {
-                db.execute_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+                db.execute_raw(crate::db::stmt(db,
                     "INSERT INTO question_options (question_id, option_key, option_text, weight)
                      VALUES (?, ?, ?, ?)
                      ON CONFLICT(question_id, option_key) DO UPDATE SET
@@ -577,9 +573,7 @@ pub struct SaveAnswerInput {
    ============================================================ */
 
 pub async fn list_packages(db: &DatabaseConnection) -> Result<Vec<PackageSummaryDto>, ApiError> {
-    let pkg_rows = db
-        .query_all_raw(Statement::from_string(
-            DatabaseBackend::Sqlite,
+    let pkg_rows = db.query_all_raw(crate::db::stmt_raw(db,
             "SELECT p.package_id, p.title, p.exam_kind, p.content_label, p.linked_roles_json, p.ruleset_code,
                     COALESCE(r.duration_minutes, 100) AS duration_minutes,
                     COALESCE(r.accessibility_duration_minutes, 130) AS accessibility_duration_minutes
@@ -608,9 +602,7 @@ pub async fn list_packages(db: &DatabaseConnection) -> Result<Vec<PackageSummary
         let accessibility_duration_minutes: i32 =
             pr.try_get("", "accessibility_duration_minutes").unwrap_or(130);
 
-        let q_rows = db
-            .query_all_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
+        let q_rows = db.query_all_raw(crate::db::stmt(db,
                 "SELECT section, topic, is_diagnostic
                  FROM questions
                  WHERE package_id = ? AND status = 'published'
@@ -672,9 +664,7 @@ async fn load_ruleset_for_code(
     db: &DatabaseConnection,
     ruleset_code: &str,
 ) -> Result<(String, String, i32, i32, String), ApiError> {
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT id, code, duration_minutes, accessibility_duration_minutes, config_json
              FROM rulesets WHERE code = ?",
             vec![Value::from(ruleset_code.to_string())],
@@ -712,9 +702,7 @@ pub async fn start_attempt(
     }
 
     // Check if user already has an active attempt; auto-finalize if past deadline
-    let existing_active = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let existing_active = db.query_all_raw(crate::db::stmt(db,
             "SELECT id, deadline_at FROM attempts WHERE user_id = ? AND status = 'active'",
             vec![Value::from(user.id.clone())],
         ))
@@ -735,9 +723,7 @@ pub async fn start_attempt(
     }
 
     // Verify package exists
-    let pkg_row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let pkg_row = db.query_one_raw(crate::db::stmt(db,
             "SELECT package_id, ruleset_code FROM question_packages WHERE package_id = ? AND status = 'published'",
             vec![Value::from(input.package_id.clone())],
         ))
@@ -761,9 +747,7 @@ pub async fn start_attempt(
 
     let question_ids: Vec<String> = match mode.as_str() {
         "simulasi" => {
-            let rows = db
-                .query_all_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+            let rows = db.query_all_raw(crate::db::stmt(db,
                     "SELECT id FROM questions
                      WHERE package_id = ? AND status = 'published'
                      ORDER BY CASE section WHEN 'TWK' THEN 0 WHEN 'TIU' THEN 1 WHEN 'TKP' THEN 2 ELSE 9 END, sort_order ASC",
@@ -775,9 +759,7 @@ pub async fn start_attempt(
                 .collect()
         }
         "diagnosis" => {
-            let rows = db
-                .query_all_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+            let rows = db.query_all_raw(crate::db::stmt(db,
                     "SELECT id FROM questions
                      WHERE package_id = ? AND status = 'published' AND is_diagnostic = 1
                      ORDER BY CASE section WHEN 'TWK' THEN 0 WHEN 'TIU' THEN 1 WHEN 'TKP' THEN 2 ELSE 9 END, sort_order ASC",
@@ -790,8 +772,7 @@ pub async fn start_attempt(
         }
         "skb" => {
             let rows = if let Some(ref tp) = topic_filter {
-                db.query_all_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+                db.query_all_raw(crate::db::stmt(db,
                     "SELECT id FROM questions
                      WHERE package_id = ? AND status = 'published' AND section = 'SKB' AND topic = ?
                      ORDER BY sort_order ASC",
@@ -802,8 +783,7 @@ pub async fn start_attempt(
                 ))
                 .await?
             } else {
-                db.query_all_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+                db.query_all_raw(crate::db::stmt(db,
                     "SELECT id FROM questions
                      WHERE package_id = ? AND status = 'published' AND section = 'SKB'
                      ORDER BY sort_order ASC",
@@ -823,8 +803,7 @@ pub async fn start_attempt(
                 return Err(ApiError::bad_request("Section harus TWK, TIU, TKP, atau SKB."));
             }
             let rows = if let Some(ref tp) = topic_filter {
-                db.query_all_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+                db.query_all_raw(crate::db::stmt(db,
                     "SELECT id FROM questions
                      WHERE package_id = ? AND status = 'published' AND section = ? AND topic = ?
                      ORDER BY sort_order ASC",
@@ -836,8 +815,7 @@ pub async fn start_attempt(
                 ))
                 .await?
             } else {
-                db.query_all_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+                db.query_all_raw(crate::db::stmt(db,
                     "SELECT id FROM questions
                      WHERE package_id = ? AND status = 'published' AND section = ?
                      ORDER BY sort_order ASC",
@@ -877,8 +855,7 @@ pub async fn start_attempt(
     let deadline_at = now + Duration::seconds(duration_seconds as i64);
     let need_cat = normalize_need_category(&user.need_category);
 
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO attempts (
             id, user_id, package_id, mode, section, topic, ruleset_id, ruleset_code,
             ruleset_config_json, need_category, status, duration_seconds, started_at, deadline_at
@@ -908,8 +885,7 @@ pub async fn start_attempt(
     .await?;
 
     for (idx, qid) in question_ids.iter().enumerate() {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO attempt_items (attempt_id, position, question_id) VALUES (?, ?, ?)",
             vec![
                 Value::from(attempt_id.clone()),
@@ -928,9 +904,7 @@ pub async fn get_attempt_state(
     attempt_id: &str,
     user_id: &str,
 ) -> Result<AttemptStateDto, ApiError> {
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT id, package_id, mode, section, topic, status, started_at, deadline_at, duration_seconds
              FROM attempts WHERE id = ? AND user_id = ?",
             vec![
@@ -972,9 +946,7 @@ pub async fn get_attempt_state(
         });
     }
 
-    let item_rows = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let item_rows = db.query_all_raw(crate::db::stmt(db,
             "SELECT ai.position, q.id AS question_id, q.section, q.topic, q.stem, q.figure_svg,
                     aa.selected_key, COALESCE(aa.flagged, 0) AS flagged, COALESCE(aa.answer_version, 0) AS answer_version
              FROM attempt_items ai
@@ -986,9 +958,7 @@ pub async fn get_attempt_state(
         ))
         .await?;
 
-    let opt_rows = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let opt_rows = db.query_all_raw(crate::db::stmt(db,
             "SELECT qo.question_id, qo.option_key, qo.option_text
              FROM attempt_items ai
              JOIN question_options qo ON qo.question_id = ai.question_id
@@ -1064,9 +1034,7 @@ pub async fn save_answer(
         _ => None,
     };
 
-    let attempt_row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let attempt_row = db.query_one_raw(crate::db::stmt(db,
             "SELECT status, deadline_at FROM attempts WHERE id = ? AND user_id = ?",
             vec![
                 Value::from(attempt_id.to_string()),
@@ -1095,9 +1063,7 @@ pub async fn save_answer(
     }
 
     // Verify item exists in attempt
-    let item_exists = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let item_exists = db.query_one_raw(crate::db::stmt(db,
             "SELECT position FROM attempt_items WHERE attempt_id = ? AND position = ?",
             vec![Value::from(attempt_id.to_string()), Value::from(position)],
         ))
@@ -1107,9 +1073,7 @@ pub async fn save_answer(
     }
 
     // Check current answer_version
-    let existing = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let existing = db.query_one_raw(crate::db::stmt(db,
             "SELECT selected_key, flagged, answer_version, saved_at
              FROM attempt_answers WHERE attempt_id = ? AND position = ?",
             vec![Value::from(attempt_id.to_string()), Value::from(position)],
@@ -1140,8 +1104,7 @@ pub async fn save_answer(
     }
 
     let saved_at = now.to_rfc3339();
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO attempt_answers (attempt_id, position, selected_key, flagged, answer_version, saved_at)
          VALUES (?, ?, ?, ?, ?, ?)
          ON CONFLICT(attempt_id, position) DO UPDATE SET
@@ -1178,9 +1141,7 @@ async fn finalize_attempt_internal(
     user_id: &str,
     requested_reason: &str,
 ) -> Result<AttemptResultDto, ApiError> {
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT id, package_id, mode, section, topic, ruleset_code, ruleset_config_json,
                     need_category, status, started_at, deadline_at, duration_seconds, result_json
              FROM attempts WHERE id = ? AND user_id = ?",
@@ -1215,9 +1176,7 @@ async fn finalize_attempt_internal(
     let ruleset: SkdRulesetConfig = serde_json::from_str(&ruleset_config_json)
         .map_err(|e| ApiError::internal(format!("Konfigurasi ruleset tidak valid: {e}")))?;
 
-    let item_rows = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let item_rows = db.query_all_raw(crate::db::stmt(db,
             "SELECT ai.position, q.id AS question_id, q.section, q.topic, q.stem, q.figure_svg, q.explanation,
                     aa.selected_key, COALESCE(aa.flagged, 0) AS flagged
              FROM attempt_items ai
@@ -1229,9 +1188,7 @@ async fn finalize_attempt_internal(
         ))
         .await?;
 
-    let opt_rows = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let opt_rows = db.query_all_raw(crate::db::stmt(db,
             "SELECT qo.question_id, qo.option_key, qo.option_text, qo.weight
              FROM attempt_items ai
              JOIN question_options qo ON qo.question_id = ai.question_id
@@ -1320,8 +1277,7 @@ async fn finalize_attempt_internal(
     };
 
     // Atomic conditional update so concurrent finish calls are idempotent
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "UPDATE attempts
          SET status = 'finished',
              finish_reason = ?,
@@ -1345,9 +1301,7 @@ async fn finalize_attempt_internal(
     .await?;
 
     // Return canonical stored result
-    let stored = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let stored = db.query_one_raw(crate::db::stmt(db,
             "SELECT result_json FROM attempts WHERE id = ? AND user_id = ?",
             vec![
                 Value::from(attempt_id.to_string()),
@@ -1379,9 +1333,7 @@ pub async fn get_attempt_result(
     attempt_id: &str,
     user_id: &str,
 ) -> Result<AttemptResultDto, ApiError> {
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT status, deadline_at, result_json FROM attempts WHERE id = ? AND user_id = ?",
             vec![
                 Value::from(attempt_id.to_string()),
@@ -1417,9 +1369,7 @@ pub async fn list_attempts(
     db: &DatabaseConnection,
     user_id: &str,
 ) -> Result<Vec<AttemptSummaryDto>, ApiError> {
-    let rows = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let rows = db.query_all_raw(crate::db::stmt(db,
             "SELECT a.id, a.package_id, a.mode, a.section, a.topic, a.status,
                     a.started_at, a.deadline_at, a.finished_at, a.total_score, a.max_total, a.passed_all,
                     (SELECT COUNT(*) FROM attempt_items ai WHERE ai.attempt_id = a.id) AS question_count,
@@ -1463,9 +1413,7 @@ pub async fn list_bookmarks(
     db: &DatabaseConnection,
     user_id: &str,
 ) -> Result<Vec<BookmarkItemDto>, ApiError> {
-    let rows = db
-        .query_all_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let rows = db.query_all_raw(crate::db::stmt(db,
             "SELECT b.question_id, q.package_id, q.section, q.topic, q.stem, b.note, b.created_at
              FROM question_bookmarks b
              JOIN questions q ON q.id = b.question_id
@@ -1496,9 +1444,7 @@ pub async fn upsert_bookmark(
     question_id: &str,
     note: &str,
 ) -> Result<(), ApiError> {
-    let exists = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let exists = db.query_one_raw(crate::db::stmt(db,
             "SELECT id FROM questions WHERE id = ?",
             vec![Value::from(question_id.to_string())],
         ))
@@ -1508,8 +1454,7 @@ pub async fn upsert_bookmark(
     }
 
     let now = Utc::now().to_rfc3339();
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO question_bookmarks (user_id, question_id, note, created_at)
          VALUES (?, ?, ?, ?)
          ON CONFLICT(user_id, question_id) DO UPDATE SET note = excluded.note",
@@ -1529,8 +1474,7 @@ pub async fn remove_bookmark(
     user_id: &str,
     question_id: &str,
 ) -> Result<(), ApiError> {
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "DELETE FROM question_bookmarks WHERE user_id = ? AND question_id = ?",
         vec![
             Value::from(user_id.to_string()),

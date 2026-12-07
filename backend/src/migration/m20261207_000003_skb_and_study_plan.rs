@@ -34,7 +34,7 @@ impl MigrationTrait for Migration {
             // Ignore duplicate column error if re-run on already altered table
             if let Err(err) = db.execute_unprepared(stmt).await {
                 let msg = err.to_string().to_lowercase();
-                if !msg.contains("duplicate column") {
+                if !msg.contains("duplicate column") && !msg.contains("already exists") {
                     return Err(err);
                 }
             }

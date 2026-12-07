@@ -12,7 +12,7 @@ use loco_rs::{
     environment::Environment,
     task::Tasks,
 };
-use sea_orm::{ConnectionTrait, DatabaseBackend, Statement};
+use sea_orm::{ConnectionTrait, DatabaseBackend};
 use tower_http::services::{ServeDir, ServeFile};
 
 use crate::{
@@ -47,10 +47,12 @@ impl Hooks for App {
     }
 
     async fn after_context(ctx: AppContext) -> Result<AppContext> {
-        let _ = ctx
-            .db
-            .execute_unprepared("PRAGMA foreign_keys = ON; PRAGMA journal_mode = WAL;")
-            .await;
+        if ctx.db.get_database_backend() == DatabaseBackend::Sqlite {
+            let _ = ctx
+                .db
+                .execute_unprepared("PRAGMA foreign_keys = ON; PRAGMA journal_mode = WAL;")
+                .await;
+        }
         Ok(ctx)
     }
 
@@ -58,10 +60,7 @@ impl Hooks for App {
         // Ensure 2 private users and official dataset are ready on first local boot (idempotent)
         let user_cnt = ctx
             .db
-            .query_one_raw(Statement::from_string(
-                DatabaseBackend::Sqlite,
-                "SELECT COUNT(*) AS cnt FROM users".to_string(),
-            ))
+            .query_one_raw(crate::db::stmt_raw(&ctx.db, "SELECT COUNT(*) AS cnt FROM users"))
             .await?
             .and_then(|r| r.try_get::<i64>("", "cnt").ok())
             .unwrap_or(0);
@@ -77,10 +76,7 @@ impl Hooks for App {
 
         let form_cnt = ctx
             .db
-            .query_one_raw(Statement::from_string(
-                DatabaseBackend::Sqlite,
-                "SELECT COUNT(*) AS cnt FROM formations".to_string(),
-            ))
+            .query_one_raw(crate::db::stmt_raw(&ctx.db, "SELECT COUNT(*) AS cnt FROM formations"))
             .await?
             .and_then(|r| r.try_get::<i64>("", "cnt").ok())
             .unwrap_or(0);
@@ -92,10 +88,7 @@ impl Hooks for App {
 
         let q_cnt = ctx
             .db
-            .query_one_raw(Statement::from_string(
-                DatabaseBackend::Sqlite,
-                "SELECT COUNT(*) AS cnt FROM questions".to_string(),
-            ))
+            .query_one_raw(crate::db::stmt_raw(&ctx.db, "SELECT COUNT(*) AS cnt FROM questions"))
             .await?
             .and_then(|r| r.try_get::<i64>("", "cnt").ok())
             .unwrap_or(0);

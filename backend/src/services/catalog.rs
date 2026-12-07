@@ -2,7 +2,7 @@ use std::collections::{HashMap, HashSet};
 use std::path::Path;
 
 use chrono::{FixedOffset, NaiveDate, Utc};
-use sea_orm::{ConnectionTrait, DatabaseBackend, DatabaseConnection, DbErr, Statement, Value};
+use sea_orm::{ConnectionTrait, DatabaseConnection, DbErr, Value};
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Deserialize, Serialize)]
@@ -380,8 +380,7 @@ pub async fn import_data_dir(
 
     // 1. Upsert sources
     for s in &dataset.sources.sources {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO sources (source_id, url, portal_url, issuer, doc_number, title, published_date, checked_at, scope, reference_pages, status, version, supersedes_source_id, notes)
              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
              ON CONFLICT(source_id) DO UPDATE SET
@@ -428,8 +427,7 @@ pub async fn import_data_dir(
             .or_insert_with(|| (f.agency_name.clone(), f.source_url.clone()));
     }
     for (code, (name, portal_url)) in seen_agencies {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO agencies (code, name, portal_url, sscasn_registered)
              VALUES (?, ?, ?, 1)
              ON CONFLICT(code) DO UPDATE SET
@@ -453,8 +451,7 @@ pub async fn import_data_dir(
             }
         };
 
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO formations (
                 id, fiscal_year, agency_code, job_title, formation_code, education_level,
                 raw_qualifications, match_s1_informatika, match_s1_teknik_informatika,
@@ -532,8 +529,7 @@ pub async fn import_data_dir(
         report.formations_upserted += 1;
 
         // Replace qualifications deterministically for this formation (idempotent)
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "DELETE FROM qualifications WHERE formation_id = ?",
             vec![Value::from(f.formation_id.clone())],
         ))
@@ -551,8 +547,7 @@ pub async fn import_data_dir(
                 continue;
             }
             let level = infer_level_from_label(label, &f.education_level);
-            db.execute_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
+            db.execute_raw(crate::db::stmt(db,
                 "INSERT INTO qualifications (id, formation_id, raw_label, normalized_label, education_level, match_type, scope_agency_code, evidence_source_id)
                  VALUES (?, ?, ?, ?, ?, 'tercantum', NULL, ?)",
                 vec![
@@ -573,8 +568,7 @@ pub async fn import_data_dir(
         if f.agency_code == "KEMLU" && f.match_s1_informatika.eq_ignore_ascii_case("Padanan resmi") {
             let norm_inf = normalize_major("S-1 Informatika");
             if seen_norm.insert(norm_inf.clone()) {
-                db.execute_raw(Statement::from_sql_and_values(
-                    DatabaseBackend::Sqlite,
+                db.execute_raw(crate::db::stmt(db,
                     "INSERT INTO qualifications (id, formation_id, raw_label, normalized_label, education_level, match_type, scope_agency_code, evidence_source_id)
                      VALUES (?, ?, 'S-1 Informatika', ?, 'S-1', 'padanan_resmi', 'KEMLU', 'SRC-KEMLU-FAQ-2026')",
                     vec![
@@ -592,8 +586,7 @@ pub async fn import_data_dir(
 
     // 4. Upsert schedule events
     for ev in &dataset.schedules.events {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO schedule_events (event_id, fiscal_year, calendar_year_label, agency_code, stage_name, start_date, end_date, close_time_wib, time_precision, source_id, status, notes, checked_at)
              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
              ON CONFLICT(event_id) DO UPDATE SET
@@ -674,8 +667,7 @@ pub async fn import_data_dir(
     ];
 
     for r in rulesets {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO rulesets (id, code, name, exam_kind, fiscal_year, version, duration_minutes, accessibility_duration_minutes, config_json, source_id, is_active)
              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
              ON CONFLICT(id) DO UPDATE SET
@@ -711,8 +703,7 @@ pub async fn mark_formation_superseded(
     db: &DatabaseConnection,
     formation_id: &str,
 ) -> Result<(), DbErr> {
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "UPDATE formations SET lifecycle_status = 'superseded' WHERE id = ?",
         vec![Value::from(formation_id.to_string())],
     ))

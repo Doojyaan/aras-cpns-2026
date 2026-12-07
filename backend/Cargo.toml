@@ -13,9 +13,9 @@ name = "ruang-siap-cli"
 path = "src/bin/main.rs"
 
 [dependencies]
-loco-rs = { version = "1.4.0", default-features = false, features = ["auth_session", "cli", "with-db", "db-sqlite", "compression"] }
-sea-orm = { version = "2.0", features = ["runtime-tokio-rustls", "sqlx-sqlite", "macros"] }
-sea-orm-migration = { version = "2.0", default-features = false, features = ["runtime-tokio-rustls", "sqlx-sqlite"] }
+loco-rs = { version = "1.4.0", default-features = false, features = ["auth_session", "cli", "with-db", "db-sqlite", "db-postgres", "compression"] }
+sea-orm = { version = "2.0", features = ["runtime-tokio-rustls", "sqlx-sqlite", "sqlx-postgres", "macros"] }
+sea-orm-migration = { version = "2.0", default-features = false, features = ["runtime-tokio-rustls", "sqlx-sqlite", "sqlx-postgres"] }
 axum = "0.8.1"
 axum-extra = { version = "0.10", features = ["cookie"] }
 cookie = "0.18"

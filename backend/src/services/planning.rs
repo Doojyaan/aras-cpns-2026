@@ -1,5 +1,5 @@
 use chrono::{Duration, Utc};
-use sea_orm::{ConnectionTrait, DatabaseBackend, DatabaseConnection, Statement, Value};
+use sea_orm::{ConnectionTrait, DatabaseConnection, Value};
 use serde::{Deserialize, Serialize};
 
 use crate::error::ApiError;
@@ -62,9 +62,7 @@ async fn load_or_default_plan(
     db: &DatabaseConnection,
     user_id: &str,
 ) -> Result<StudyPlanDto, ApiError> {
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT weekly_target_sessions, weekly_target_questions, focus_topics_json, notes, updated_at
              FROM study_plans WHERE user_id = ?",
             vec![Value::from(user_id.to_string())],
@@ -103,9 +101,7 @@ async fn compute_weekly_progress(
 ) -> Result<WeeklyProgressDto, ApiError> {
     let cutoff = (Utc::now() - Duration::days(7)).to_rfc3339();
 
-    let sess_row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let sess_row = db.query_one_raw(crate::db::stmt(db,
             "SELECT COUNT(*) AS cnt FROM attempts
              WHERE user_id = ? AND status = 'finished' AND finished_at >= ?",
             vec![Value::from(user_id.to_string()), Value::from(cutoff.clone())],
@@ -115,9 +111,7 @@ async fn compute_weekly_progress(
         .and_then(|r| r.try_get::<i64>("", "cnt").ok())
         .unwrap_or(0) as i32;
 
-    let ans_row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let ans_row = db.query_one_raw(crate::db::stmt(db,
             "SELECT COUNT(*) AS cnt
              FROM attempt_answers aa
              JOIN attempts a ON a.id = aa.attempt_id
@@ -129,9 +123,7 @@ async fn compute_weekly_progress(
         .and_then(|r| r.try_get::<i64>("", "cnt").ok())
         .unwrap_or(0) as i32;
 
-    let latest_skd = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let latest_skd = db.query_one_raw(crate::db::stmt(db,
             "SELECT a.total_score
              FROM attempts a
              JOIN question_packages p ON p.package_id = a.package_id
@@ -142,9 +134,7 @@ async fn compute_weekly_progress(
         .await?
         .and_then(|r| r.try_get::<i32>("", "total_score").ok());
 
-    let latest_skb = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let latest_skb = db.query_one_raw(crate::db::stmt(db,
             "SELECT a.total_score
              FROM attempts a
              JOIN question_packages p ON p.package_id = a.package_id
@@ -155,9 +145,7 @@ async fn compute_weekly_progress(
         .await?
         .and_then(|r| r.try_get::<i32>("", "total_score").ok());
 
-    let sl_row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let sl_row = db.query_one_raw(crate::db::stmt(db,
             "SELECT COUNT(*) AS cnt FROM shortlists WHERE user_id = ?",
             vec![Value::from(user_id.to_string())],
         ))
@@ -176,9 +164,7 @@ async fn compute_weekly_progress(
 }
 
 async fn get_user_consent(db: &DatabaseConnection, user_id: &str) -> Result<bool, ApiError> {
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT share_progress FROM partner_consents WHERE user_id = ?",
             vec![Value::from(user_id.to_string())],
         ))
@@ -202,9 +188,7 @@ pub async fn get_planning_overview(
     let mut partner_summary = None;
 
     if my_share_consent {
-        let other = db
-            .query_one_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
+        let other = db.query_one_raw(crate::db::stmt(db,
                 "SELECT id, nickname, exact_major_name FROM users WHERE id != ? ORDER BY created_at ASC LIMIT 1",
                 vec![Value::from(user_id.to_string())],
             ))
@@ -266,8 +250,7 @@ pub async fn update_study_plan(
     let topics_json = serde_json::to_string(&cleaned_topics).unwrap_or_else(|_| "[]".into());
     let now = Utc::now().to_rfc3339();
 
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO study_plans (user_id, weekly_target_sessions, weekly_target_questions, focus_topics_json, notes, updated_at)
          VALUES (?, ?, ?, ?, ?, ?)
          ON CONFLICT(user_id) DO UPDATE SET
@@ -296,8 +279,7 @@ pub async fn update_partner_consent(
     share_progress: bool,
 ) -> Result<PlanningOverviewDto, ApiError> {
     let now = Utc::now().to_rfc3339();
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO partner_consents (user_id, share_progress, updated_at)
          VALUES (?, ?, ?)
          ON CONFLICT(user_id) DO UPDATE SET

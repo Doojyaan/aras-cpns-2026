@@ -4,7 +4,7 @@ use axum_extra::extract::CookieJar;
 use chrono::{Duration, Utc};
 use cookie::{Cookie, SameSite};
 use loco_rs::{app::AppContext, hash};
-use sea_orm::{ConnectionTrait, DatabaseBackend, DatabaseConnection, DbErr, Statement, Value};
+use sea_orm::{ConnectionTrait, DatabaseConnection, DbErr, Value};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use uuid::Uuid;
@@ -77,9 +77,7 @@ pub async fn authenticate_user(
     password: &str,
 ) -> Result<Option<(UserProfile, String)>, DbErr> {
     let normalized_email = email.trim().to_lowercase();
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT id, email, password_hash, nickname, education_level, exact_major_name, need_category, target_agency_codes, preferred_locations, target_exam_date, accessibility_extra_time FROM users WHERE lower(email) = ?",
             vec![Value::from(normalized_email)],
         ))
@@ -100,8 +98,7 @@ pub async fn authenticate_user(
     let now = Utc::now();
     let expires = now + Duration::days(SESSION_TTL_DAYS);
 
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO sessions (token_hash, user_id, expires_at, created_at) VALUES (?, ?, ?, ?)",
         vec![
             Value::from(token_hash),
@@ -121,9 +118,7 @@ pub async fn load_user_by_token(
 ) -> Result<Option<UserProfile>, DbErr> {
     let token_hash = hash_session_token(raw_token);
     let now = Utc::now().to_rfc3339();
-    let row = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let row = db.query_one_raw(crate::db::stmt(db,
             "SELECT u.id, u.email, u.nickname, u.education_level, u.exact_major_name, u.need_category, u.target_agency_codes, u.preferred_locations, u.target_exam_date, u.accessibility_extra_time
              FROM sessions s
              JOIN users u ON u.id = s.user_id
@@ -140,8 +135,7 @@ pub async fn load_user_by_token(
 
 pub async fn revoke_session(db: &DatabaseConnection, raw_token: &str) -> Result<(), DbErr> {
     let token_hash = hash_session_token(raw_token);
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "DELETE FROM sessions WHERE token_hash = ?",
         vec![Value::from(token_hash)],
     ))
@@ -174,9 +168,7 @@ pub fn expected_invite_code() -> String {
 pub async fn get_registration_status(
     db: &DatabaseConnection,
 ) -> Result<RegistrationStatusDto, ApiError> {
-    let rows = db
-        .query_all_raw(Statement::from_string(
-            DatabaseBackend::Sqlite,
+    let rows = db.query_all_raw(crate::db::stmt_raw(db,
             "SELECT id, email FROM users WHERE id IN ('usr-adit-0001', 'usr-partner-0002')"
                 .to_string(),
         ))
@@ -250,9 +242,7 @@ pub async fn register_private_user(
     }
 
     // Check slot is still unclaimed (placeholder email or not yet created)
-    let existing_slot = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let existing_slot = db.query_one_raw(crate::db::stmt(db,
             "SELECT email FROM users WHERE id = ?",
             vec![Value::from(target_id.to_string())],
         ))
@@ -268,9 +258,7 @@ pub async fn register_private_user(
     }
 
     // Ensure email not already used by the other slot
-    let dup = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let dup = db.query_one_raw(crate::db::stmt(db,
             "SELECT id FROM users WHERE lower(email) = ? AND id != ?",
             vec![Value::from(email.clone()), Value::from(target_id.to_string())],
         ))
@@ -300,8 +288,7 @@ pub async fn register_private_user(
     let now = Utc::now().to_rfc3339();
 
     if existing_slot.is_some() {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "UPDATE users SET email = ?, password_hash = ?, nickname = ?, exact_major_name = ?, updated_at = ? WHERE id = ?",
             vec![
                 Value::from(email),
@@ -314,8 +301,7 @@ pub async fn register_private_user(
         ))
         .await?;
     } else {
-        db.execute_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+        db.execute_raw(crate::db::stmt(db,
             "INSERT INTO users (id, email, password_hash, nickname, education_level, exact_major_name, need_category, target_exam_date, created_at, updated_at)
              VALUES (?, ?, ?, ?, 'S-1', ?, 'umum', '2027-02-02', ?, ?)",
             vec![
@@ -335,8 +321,7 @@ pub async fn register_private_user(
     let raw_token = format!("{}-{}", Uuid::new_v4(), Uuid::new_v4());
     let token_hash = hash_session_token(&raw_token);
     let expires_at = (Utc::now() + Duration::days(SESSION_TTL_DAYS)).to_rfc3339();
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "INSERT INTO sessions (token_hash, user_id, expires_at, created_at) VALUES (?, ?, ?, ?)",
         vec![
             Value::from(token_hash),
@@ -371,9 +356,7 @@ pub async fn update_user_profile(
     user_id: &str,
     input: UpdateProfileInput,
 ) -> Result<UserProfile, ApiError> {
-    let existing = db
-        .query_one_raw(Statement::from_sql_and_values(
-            DatabaseBackend::Sqlite,
+    let existing = db.query_one_raw(crate::db::stmt(db,
             "SELECT id, email, nickname, education_level, exact_major_name, need_category, target_agency_codes, preferred_locations, target_exam_date, accessibility_extra_time FROM users WHERE id = ?",
             vec![Value::from(user_id.to_string())],
         ))
@@ -430,8 +413,7 @@ pub async fn update_user_profile(
     }
 
     let now = Utc::now().to_rfc3339();
-    db.execute_raw(Statement::from_sql_and_values(
-        DatabaseBackend::Sqlite,
+    db.execute_raw(crate::db::stmt(db,
         "UPDATE users SET nickname = ?, education_level = ?, exact_major_name = ?, need_category = ?, target_agency_codes = ?, preferred_locations = ?, target_exam_date = ?, accessibility_extra_time = ?, updated_at = ? WHERE id = ?",
         vec![
             Value::from(current.nickname.clone()),
@@ -580,9 +562,7 @@ pub async fn seed_private_users(db: &DatabaseConnection) -> Result<usize, loco_r
     let mut created_or_kept = 0usize;
 
     for spec in specs {
-        let existing = db
-            .query_one_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
+        let existing = db.query_one_raw(crate::db::stmt(db,
                 "SELECT id FROM users WHERE id = ? OR lower(email) = ?",
                 vec![
                     Value::from(spec.id.to_string()),
@@ -595,8 +575,7 @@ pub async fn seed_private_users(db: &DatabaseConnection) -> Result<usize, loco_r
             row.try_get::<String>("", "id")?
         } else {
             let pw_hash = hash::hash_password(&spec.password)?;
-            db.execute_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
+            db.execute_raw(crate::db::stmt(db,
                 "INSERT INTO users (id, email, password_hash, nickname, education_level, exact_major_name, need_category, target_agency_codes, preferred_locations, target_exam_date, accessibility_extra_time, created_at, updated_at)
                  VALUES (?, ?, ?, ?, ?, ?, 'umum', '[]', '[]', '2027-02-02', 0, ?, ?)",
                 vec![
@@ -616,10 +595,10 @@ pub async fn seed_private_users(db: &DatabaseConnection) -> Result<usize, loco_r
 
         // Ensure default checklist items exist for this user (idempotent)
         for (item_key, label, category) in DEFAULT_CHECKLIST_ITEMS {
-            db.execute_raw(Statement::from_sql_and_values(
-                DatabaseBackend::Sqlite,
-                "INSERT OR IGNORE INTO checklist_items (id, user_id, item_key, label, category, is_checked, updated_at)
-                 VALUES (?, ?, ?, ?, ?, 0, ?)",
+            db.execute_raw(crate::db::stmt(db,
+                "INSERT INTO checklist_items (id, user_id, item_key, label, category, is_checked, updated_at)
+                 VALUES (?, ?, ?, ?, ?, 0, ?)
+                 ON CONFLICT DO NOTHING",
                 vec![
                     Value::from(format!("chk-{user_id}-{item_key}")),
                     Value::from(user_id.clone()),
